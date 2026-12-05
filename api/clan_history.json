@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-05T06:13:07.172482+00:00",
+  "last_updated": "2026-12-05T19:55:03.162066+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -13,7 +13,7 @@
       "two_stars": 3,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 15,
+      "wars_participated": 16,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -172,21 +172,22 @@
         "#2J28LL2VU_#2L2UCG8CC_20261126T114555.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#R080CV0Q": {
       "name": "De Buikies",
       "tag": "#R080CV0Q",
       "current_th": 18,
-      "total_attacks": 18,
-      "total_stars": 45,
-      "total_destruction": 1687.0,
-      "three_stars": 10,
+      "total_attacks": 19,
+      "total_stars": 48,
+      "total_destruction": 1787.0,
+      "three_stars": 11,
       "two_stars": 7,
       "one_star": 1,
       "zero_stars": 0,
-      "wars_participated": 19,
+      "wars_participated": 20,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -368,6 +369,16 @@
           "defender_th": 18,
           "attacker_th": 18,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 18,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -389,21 +400,22 @@
         "#2J28LL2VU_#2L2UCG8CC_20261126T114555.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#JQ9GP2RP": {
       "name": "laurens",
       "tag": "#JQ9GP2RP",
       "current_th": 18,
-      "total_attacks": 12,
-      "total_stars": 32,
-      "total_destruction": 1109.0,
-      "three_stars": 9,
+      "total_attacks": 13,
+      "total_stars": 35,
+      "total_destruction": 1209.0,
+      "three_stars": 10,
       "two_stars": 2,
       "one_star": 1,
       "zero_stars": 0,
-      "wars_participated": 14,
+      "wars_participated": 15,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -525,6 +537,16 @@
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 19,
+          "attacker_th": 18,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -541,7 +563,8 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#8RUGYCVG9": {
@@ -555,7 +578,7 @@
       "two_stars": 7,
       "one_star": 2,
       "zero_stars": 0,
-      "wars_participated": 17,
+      "wars_participated": 18,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -756,21 +779,22 @@
         "#2J28LL2VU_#2L2UCG8CC_20261126T114555.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#LJRP8QPPC": {
       "name": "San Deere",
       "tag": "#LJRP8QPPC",
       "current_th": 17,
-      "total_attacks": 16,
-      "total_stars": 42,
-      "total_destruction": 1484.0,
-      "three_stars": 13,
+      "total_attacks": 17,
+      "total_stars": 45,
+      "total_destruction": 1584.0,
+      "three_stars": 14,
       "two_stars": 1,
       "one_star": 1,
       "zero_stars": 1,
-      "wars_participated": 15,
+      "wars_participated": 16,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -932,6 +956,16 @@
           "defender_th": 18,
           "attacker_th": 17,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -949,21 +983,22 @@
         "#2J28LL2VU_#GGR9UPQU_20261114T145158.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#8C8JU2LQV": {
       "name": "MrLarsDHG",
       "tag": "#8C8JU2LQV",
       "current_th": 18,
-      "total_attacks": 12,
-      "total_stars": 22,
-      "total_destruction": 891.0,
+      "total_attacks": 13,
+      "total_stars": 24,
+      "total_destruction": 949.0,
       "three_stars": 0,
-      "two_stars": 11,
+      "two_stars": 12,
       "one_star": 0,
       "zero_stars": 1,
-      "wars_participated": 15,
+      "wars_participated": 16,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -1085,6 +1120,16 @@
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 2,
+          "destruction": 58,
+          "defender_th": 18,
+          "attacker_th": 18,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -1102,21 +1147,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#Y98J8J9VJ": {
       "name": "nicolaas",
       "tag": "#Y98J8J9VJ",
       "current_th": 17,
-      "total_attacks": 13,
-      "total_stars": 32,
-      "total_destruction": 1154.0,
+      "total_attacks": 14,
+      "total_stars": 34,
+      "total_destruction": 1251.0,
       "three_stars": 6,
-      "two_stars": 7,
+      "two_stars": 8,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 14,
+      "wars_participated": 15,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -1248,6 +1294,16 @@
           "defender_th": 18,
           "attacker_th": 17,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 2,
+          "destruction": 97,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -1264,21 +1320,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#P2CVJUGL8": {
       "name": "XWIZARDX",
       "tag": "#P2CVJUGL8",
       "current_th": 17,
-      "total_attacks": 11,
-      "total_stars": 33,
-      "total_destruction": 1100.0,
-      "three_stars": 11,
+      "total_attacks": 13,
+      "total_stars": 39,
+      "total_destruction": 1300.0,
+      "three_stars": 13,
       "two_stars": 0,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 14,
+      "wars_participated": 15,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -1390,6 +1447,26 @@
           "defender_th": 18,
           "attacker_th": 17,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
+          "attacker_th": 17,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -1406,7 +1483,8 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#8Q982L9": {
@@ -1420,7 +1498,7 @@
       "two_stars": 6,
       "one_star": 1,
       "zero_stars": 0,
-      "wars_participated": 15,
+      "wars_participated": 16,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -1579,21 +1657,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#8VCUC88VP": {
       "name": "florian",
       "tag": "#8VCUC88VP",
       "current_th": 16,
-      "total_attacks": 14,
-      "total_stars": 38,
-      "total_destruction": 1344.0,
-      "three_stars": 10,
+      "total_attacks": 15,
+      "total_stars": 41,
+      "total_destruction": 1444.0,
+      "three_stars": 11,
       "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 15,
+      "wars_participated": 16,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -1735,6 +1814,16 @@
           "defender_th": 16,
           "attacker_th": 16,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 16,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -1752,21 +1841,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#2GJGRYCP0": {
       "name": "oli",
       "tag": "#2GJGRYCP0",
       "current_th": 18,
-      "total_attacks": 16,
-      "total_stars": 40,
-      "total_destruction": 1522.0,
+      "total_attacks": 17,
+      "total_stars": 42,
+      "total_destruction": 1596.0,
       "three_stars": 9,
-      "two_stars": 6,
+      "two_stars": 7,
       "one_star": 1,
       "zero_stars": 0,
-      "wars_participated": 16,
+      "wars_participated": 17,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -1928,6 +2018,16 @@
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 2,
+          "destruction": 74,
+          "defender_th": 18,
+          "attacker_th": 18,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -1946,21 +2046,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#28GR98PC2": {
       "name": "wannes",
       "tag": "#28GR98PC2",
       "current_th": 17,
-      "total_attacks": 12,
-      "total_stars": 26,
-      "total_destruction": 1051.0,
+      "total_attacks": 13,
+      "total_stars": 27,
+      "total_destruction": 1128.0,
       "three_stars": 4,
       "two_stars": 6,
-      "one_star": 2,
+      "one_star": 3,
       "zero_stars": 0,
-      "wars_participated": 14,
+      "wars_participated": 15,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -2082,6 +2183,16 @@
           "defender_th": 18,
           "attacker_th": 17,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 1,
+          "destruction": 77,
+          "defender_th": 17,
+          "attacker_th": 17,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -2098,21 +2209,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#LYVLQ8C02": {
       "name": "Quinquin",
       "tag": "#LYVLQ8C02",
       "current_th": 16,
-      "total_attacks": 13,
-      "total_stars": 36,
-      "total_destruction": 1230.0,
-      "three_stars": 10,
+      "total_attacks": 14,
+      "total_stars": 39,
+      "total_destruction": 1330.0,
+      "three_stars": 11,
       "two_stars": 3,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 13,
+      "wars_participated": 14,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -2244,6 +2356,16 @@
           "defender_th": 16,
           "attacker_th": 16,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 15,
+          "attacker_th": 16,
+          "hit_type": "↓ DOWN"
         }
       ],
       "war_ids": [
@@ -2259,21 +2381,22 @@
         "#2J28LL2VU_#2L2UCG8CC_20261126T114555.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#2LYLYGYU2": {
       "name": "stan",
       "tag": "#2LYLYGYU2",
       "current_th": 18,
-      "total_attacks": 17,
-      "total_stars": 42,
-      "total_destruction": 1557.0,
-      "three_stars": 9,
-      "two_stars": 7,
+      "total_attacks": 19,
+      "total_stars": 47,
+      "total_destruction": 1744.0,
+      "three_stars": 10,
+      "two_stars": 8,
       "one_star": 1,
       "zero_stars": 0,
-      "wars_participated": 18,
+      "wars_participated": 19,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -2445,6 +2568,26 @@
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 2,
+          "destruction": 87,
+          "defender_th": 18,
+          "attacker_th": 18,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 18,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -2465,21 +2608,22 @@
         "#2J28LL2VU_#2QV002RUG_20261122T192407.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#PJJ099YG": {
       "name": "El Sambi",
       "tag": "#PJJ099YG",
       "current_th": 16,
-      "total_attacks": 12,
-      "total_stars": 33,
-      "total_destruction": 1118.0,
-      "three_stars": 9,
+      "total_attacks": 13,
+      "total_stars": 36,
+      "total_destruction": 1218.0,
+      "three_stars": 10,
       "two_stars": 3,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 14,
+      "wars_participated": 15,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -2601,6 +2745,16 @@
           "defender_th": 17,
           "attacker_th": 16,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 16,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -2617,21 +2771,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#8PGLYQVV9": {
       "name": "Kokovic",
       "tag": "#8PGLYQVV9",
       "current_th": 15,
-      "total_attacks": 13,
-      "total_stars": 35,
-      "total_destruction": 1209.0,
-      "three_stars": 9,
+      "total_attacks": 14,
+      "total_stars": 38,
+      "total_destruction": 1309.0,
+      "three_stars": 10,
       "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 14,
+      "wars_participated": 15,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -2763,6 +2918,16 @@
           "defender_th": 19,
           "attacker_th": 15,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 16,
+          "attacker_th": 15,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -2779,21 +2944,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#88VCU9C8": {
       "name": "Servaas",
       "tag": "#88VCU9C8",
       "current_th": 18,
-      "total_attacks": 7,
-      "total_stars": 16,
-      "total_destruction": 601.0,
-      "three_stars": 3,
+      "total_attacks": 8,
+      "total_stars": 19,
+      "total_destruction": 701.0,
+      "three_stars": 4,
       "two_stars": 3,
       "one_star": 1,
       "zero_stars": 0,
-      "wars_participated": 10,
+      "wars_participated": 11,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -2865,6 +3031,16 @@
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 15,
+          "attacker_th": 18,
+          "hit_type": "↓ DOWN"
         }
       ],
       "war_ids": [
@@ -2877,21 +3053,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#LVRQRQCR": {
       "name": "linters42O",
       "tag": "#LVRQRQCR",
       "current_th": 17,
-      "total_attacks": 15,
-      "total_stars": 40,
-      "total_destruction": 1447.0,
-      "three_stars": 10,
+      "total_attacks": 17,
+      "total_stars": 46,
+      "total_destruction": 1647.0,
+      "three_stars": 12,
       "two_stars": 5,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 14,
+      "wars_participated": 15,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -3043,6 +3220,26 @@
           "defender_th": 19,
           "attacker_th": 17,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -3059,21 +3256,22 @@
         "#2J28LL2VU_#2QV002RUG_20261122T192407.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#PC8JQL9PJ": {
       "name": "Andres",
       "tag": "#PC8JQL9PJ",
       "current_th": 17,
-      "total_attacks": 13,
-      "total_stars": 29,
-      "total_destruction": 1162.0,
+      "total_attacks": 15,
+      "total_stars": 33,
+      "total_destruction": 1337.0,
       "three_stars": 5,
-      "two_stars": 6,
+      "two_stars": 8,
       "one_star": 2,
       "zero_stars": 0,
-      "wars_participated": 13,
+      "wars_participated": 14,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -3205,6 +3403,26 @@
           "defender_th": 19,
           "attacker_th": 17,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 2,
+          "destruction": 85,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 2,
+          "destruction": 90,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -3220,21 +3438,22 @@
         "#2J28LL2VU_#2QV002RUG_20261122T192407.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#Q8QY9JULJ": {
       "name": "bram",
       "tag": "#Q8QY9JULJ",
       "current_th": 17,
-      "total_attacks": 9,
-      "total_stars": 26,
-      "total_destruction": 877.0,
-      "three_stars": 8,
-      "two_stars": 1,
+      "total_attacks": 11,
+      "total_stars": 31,
+      "total_destruction": 1071.0,
+      "three_stars": 9,
+      "two_stars": 2,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 7,
+      "wars_participated": 8,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -3326,6 +3545,26 @@
           "defender_th": 19,
           "attacker_th": 17,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 2,
+          "destruction": 94,
+          "defender_th": 17,
+          "attacker_th": 17,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -3335,21 +3574,22 @@
         "#2J28LL2VU_#2QV002RUG_20261122T192407.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#YYU2CQY2C": {
       "name": "Bernaar",
       "tag": "#YYU2CQY2C",
       "current_th": 16,
-      "total_attacks": 13,
-      "total_stars": 35,
-      "total_destruction": 1196.0,
+      "total_attacks": 14,
+      "total_stars": 37,
+      "total_destruction": 1295.0,
       "three_stars": 9,
-      "two_stars": 4,
+      "two_stars": 5,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 12,
+      "wars_participated": 13,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -3481,6 +3721,16 @@
           "defender_th": 18,
           "attacker_th": 16,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 2,
+          "destruction": 99,
+          "defender_th": 17,
+          "attacker_th": 16,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -3495,7 +3745,8 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#9CRYUCRL": {
@@ -3509,7 +3760,7 @@
       "two_stars": 3,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 14,
+      "wars_participated": 15,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -3667,7 +3918,8 @@
         "#2J28LL2VU_#2L2UCG8CC_20261126T114555.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#9U08VL8JU": {
@@ -3894,14 +4146,14 @@
       "name": "kenji",
       "tag": "#2LRURCY92",
       "current_th": 18,
-      "total_attacks": 9,
-      "total_stars": 25,
-      "total_destruction": 848.0,
-      "three_stars": 7,
+      "total_attacks": 10,
+      "total_stars": 28,
+      "total_destruction": 948.0,
+      "three_stars": 8,
       "two_stars": 2,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 13,
+      "wars_participated": 14,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -3993,6 +4245,16 @@
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 19,
+          "attacker_th": 18,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -4008,21 +4270,22 @@
         "#2J28LL2VU_#2L2UCG8CC_20261126T114555.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#P2CVRCG0": {
       "name": "Jules",
       "tag": "#P2CVRCG0",
       "current_th": 17,
-      "total_attacks": 9,
-      "total_stars": 14,
-      "total_destruction": 642.0,
+      "total_attacks": 10,
+      "total_stars": 15,
+      "total_destruction": 718.0,
       "three_stars": 1,
       "two_stars": 3,
-      "one_star": 5,
+      "one_star": 6,
       "zero_stars": 0,
-      "wars_participated": 11,
+      "wars_participated": 12,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -4114,6 +4377,16 @@
           "defender_th": 19,
           "attacker_th": 17,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 1,
+          "destruction": 76,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -4127,7 +4400,8 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#8CRCQ92QV": {
@@ -4141,7 +4415,7 @@
       "two_stars": 9,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 13,
+      "wars_participated": 14,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -4298,21 +4572,22 @@
         "#2J28LL2VU_#2L2UCG8CC_20261126T114555.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#PVYY9GJJP": {
       "name": "killer boy(d)",
       "tag": "#PVYY9GJJP",
       "current_th": 16,
-      "total_attacks": 10,
-      "total_stars": 26,
-      "total_destruction": 914.0,
-      "three_stars": 6,
+      "total_attacks": 11,
+      "total_stars": 29,
+      "total_destruction": 1014.0,
+      "three_stars": 7,
       "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 8,
+      "wars_participated": 9,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -4414,6 +4689,16 @@
           "defender_th": 16,
           "attacker_th": 16,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 16,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -4424,7 +4709,8 @@
         "#2J28LL2VU_#GGR9UPQU_20261114T145158.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#2L98UV0U0": {
@@ -4848,7 +5134,7 @@
       "two_stars": 3,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 10,
+      "wars_participated": 11,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -4962,21 +5248,22 @@
         "cwl_2026-11-01_round7_#8LRGUL9QU",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#J9G8Q2L2": {
       "name": "quinie cuck",
       "tag": "#J9G8Q2L2",
-      "current_th": 16,
-      "total_attacks": 11,
-      "total_stars": 30,
-      "total_destruction": 1083.0,
-      "three_stars": 8,
+      "current_th": 17,
+      "total_attacks": 13,
+      "total_stars": 36,
+      "total_destruction": 1283.0,
+      "three_stars": 10,
       "two_stars": 3,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 11,
+      "wars_participated": 12,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -5088,6 +5375,26 @@
           "defender_th": 17,
           "attacker_th": 16,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
+          "attacker_th": 16,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 16,
+          "attacker_th": 17,
+          "hit_type": "↓ DOWN"
         }
       ],
       "war_ids": [
@@ -5101,7 +5408,8 @@
         "#2J28LL2VU_#2QV002RUG_20261122T192407.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#9J0RPQ9C": {
@@ -5186,7 +5494,7 @@
       "two_stars": 2,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 4,
+      "wars_participated": 5,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -5254,21 +5562,22 @@
         "#2J28LL2VU_#GGR9UPQU_20261114T145158.000Z",
         "#2J28LL2VU_#2QV002RUG_20261122T192407.000Z",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#P2GV99R9": {
       "name": "Lazarus",
       "tag": "#P2GV99R9",
       "current_th": 19,
-      "total_attacks": 7,
-      "total_stars": 18,
-      "total_destruction": 667.0,
+      "total_attacks": 8,
+      "total_stars": 20,
+      "total_destruction": 747.0,
       "three_stars": 4,
-      "two_stars": 3,
+      "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 5,
+      "wars_participated": 6,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -5340,6 +5649,16 @@
           "defender_th": 19,
           "attacker_th": 19,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 2,
+          "destruction": 80,
+          "defender_th": 19,
+          "attacker_th": 19,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -5347,7 +5666,8 @@
         "#2J28LL2VU_#2L2UCG8CC_20261126T114555.000Z",
         "cwl_2026-12-01_round1_#8RCRCJRQL",
         "cwl_2026-12-01_round2_#8RCC9CPPU",
-        "cwl_2026-12-01_round3_#8RCVYPVRJ"
+        "cwl_2026-12-01_round3_#8RCVYPVRJ",
+        "cwl_2026-12-01_round4_#8RU2J89JP"
       ]
     },
     "#V90LCPR0": {
@@ -5448,10 +5768,10 @@
     },
     "cwl_2026-12-01": {
       "season": "2026-12-01",
-      "wars_analyzed": 4,
-      "total_attacks": 80,
-      "total_stars": 191,
-      "recorded_date": "2026-12-05T06:13:06.750928+00:00",
+      "wars_analyzed": 5,
+      "total_attacks": 109,
+      "total_stars": 265,
+      "recorded_date": "2026-12-05T19:55:02.820838+00:00",
       "complete": false
     }
   },
