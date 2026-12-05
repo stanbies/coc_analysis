@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-04T20:21:59.672956+00:00",
+  "last_updated": "2026-12-05T06:13:07.172482+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -1759,11 +1759,11 @@
       "name": "oli",
       "tag": "#2GJGRYCP0",
       "current_th": 18,
-      "total_attacks": 15,
-      "total_stars": 38,
-      "total_destruction": 1430.0,
+      "total_attacks": 16,
+      "total_stars": 40,
+      "total_destruction": 1522.0,
       "three_stars": 9,
-      "two_stars": 5,
+      "two_stars": 6,
       "one_star": 1,
       "zero_stars": 0,
       "wars_participated": 16,
@@ -1915,6 +1915,16 @@
           "date": "2026-12-03T10:45:19+00:00",
           "stars": 2,
           "destruction": 97,
+          "defender_th": 19,
+          "attacker_th": 18,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round3_#8RCVYPVRJ",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-04T10:45:30+00:00",
+          "stars": 2,
+          "destruction": 92,
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
@@ -5439,9 +5449,9 @@
     "cwl_2026-12-01": {
       "season": "2026-12-01",
       "wars_analyzed": 4,
-      "total_attacks": 79,
-      "total_stars": 189,
-      "recorded_date": "2026-12-04T20:21:59.252759+00:00",
+      "total_attacks": 80,
+      "total_stars": 191,
+      "recorded_date": "2026-12-05T06:13:06.750928+00:00",
       "complete": false
     }
   },
