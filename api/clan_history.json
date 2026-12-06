@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-05T19:55:03.162066+00:00",
+  "last_updated": "2026-12-06T05:58:18.102256+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -3753,10 +3753,10 @@
       "name": "LukasXIV",
       "tag": "#9CRYUCRL",
       "current_th": 16,
-      "total_attacks": 14,
-      "total_stars": 39,
-      "total_destruction": 1361.0,
-      "three_stars": 11,
+      "total_attacks": 15,
+      "total_stars": 42,
+      "total_destruction": 1461.0,
+      "three_stars": 12,
       "two_stars": 3,
       "one_star": 0,
       "zero_stars": 0,
@@ -3902,6 +3902,16 @@
           "defender_th": 16,
           "attacker_th": 16,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 16,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -5127,10 +5137,10 @@
       "name": "nicolassss",
       "tag": "#8CGPQYG88",
       "current_th": 18,
-      "total_attacks": 10,
-      "total_stars": 27,
-      "total_destruction": 953.0,
-      "three_stars": 7,
+      "total_attacks": 11,
+      "total_stars": 30,
+      "total_destruction": 1053.0,
+      "three_stars": 8,
       "two_stars": 3,
       "one_star": 0,
       "zero_stars": 0,
@@ -5236,6 +5246,16 @@
           "defender_th": 16,
           "attacker_th": 18,
           "hit_type": "↓ DOWN"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round4_#8RU2J89JP",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-05T10:50:40+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 19,
+          "attacker_th": 18,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -5769,9 +5789,9 @@
     "cwl_2026-12-01": {
       "season": "2026-12-01",
       "wars_analyzed": 5,
-      "total_attacks": 109,
-      "total_stars": 265,
-      "recorded_date": "2026-12-05T19:55:02.820838+00:00",
+      "total_attacks": 111,
+      "total_stars": 271,
+      "recorded_date": "2026-12-06T05:58:17.733585+00:00",
       "complete": false
     }
   },
