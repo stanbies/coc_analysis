@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-07T19:13:51.278842+00:00",
+  "last_updated": "2026-12-07T20:48:29.727977+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -3802,11 +3802,11 @@
       "name": "bram",
       "tag": "#Q8QY9JULJ",
       "current_th": 17,
-      "total_attacks": 12,
-      "total_stars": 33,
-      "total_destruction": 1151.0,
+      "total_attacks": 13,
+      "total_stars": 35,
+      "total_destruction": 1216.0,
       "three_stars": 9,
-      "two_stars": 3,
+      "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
       "wars_participated": 10,
@@ -3928,6 +3928,16 @@
           "date": "2026-12-06T10:50:48+00:00",
           "stars": 2,
           "destruction": 80,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round6_#8RUL8JYQL",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-07T10:53:47+00:00",
+          "stars": 2,
+          "destruction": 65,
           "defender_th": 18,
           "attacker_th": 17,
           "hit_type": "↑ UP"
@@ -6399,9 +6409,9 @@
     "cwl_2026-12-01": {
       "season": "2026-12-01",
       "wars_analyzed": 7,
-      "total_attacks": 166,
-      "total_stars": 403,
-      "recorded_date": "2026-12-07T19:13:50.845827+00:00",
+      "total_attacks": 167,
+      "total_stars": 405,
+      "recorded_date": "2026-12-07T20:48:29.238618+00:00",
       "complete": false
     }
   },

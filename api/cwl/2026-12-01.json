@@ -9616,16 +9616,16 @@
       "clan": {
         "tag": "#200JV2UCQ",
         "name": "Türkiye",
-        "stars": 64,
-        "destructionPercentage": 73.5,
-        "attacks": 23
+        "stars": 70,
+        "destructionPercentage": 80.16666666666667,
+        "attacks": 25
       },
       "opponent": {
         "tag": "#2JYVLUUQV",
         "name": "بلاد الشام",
-        "stars": 61,
-        "destructionPercentage": 80.13333333333334,
-        "attacks": 26
+        "stars": 65,
+        "destructionPercentage": 85.4,
+        "attacks": 28
       }
     },
     "#8RUL8JP98": {
@@ -9643,9 +9643,9 @@
       "opponent": {
         "tag": "#VQYQGUPG",
         "name": "jack sparrow",
-        "stars": 65,
-        "destructionPercentage": 72.63333333333334,
-        "attacks": 22
+        "stars": 68,
+        "destructionPercentage": 75.96666666666667,
+        "attacks": 23
       }
     },
     "#8RUL8J8UU": {
@@ -9676,9 +9676,9 @@
       "clan": {
         "tag": "#2J28LL2VU",
         "name": "Zwegerneet",
-        "stars": 46,
-        "destructionPercentage": 56.93333333333333,
-        "attacks": 18,
+        "stars": 48,
+        "destructionPercentage": 59.1,
+        "attacks": 19,
         "members": [
           {
             "tag": "#9CRYUCRL",
@@ -9822,6 +9822,16 @@
             "name": "bram",
             "townhallLevel": 17,
             "mapPosition": 20,
+            "attacks": [
+              {
+                "attackerTag": "#Q8QY9JULJ",
+                "defenderTag": "#9P8PPGYL2",
+                "stars": 2,
+                "destructionPercentage": 65,
+                "order": 30,
+                "duration": 92
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#9P8PPGYL2",
@@ -9916,7 +9926,15 @@
             "name": "wannes",
             "townhallLevel": 17,
             "mapPosition": 17,
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#2P9J8QPQJ",
+              "defenderTag": "#28GR98PC2",
+              "stars": 2,
+              "destructionPercentage": 82,
+              "order": 31,
+              "duration": 109
+            }
           },
           {
             "tag": "#8CRCQ92QV",
@@ -10163,9 +10181,9 @@
       "opponent": {
         "tag": "#2G9PLJ2VR",
         "name": "soltan",
-        "stars": 29,
-        "destructionPercentage": 34.8,
-        "attacks": 11,
+        "stars": 31,
+        "destructionPercentage": 37.53333333333333,
+        "attacks": 12,
         "members": [
           {
             "tag": "#29PG22CYL",
@@ -10326,6 +10344,16 @@
             "name": "حامد",
             "townhallLevel": 18,
             "mapPosition": 16,
+            "attacks": [
+              {
+                "attackerTag": "#2P9J8QPQJ",
+                "defenderTag": "#28GR98PC2",
+                "stars": 2,
+                "destructionPercentage": 82,
+                "order": 31,
+                "duration": 109
+              }
+            ],
             "opponentAttacks": 0
           },
           {
@@ -10373,7 +10401,15 @@
                 "duration": 110
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#Q8QY9JULJ",
+              "defenderTag": "#9P8PPGYL2",
+              "stars": 2,
+              "destructionPercentage": 65,
+              "order": 30,
+              "duration": 92
+            }
           },
           {
             "tag": "#9VC0LQ89",
