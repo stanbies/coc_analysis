@@ -8045,16 +8045,16 @@
       "clan": {
         "tag": "#2QU2LUUR0",
         "name": "la de zague",
-        "stars": 17,
-        "destructionPercentage": 22.6,
-        "attacks": 7
+        "stars": 59,
+        "destructionPercentage": 77.7,
+        "attacks": 25
       },
       "opponent": {
         "tag": "#P8JU8L8Y",
         "name": "Kamikaze Sensai",
-        "stars": 2,
-        "destructionPercentage": 2.933333333333333,
-        "attacks": 1
+        "stars": 55,
+        "destructionPercentage": 65.96666666666667,
+        "attacks": 21
       }
     },
     "#8RU9UQGPU": {
@@ -8065,9 +8065,9 @@
       "clan": {
         "tag": "#200JV2UCQ",
         "name": "Türkiye",
-        "stars": 75,
-        "destructionPercentage": 89.43333333333334,
-        "attacks": 27,
+        "stars": 81,
+        "destructionPercentage": 96.1,
+        "attacks": 29,
         "members": [
           {
             "tag": "#2LU2PR2U9",
@@ -8285,7 +8285,15 @@
                 "duration": 113
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#8Q982L9",
+              "defenderTag": "#GCVLQ9Q9G",
+              "stars": 2,
+              "destructionPercentage": 80,
+              "order": 51,
+              "duration": 119
+            }
           },
           {
             "tag": "#292CU89YL",
@@ -8417,6 +8425,16 @@
             "name": "'hilâl'",
             "townhallLevel": 18,
             "mapPosition": 14,
+            "attacks": [
+              {
+                "attackerTag": "#98QURP9P0",
+                "defenderTag": "#P2CVJUGL8",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 53,
+                "duration": 152
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#LJRP8QPPC",
@@ -8533,7 +8551,25 @@
             "name": "ýazgeldiakmyrad",
             "townhallLevel": 19,
             "mapPosition": 39,
-            "opponentAttacks": 0
+            "attacks": [
+              {
+                "attackerTag": "#G89J888UY",
+                "defenderTag": "#LYVLQ8C02",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 52,
+                "duration": 157
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#LYVLQ8C02",
+              "defenderTag": "#G89J888UY",
+              "stars": 2,
+              "destructionPercentage": 77,
+              "order": 49,
+              "duration": 84
+            }
           },
           {
             "tag": "#R0Q9G9YQG",
@@ -8665,7 +8701,15 @@
                 "duration": 124
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#G082YJJJL",
+              "defenderTag": "#QRP0CJCJ2",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 50,
+              "duration": 61
+            }
           },
           {
             "tag": "#QJ9LY2PPR",
@@ -8722,9 +8766,9 @@
       "opponent": {
         "tag": "#2J28LL2VU",
         "name": "Zwegerneet",
-        "stars": 47,
-        "destructionPercentage": 60.2,
-        "attacks": 21,
+        "stars": 54,
+        "destructionPercentage": 68.76666666666667,
+        "attacks": 24,
         "members": [
           {
             "tag": "#9CRYUCRL",
@@ -8971,6 +9015,16 @@
             "name": "Quinie",
             "townhallLevel": 15,
             "mapPosition": 39,
+            "attacks": [
+              {
+                "attackerTag": "#G082YJJJL",
+                "defenderTag": "#QRP0CJCJ2",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 50,
+                "duration": 61
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#QRP0CJCJ2",
@@ -9313,7 +9367,25 @@
             "name": "Quinquin",
             "townhallLevel": 16,
             "mapPosition": 31,
-            "opponentAttacks": 0
+            "attacks": [
+              {
+                "attackerTag": "#LYVLQ8C02",
+                "defenderTag": "#G89J888UY",
+                "stars": 2,
+                "destructionPercentage": 77,
+                "order": 49,
+                "duration": 84
+              }
+            ],
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#G89J888UY",
+              "defenderTag": "#LYVLQ8C02",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 52,
+              "duration": 157
+            }
           },
           {
             "tag": "#P2CVJUGL8",
@@ -9330,13 +9402,31 @@
                 "duration": 133
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#98QURP9P0",
+              "defenderTag": "#P2CVJUGL8",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 53,
+              "duration": 152
+            }
           },
           {
             "tag": "#8Q982L9",
             "name": "the OG wizard",
             "townhallLevel": 16,
             "mapPosition": 32,
+            "attacks": [
+              {
+                "attackerTag": "#8Q982L9",
+                "defenderTag": "#GCVLQ9Q9G",
+                "stars": 2,
+                "destructionPercentage": 80,
+                "order": 51,
+                "duration": 119
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#GCVLQ9Q9G",
@@ -9373,16 +9463,16 @@
       "clan": {
         "tag": "#2JYVLUUQV",
         "name": "بلاد الشام",
-        "stars": 62,
-        "destructionPercentage": 77.56666666666666,
-        "attacks": 28
+        "stars": 65,
+        "destructionPercentage": 80.9,
+        "attacks": 29
       },
       "opponent": {
         "tag": "#VQYQGUPG",
         "name": "jack sparrow",
-        "stars": 75,
-        "destructionPercentage": 83.33333333333333,
-        "attacks": 25
+        "stars": 83,
+        "destructionPercentage": 92.93333333333334,
+        "attacks": 28
       }
     },
     "#8RU9UQJVL": {
@@ -9393,16 +9483,16 @@
       "clan": {
         "tag": "#2RGYQUJV8",
         "name": "NONSTOP",
-        "stars": 32,
-        "destructionPercentage": 39.666666666666664,
-        "attacks": 13
+        "stars": 77,
+        "destructionPercentage": 92.2,
+        "attacks": 30
       },
       "opponent": {
         "tag": "#2G9PLJ2VR",
         "name": "soltan",
-        "stars": 45,
-        "destructionPercentage": 51.766666666666666,
-        "attacks": 16
+        "stars": 61,
+        "destructionPercentage": 71.0,
+        "attacks": 22
       }
     },
     "#8RUL8J2GG": {

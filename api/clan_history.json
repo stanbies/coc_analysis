@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-06T23:57:15.163909+00:00",
+  "last_updated": "2026-12-07T07:11:36.924042+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -1589,11 +1589,11 @@
       "name": "the OG wizard",
       "tag": "#8Q982L9",
       "current_th": 16,
-      "total_attacks": 15,
-      "total_stars": 37,
-      "total_destruction": 1342.0,
+      "total_attacks": 16,
+      "total_stars": 39,
+      "total_destruction": 1422.0,
       "three_stars": 8,
-      "two_stars": 6,
+      "two_stars": 7,
       "one_star": 1,
       "zero_stars": 0,
       "wars_participated": 17,
@@ -1748,6 +1748,16 @@
           "defender_th": 18,
           "attacker_th": 16,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round5_#8RU9UQGPU",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-06T10:50:48+00:00",
+          "stars": 2,
+          "destruction": 80,
+          "defender_th": 16,
+          "attacker_th": 16,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -2359,11 +2369,11 @@
       "name": "Quinquin",
       "tag": "#LYVLQ8C02",
       "current_th": 16,
-      "total_attacks": 14,
-      "total_stars": 39,
-      "total_destruction": 1330.0,
+      "total_attacks": 15,
+      "total_stars": 41,
+      "total_destruction": 1407.0,
       "three_stars": 11,
-      "two_stars": 3,
+      "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
       "wars_participated": 15,
@@ -2508,6 +2518,16 @@
           "defender_th": 15,
           "attacker_th": 16,
           "hit_type": "↓ DOWN"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round5_#8RU9UQGPU",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-06T10:50:48+00:00",
+          "stars": 2,
+          "destruction": 77,
+          "defender_th": 19,
+          "attacker_th": 16,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -5221,10 +5241,10 @@
       "name": "Quinie",
       "tag": "#G082YJJJL",
       "current_th": 15,
-      "total_attacks": 8,
-      "total_stars": 22,
-      "total_destruction": 758.0,
-      "three_stars": 6,
+      "total_attacks": 9,
+      "total_stars": 25,
+      "total_destruction": 858.0,
+      "three_stars": 7,
       "two_stars": 2,
       "one_star": 0,
       "zero_stars": 0,
@@ -5305,6 +5325,16 @@
           "war_id": "cwl_2026-11-01_round7_#8LRGUL9QU",
           "war_type": "CWL_2026-11-01",
           "date": "2026-11-08T23:33:44+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 14,
+          "attacker_th": 15,
+          "hit_type": "↓ DOWN"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round5_#8RU9UQGPU",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-06T10:50:48+00:00",
           "stars": 3,
           "destruction": 100,
           "defender_th": 14,
@@ -6099,9 +6129,9 @@
     "cwl_2026-12-01": {
       "season": "2026-12-01",
       "wars_analyzed": 6,
-      "total_attacks": 139,
-      "total_stars": 338,
-      "recorded_date": "2026-12-06T23:57:14.864364+00:00",
+      "total_attacks": 142,
+      "total_stars": 345,
+      "recorded_date": "2026-12-07T07:11:36.651801+00:00",
       "complete": false
     }
   },
