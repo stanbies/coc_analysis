@@ -6987,7 +6987,7 @@
           "townHallLevel": 18,
           "league": 32,
           "leagueName": "Electro League 32",
-          "trophies": 355
+          "trophies": 560
         },
         "#8CGPQYG88": {
           "name": "nicolassss",
@@ -7029,21 +7029,21 @@
           "townHallLevel": 16,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 52
+          "trophies": 96
         },
         "#8CRCQ92QV": {
           "name": "Nils",
           "townHallLevel": 17,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 49
+          "trophies": 58
         },
         "#LVRQRQCR": {
           "name": "linters42O",
           "townHallLevel": 17,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 27
+          "trophies": 92
         },
         "#2LYLYGYU2": {
           "name": "stan",
@@ -7071,7 +7071,7 @@
           "townHallLevel": 18,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 0
+          "trophies": 26
         },
         "#8C8JU2LQV": {
           "name": "MrLarsDHG",
@@ -7090,8 +7090,8 @@
         "#88VCU9C8": {
           "name": "Servaas",
           "townHallLevel": 18,
-          "league": 29,
-          "leagueName": "Dragon League 29",
+          "league": 28,
+          "leagueName": "Dragon League 28",
           "trophies": 0
         },
         "#8VCUC88VP": {
@@ -7267,7 +7267,7 @@
           "townHallLevel": 13,
           "league": 14,
           "leagueName": "Valkyrie League 14",
-          "trophies": 0
+          "trophies": 28
         },
         "#9CGVPCJU2": {
           "name": "lokeren7",
@@ -7291,7 +7291,7 @@
           "trophies": 0
         }
       },
-      "recorded_at": "2026-12-07T19:10:33.101923+00:00"
+      "recorded_at": "2026-12-07T20:47:50.598248+00:00"
     }
   }
 }
