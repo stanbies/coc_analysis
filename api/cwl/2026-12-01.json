@@ -9612,13 +9612,13 @@
       "state": "inWar",
       "teamSize": 30,
       "startTime": "20261207T105343.000Z",
-      "endTime": "20261208T105343.000Z",
+      "endTime": "20261208T112520.000Z",
       "clan": {
         "tag": "#200JV2UCQ",
         "name": "Türkiye",
-        "stars": 76,
-        "destructionPercentage": 86.83333333333333,
-        "attacks": 27
+        "stars": 79,
+        "destructionPercentage": 90.16666666666667,
+        "attacks": 28
       },
       "opponent": {
         "tag": "#2JYVLUUQV",
@@ -9632,53 +9632,53 @@
       "state": "inWar",
       "teamSize": 30,
       "startTime": "20261207T105345.000Z",
-      "endTime": "20261208T105345.000Z",
+      "endTime": "20261208T112553.000Z",
       "clan": {
         "tag": "#P8JU8L8Y",
         "name": "Kamikaze Sensai",
-        "stars": 4,
-        "destructionPercentage": 4.6,
-        "attacks": 2
+        "stars": 30,
+        "destructionPercentage": 36.7,
+        "attacks": 15
       },
       "opponent": {
         "tag": "#VQYQGUPG",
         "name": "jack sparrow",
-        "stars": 68,
-        "destructionPercentage": 75.96666666666667,
-        "attacks": 23
+        "stars": 85,
+        "destructionPercentage": 95.26666666666667,
+        "attacks": 29
       }
     },
     "#8RUL8J8UU": {
       "state": "inWar",
       "teamSize": 30,
       "startTime": "20261207T105345.000Z",
-      "endTime": "20261208T105345.000Z",
+      "endTime": "20261208T112538.000Z",
       "clan": {
         "tag": "#2QU2LUUR0",
         "name": "la de zague",
-        "stars": 20,
-        "destructionPercentage": 23.133333333333333,
-        "attacks": 7
+        "stars": 59,
+        "destructionPercentage": 69.2,
+        "attacks": 21
       },
       "opponent": {
         "tag": "#2RGYQUJV8",
         "name": "NONSTOP",
-        "stars": 74,
-        "destructionPercentage": 87.56666666666666,
-        "attacks": 27
+        "stars": 80,
+        "destructionPercentage": 94.23333333333333,
+        "attacks": 29
       }
     },
     "#8RUL8JYQL": {
       "state": "inWar",
       "teamSize": 30,
       "startTime": "20261207T105347.000Z",
-      "endTime": "20261208T105347.000Z",
+      "endTime": "20261208T112607.000Z",
       "clan": {
         "tag": "#2J28LL2VU",
         "name": "Zwegerneet",
-        "stars": 56,
-        "destructionPercentage": 71.43333333333334,
-        "attacks": 23,
+        "stars": 58,
+        "destructionPercentage": 74.5,
+        "attacks": 24,
         "members": [
           {
             "tag": "#9CRYUCRL",
@@ -9695,7 +9695,15 @@
                 "duration": 120
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#8QQJYVL09",
+              "defenderTag": "#9CRYUCRL",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 44,
+              "duration": 132
+            }
           },
           {
             "tag": "#J9G8Q2L2",
@@ -10004,6 +10012,16 @@
             "name": "kenji",
             "townhallLevel": 18,
             "mapPosition": 4,
+            "attacks": [
+              {
+                "attackerTag": "#2LRURCY92",
+                "defenderTag": "#GLPC0VYYV",
+                "stars": 2,
+                "destructionPercentage": 92,
+                "order": 45,
+                "duration": 94
+              }
+            ],
             "opponentAttacks": 0
           },
           {
@@ -10046,7 +10064,15 @@
                 "duration": 95
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#298UY98JJ",
+              "defenderTag": "#8C8JU2LQV",
+              "stars": 2,
+              "destructionPercentage": 54,
+              "order": 41,
+              "duration": 76
+            }
           },
           {
             "tag": "#8PGLYQVV9",
@@ -10137,7 +10163,15 @@
                 "duration": 139
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#YCLJUQJ09",
+              "defenderTag": "#YUP00J02V",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 43,
+              "duration": 91
+            }
           },
           {
             "tag": "#2GJGRYCP0",
@@ -10154,7 +10188,15 @@
                 "duration": 145
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#J2JU02VP",
+              "defenderTag": "#2GJGRYCP0",
+              "stars": 2,
+              "destructionPercentage": 80,
+              "order": 42,
+              "duration": 82
+            }
           },
           {
             "tag": "#LYVLQ8C02",
@@ -10261,9 +10303,9 @@
       "opponent": {
         "tag": "#2G9PLJ2VR",
         "name": "soltan",
-        "stars": 45,
-        "destructionPercentage": 53.8,
-        "attacks": 17,
+        "stars": 55,
+        "destructionPercentage": 64.93333333333334,
+        "attacks": 21,
         "members": [
           {
             "tag": "#29PG22CYL",
@@ -10350,6 +10392,16 @@
             "name": "LG3+0",
             "townhallLevel": 18,
             "mapPosition": 7,
+            "attacks": [
+              {
+                "attackerTag": "#298UY98JJ",
+                "defenderTag": "#8C8JU2LQV",
+                "stars": 2,
+                "destructionPercentage": 54,
+                "order": 41,
+                "duration": 76
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#2GJGRYCP0",
@@ -10415,7 +10467,15 @@
             "name": "mahdik",
             "townhallLevel": 19,
             "mapPosition": 4,
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#2LRURCY92",
+              "defenderTag": "#GLPC0VYYV",
+              "stars": 2,
+              "destructionPercentage": 92,
+              "order": 45,
+              "duration": 94
+            }
           },
           {
             "tag": "#YUU880G8Q",
@@ -10584,6 +10644,16 @@
             "name": "a10a",
             "townhallLevel": 18,
             "mapPosition": 25,
+            "attacks": [
+              {
+                "attackerTag": "#YCLJUQJ09",
+                "defenderTag": "#YUP00J02V",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 43,
+                "duration": 91
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#PJJ099YG",
@@ -10723,6 +10793,16 @@
             "name": "LG9.آریا برزن",
             "townhallLevel": 18,
             "mapPosition": 6,
+            "attacks": [
+              {
+                "attackerTag": "#J2JU02VP",
+                "defenderTag": "#2GJGRYCP0",
+                "stars": 2,
+                "destructionPercentage": 80,
+                "order": 42,
+                "duration": 82
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#8C8JU2LQV",
@@ -10785,6 +10865,16 @@
             "name": "ADELL",
             "townhallLevel": 17,
             "mapPosition": 30,
+            "attacks": [
+              {
+                "attackerTag": "#8QQJYVL09",
+                "defenderTag": "#9CRYUCRL",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 44,
+                "duration": 132
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#9CRYUCRL",
@@ -10835,8 +10925,8 @@
     "#8RUGY0RJU": {
       "state": "preparation",
       "teamSize": 30,
-      "startTime": "20261208T105349.000Z",
-      "endTime": "20261209T105349.000Z",
+      "startTime": "20261208T112542.000Z",
+      "endTime": "20261209T112542.000Z",
       "clan": {
         "tag": "#2J28LL2VU",
         "name": "Zwegerneet",
@@ -11279,8 +11369,8 @@
     "#8RUGY0C28": {
       "state": "preparation",
       "teamSize": 30,
-      "startTime": "20261208T105351.000Z",
-      "endTime": "20261209T105351.000Z",
+      "startTime": "20261208T112559.000Z",
+      "endTime": "20261209T112559.000Z",
       "clan": {
         "tag": "#2QU2LUUR0",
         "name": "la de zague",
@@ -11299,8 +11389,8 @@
     "#8RUGY0UYL": {
       "state": "preparation",
       "teamSize": 30,
-      "startTime": "20261208T105351.000Z",
-      "endTime": "20261209T105351.000Z",
+      "startTime": "20261208T112611.000Z",
+      "endTime": "20261209T112611.000Z",
       "clan": {
         "tag": "#200JV2UCQ",
         "name": "Türkiye",
@@ -11319,8 +11409,8 @@
     "#8RUGY0VRJ": {
       "state": "preparation",
       "teamSize": 30,
-      "startTime": "20261208T105353.000Z",
-      "endTime": "20261209T105353.000Z",
+      "startTime": "20261208T112626.000Z",
+      "endTime": "20261209T112626.000Z",
       "clan": {
         "tag": "#P8JU8L8Y",
         "name": "Kamikaze Sensai",

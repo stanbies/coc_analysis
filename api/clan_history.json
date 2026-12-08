@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-08T01:21:23.045639+00:00",
+  "last_updated": "2026-12-08T07:54:11.857300+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -4608,11 +4608,11 @@
       "name": "kenji",
       "tag": "#2LRURCY92",
       "current_th": 18,
-      "total_attacks": 12,
-      "total_stars": 33,
-      "total_destruction": 1125.0,
+      "total_attacks": 13,
+      "total_stars": 35,
+      "total_destruction": 1217.0,
       "three_stars": 9,
-      "two_stars": 3,
+      "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
       "wars_participated": 16,
@@ -4734,6 +4734,16 @@
           "date": "2026-12-06T10:50:48+00:00",
           "stars": 2,
           "destruction": 77,
+          "defender_th": 19,
+          "attacker_th": 18,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round6_#8RUL8JYQL",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-07T10:53:47+00:00",
+          "stars": 2,
+          "destruction": 92,
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
@@ -6449,9 +6459,9 @@
     "cwl_2026-12-01": {
       "season": "2026-12-01",
       "wars_analyzed": 7,
-      "total_attacks": 171,
-      "total_stars": 413,
-      "recorded_date": "2026-12-08T01:21:22.712418+00:00",
+      "total_attacks": 172,
+      "total_stars": 415,
+      "recorded_date": "2026-12-08T07:54:11.580912+00:00",
       "complete": false
     }
   },
