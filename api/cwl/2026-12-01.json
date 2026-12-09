@@ -1,6 +1,6 @@
 {
   "season": "2026-12-01",
-  "state": "inWar",
+  "state": "ended",
   "clanTag": "#2J28LL2VU",
   "warLeague": "Master League III",
   "clans": [
@@ -11157,16 +11157,16 @@
       }
     },
     "#8RUGY0RJU": {
-      "state": "inWar",
+      "state": "warEnded",
       "teamSize": 30,
       "startTime": "20261208T112542.000Z",
       "endTime": "20261209T112542.000Z",
       "clan": {
         "tag": "#2J28LL2VU",
         "name": "Zwegerneet",
-        "stars": 72,
-        "destructionPercentage": 87.16666666666667,
-        "attacks": 27,
+        "stars": 77,
+        "destructionPercentage": 93.26666666666667,
+        "attacks": 29,
         "members": [
           {
             "tag": "#9CRYUCRL",
@@ -11588,6 +11588,16 @@
             "name": "kenji",
             "townhallLevel": 18,
             "mapPosition": 4,
+            "attacks": [
+              {
+                "attackerTag": "#2LRURCY92",
+                "defenderTag": "#QUJGUYVYQ",
+                "stars": 2,
+                "destructionPercentage": 83,
+                "order": 58,
+                "duration": 99
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#QUJGUYVYQ",
@@ -11678,6 +11688,16 @@
             "name": "nicolassss",
             "townhallLevel": 18,
             "mapPosition": 5,
+            "attacks": [
+              {
+                "attackerTag": "#8CGPQYG88",
+                "defenderTag": "#RP8P28YL",
+                "stars": 3,
+                "destructionPercentage": 100,
+                "order": 59,
+                "duration": 155
+              }
+            ],
             "opponentAttacks": 1,
             "bestOpponentAttack": {
               "attackerTag": "#RP8P28YL",
@@ -11962,7 +11982,15 @@
                 "duration": 110
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#8CGPQYG88",
+              "defenderTag": "#RP8P28YL",
+              "stars": 3,
+              "destructionPercentage": 100,
+              "order": 59,
+              "duration": 155
+            }
           },
           {
             "tag": "#2C8UV90JJ",
@@ -12054,7 +12082,15 @@
                 "duration": 95
               }
             ],
-            "opponentAttacks": 0
+            "opponentAttacks": 1,
+            "bestOpponentAttack": {
+              "attackerTag": "#2LRURCY92",
+              "defenderTag": "#QUJGUYVYQ",
+              "stars": 2,
+              "destructionPercentage": 83,
+              "order": 58,
+              "duration": 99
+            }
           },
           {
             "tag": "#GCYLCGCPJ",
@@ -12627,63 +12663,63 @@
       }
     },
     "#8RUGY0C28": {
-      "state": "inWar",
+      "state": "warEnded",
       "teamSize": 30,
       "startTime": "20261208T112559.000Z",
       "endTime": "20261209T112559.000Z",
       "clan": {
         "tag": "#2QU2LUUR0",
         "name": "la de zague",
-        "stars": 25,
-        "destructionPercentage": 34.5,
-        "attacks": 12
+        "stars": 46,
+        "destructionPercentage": 61.1,
+        "attacks": 22
       },
       "opponent": {
         "tag": "#VQYQGUPG",
         "name": "jack sparrow",
-        "stars": 86,
-        "destructionPercentage": 95.6,
-        "attacks": 29
+        "stars": 89,
+        "destructionPercentage": 98.93333333333334,
+        "attacks": 30
       }
     },
     "#8RUGY0UYL": {
-      "state": "inWar",
+      "state": "warEnded",
       "teamSize": 30,
       "startTime": "20261208T112611.000Z",
       "endTime": "20261209T112611.000Z",
       "clan": {
         "tag": "#200JV2UCQ",
         "name": "Türkiye",
-        "stars": 83,
-        "destructionPercentage": 94.4,
-        "attacks": 29
+        "stars": 86,
+        "destructionPercentage": 97.73333333333333,
+        "attacks": 30
       },
       "opponent": {
         "tag": "#2RGYQUJV8",
         "name": "NONSTOP",
-        "stars": 31,
-        "destructionPercentage": 42.43333333333333,
-        "attacks": 16
+        "stars": 65,
+        "destructionPercentage": 82.2,
+        "attacks": 29
       }
     },
     "#8RUGY0VRJ": {
-      "state": "inWar",
+      "state": "warEnded",
       "teamSize": 30,
       "startTime": "20261208T112626.000Z",
       "endTime": "20261209T112626.000Z",
       "clan": {
         "tag": "#P8JU8L8Y",
         "name": "Kamikaze Sensai",
-        "stars": 2,
-        "destructionPercentage": 2.2,
-        "attacks": 1
+        "stars": 46,
+        "destructionPercentage": 61.7,
+        "attacks": 24
       },
       "opponent": {
         "tag": "#2G9PLJ2VR",
         "name": "soltan",
-        "stars": 57,
-        "destructionPercentage": 67.33333333333333,
-        "attacks": 22
+        "stars": 77,
+        "destructionPercentage": 90.46666666666667,
+        "attacks": 29
       }
     }
   }

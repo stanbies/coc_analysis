@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-09T03:17:03.278421+00:00",
+  "last_updated": "2026-12-09T20:00:43.765413+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -4879,11 +4879,11 @@
       "name": "kenji",
       "tag": "#2LRURCY92",
       "current_th": 18,
-      "total_attacks": 13,
-      "total_stars": 35,
-      "total_destruction": 1217.0,
+      "total_attacks": 14,
+      "total_stars": 37,
+      "total_destruction": 1300.0,
       "three_stars": 9,
-      "two_stars": 4,
+      "two_stars": 5,
       "one_star": 0,
       "zero_stars": 0,
       "wars_participated": 17,
@@ -5015,6 +5015,16 @@
           "date": "2026-12-07T10:53:47+00:00",
           "stars": 2,
           "destruction": 92,
+          "defender_th": 19,
+          "attacker_th": 18,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round7_#8RUGY0RJU",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-08T11:25:42+00:00",
+          "stars": 2,
+          "destruction": 83,
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
@@ -6035,10 +6045,10 @@
       "name": "nicolassss",
       "tag": "#8CGPQYG88",
       "current_th": 18,
-      "total_attacks": 13,
-      "total_stars": 34,
-      "total_destruction": 1213.0,
-      "three_stars": 8,
+      "total_attacks": 14,
+      "total_stars": 37,
+      "total_destruction": 1313.0,
+      "three_stars": 9,
       "two_stars": 5,
       "one_star": 0,
       "zero_stars": 0,
@@ -6174,6 +6184,16 @@
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "cwl_2026-12-01_round7_#8RUGY0RJU",
+          "war_type": "CWL_2026-12-01",
+          "date": "2026-12-08T11:25:42+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 18,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -6819,10 +6839,10 @@
     "cwl_2026-12-01": {
       "season": "2026-12-01",
       "wars_analyzed": 7,
-      "total_attacks": 205,
-      "total_stars": 501,
-      "recorded_date": "2026-12-09T03:17:02.881732+00:00",
-      "complete": false
+      "total_attacks": 207,
+      "total_stars": 506,
+      "recorded_date": "2026-12-09T20:00:43.313458+00:00",
+      "complete": true
     }
   },
   "wars": {},
