@@ -2,7 +2,7 @@ import GameIcon, { IconName } from './GameIcon';
 
 interface TabHeroProps {
   // Colour scheme, matching the tab's scenery
-  variant: 'players' | 'wars' | 'capital';
+  variant: 'players' | 'wars' | 'cwl' | 'capital';
   icon: IconName;
   title: string;
   subtitle?: React.ReactNode;
@@ -41,7 +41,7 @@ export function HeroStat({ icon, imageUrl, label, value, detail }: HeroStatProps
         // eslint-disable-next-line @next/next/no-img-element -- remote API image
         ? <img src={imageUrl} alt="" width={36} height={36} className="shrink-0 object-contain" />
         : <GameIcon name={icon} size={36} />}
-      <div className="min-w-0">
+      <div className="min-w-0 max-w-full">
         <p className="coc-text text-xs opacity-90">{label}</p>
         <p className="coc-text text-base sm:text-xl leading-tight break-words">{value}</p>
         {detail && <p className="coc-text text-[11px] opacity-85 truncate">{detail}</p>}

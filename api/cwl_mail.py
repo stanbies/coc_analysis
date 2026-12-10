@@ -27,7 +27,7 @@ import urllib.parse
 
 from coc_api import get_clan_info, get_cwl_group, get_cwl_war, get_player_info
 from config import CLAN_TAG, CWL_RECAPS_SENT_FILE, MAIL_ADDRESS, MAIL_PREVIEW_DIR
-from cwl import (awards, build_season, clan_totals, is_finished, load_season, our_rounds,
+from cwl import (awards, build_season, clan_totals, is_finished, is_weak, load_season, our_rounds,
                  player_stats, standings, star_ranking)
 from mail_art import GOLD, MailArt
 from mailer import Mailer, build_message, load_sent_log, record_sent
@@ -269,16 +269,39 @@ def rating_cell(rating: float | None) -> tuple[str, str] | str:
     return (number(rating, 1), GREEN if rating >= 7.5 else RED if rating < 5.5 else INK)
 
 
-def verdict(name: str, rating: float) -> str:
+def verdict(player: dict, name: str) -> str:
+    rating, missed = player["rating"], player["missed"]
+    slipped = missed or any(map(is_weak, player["matches"]))
     if rating >= 8.5:
-        return "Wereldklasse. Een sterkhouder waar elke ploeg van droomt."
-    if rating >= 7.5:
-        return "Sterke competitie. Een vaste waarde in de ploeg."
-    if rating >= 6.5:
-        return "Degelijk. Geen uitschieters, wel betrouwbaar."
-    if rating >= 5.5:
-        return f"Wisselvallig. Dat er meer in zit, bewees {name} zelf op de beste speeldagen."
-    return "Een competitie om snel te vergeten. Volgende maand revanche."
+        text = "Wereldklasse. Een sterkhouder waar elke ploeg van droomt."
+    elif rating >= 7.5:
+        text = "Sterke competitie. Een vaste waarde in de ploeg."
+    elif rating >= 6.5:
+        text = ("Degelijk, maar met misstappen die er volgende maand uit moeten." if slipped else
+                "Degelijk. Geen uitschieters, wel betrouwbaar.")
+    elif rating >= 5.5:
+        text = ("Te wisselvallig. Dit moet volgende maand beter." if slipped else
+                f"Wisselvallig. Dat er meer in zit, bewees {name} zelf op de beste speeldagen.")
+    else:
+        text = f"Onvoldoende. Zo helpt {name} de ploeg niet vooruit. Volgende maand moet dit echt beter."
+    return text + (" En wie in de basis staat, valt aan. Altijd." if missed else "")
+
+
+def criticism(player: dict, name: str) -> list[str]:
+    """The strict part: every attack of one star or less and every missed attack, by war day."""
+    paragraphs = []
+    weak = [m for m in player["matches"] if is_weak(m)]
+    if weak:
+        days = join([f"speeldag {m['round']} tegen {m['opponent']} ({STAR_WORDS[m['attack']['stars']]}, "
+                     f"{m['attack']['destruction']}%)" for m in weak])
+        paragraphs.append(f"Ondermaats: {days}. Eén ster of minder is in CWL een mislukte aanval, "
+                          "ook tegen een hogere Town Hall.")
+    missed = [m for m in player["matches"] if m["missed"]]
+    if missed:
+        days = join([f"speeldag {m['round']} tegen {m['opponent']}" for m in missed])
+        paragraphs.append(f"Onaanvaardbaar: {name} viel niet aan op {days}. Dat is het laagst mogelijke cijfer. "
+                          "Die plaats in de line-up had naar iemand anders kunnen gaan.")
+    return paragraphs
 
 
 def player_section(recap: dict, tag: str, name: str) -> dict:
@@ -313,18 +336,19 @@ def player_section(recap: dict, tag: str, name: str) -> dict:
     elif rated:
         best = max(rated, key=lambda m: (m["rating"], -m["round"]))
         worst = min(rated, key=lambda m: (m["rating"], m["round"]))
-        a = best["attack"]
-        form = [f"Hoogtepunt was speeldag {best['round']} tegen {best['opponent']}: {STAR_WORDS[a['stars']]} "
-                f"op een TH{a['defenderTh']}, goed voor een {number(best['rating'], 1)}."]
-        if worst["rating"] <= best["rating"] - 1:
-            if worst["missed"]:
-                form.append(f"Het dieptepunt: op speeldag {worst['round']} tegen {worst['opponent']} "
-                            "bleef de aanval liggen.")
-            else:
-                w = worst["attack"]
-                form.append(f"Minder ging het op speeldag {worst['round']} tegen {worst['opponent']}: "
-                            f"{STAR_WORDS[w['stars']]} en {w['destruction']}%, een {number(worst['rating'], 1)}.")
-        paragraphs.append(" ".join(form))
+        form = []
+        if best["attack"] and not is_weak(best):
+            a = best["attack"]
+            form.append(f"Hoogtepunt was speeldag {best['round']} tegen {best['opponent']}: {STAR_WORDS[a['stars']]} "
+                        f"op een TH{a['defenderTh']}, goed voor een {number(best['rating'], 1)}.")
+        # Weak and missed attacks get their own paragraphs right after this one
+        if worst["rating"] <= best["rating"] - 1 and worst["attack"] and not is_weak(worst):
+            w = worst["attack"]
+            form.append(f"Minder ging het op speeldag {worst['round']} tegen {worst['opponent']}: "
+                        f"{STAR_WORDS[w['stars']]} en {w['destruction']}%, een {number(worst['rating'], 1)}.")
+        if form:
+            paragraphs.append(" ".join(form))
+        paragraphs += criticism(player, name)
     if len(rated) >= 4:
         half = len(rated) // 2
         first = sum(m["rating"] for m in rated[:half]) / half
@@ -332,7 +356,8 @@ def player_section(recap: dict, tag: str, name: str) -> dict:
         if second - first >= 1:
             paragraphs.append(f"{name} groeide in de competitie: de tweede helft was duidelijk sterker dan de eerste.")
         elif first - second >= 1:
-            paragraphs.append(f"Na een sterke start zakte {name} in de slotfase wat terug.")
+            paragraphs.append(f"Na een sterke start zakte {name} in de slotfase wat terug." if first >= 7 else
+                              f"De tweede helft van de competitie was nog zwakker dan de eerste.")
 
     if attacks:
         rank = next(i for i, p in enumerate(recap["ranking"], 1) if p["tag"] == tag)
@@ -343,9 +368,6 @@ def player_section(recap: dict, tag: str, name: str) -> dict:
         if player["hitUpStars"]:
             line += f" Opvallend: {player['hitUpStars']} van die sterren kwamen tegen een hogere Town Hall."
         paragraphs.append(line)
-    if player["missed"]:
-        paragraphs.append(f"Minpunt: {plural(player['missed'], 'keer', 'keer')} bleef de aanval liggen, "
-                          "en dat kost de ploeg sterren.")
     defenses = player["defenses"]
     if defenses:
         conceded = sum(d["stars"] for d in defenses) / len(defenses)
@@ -372,7 +394,7 @@ def player_section(recap: dict, tag: str, name: str) -> dict:
         **section,
         "tiles": tiles,
         "paragraphs": paragraphs,
-        "verdict": verdict(name, player["rating"]) if player["rating"] is not None else None,
+        "verdict": verdict(player, name) if player["rating"] is not None else None,
         "tables": [{"title": "Rapportcijfers", "headers": ["Speeldag", "Tegenstander", "Aanval", "Cijfer"],
                     "rows": rows}],
     }

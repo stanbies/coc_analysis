@@ -21,6 +21,15 @@ export const LIGHT = {
   tick: { fill: '#6b6a5c', fontSize: 12 },
 };
 
+// One CWL attack, by result. The same status palette as the war results; every
+// cell also carries its star count or a cross, so colour is never the only cue.
+export const ATTACK_STYLE = {
+  three: { background: '#0ca30c', color: '#ffffff' },
+  two: { background: '#fab219', color: '#0b0b0b' },
+  weak: { background: '#d03b3b', color: '#ffffff' },
+  missed: { background: '#1b1208', color: '#ffffff' },
+};
+
 export interface TooltipRow { name: string; value: string; color: string }
 
 // Values lead, series names follow, each keyed with a short line in its colour

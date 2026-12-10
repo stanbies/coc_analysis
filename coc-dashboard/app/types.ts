@@ -269,6 +269,8 @@ export interface DashboardData {
   rushMethod?: RushMethod; // absent in exports from before Oct 2026
   rankedHistory?: RankedWeek[]; // absent in exports from before Nov 2026
   rankedBenchmarks?: Record<string, number>; // Town Hall -> minimum league
+  cwlSeasons?: CwlSeason[]; // absent in exports from before 10 Dec 2026
+  cwlRatingRules?: CwlRatingRules;
   statistics: Statistics;
 }
 
@@ -306,4 +308,51 @@ export interface RankedWeek {
   start: string; // Monday of that week, YYYY-MM-DD
   // By player tag; members who joined later or left are missing from some weeks
   players: Record<string, RankedWeekPlayer | undefined>;
+}
+
+// Clan War League seasons, newest first (api/cwl.py season_export())
+export interface CwlMatch {
+  round: number;
+  missed: boolean; // in the lineup, war over, no attack
+  stars: number | null; // null without an attack (missed, or still to come)
+  destruction: number | null;
+  townHallLevel: number | null;
+  targetTownHallLevel: number | null;
+  rating: number | null; // score for this war day, 1-10; null while the attack can still come
+}
+
+export interface CwlPlayer {
+  tag: string;
+  name: string;
+  townHallLevel: number;
+  rank: number | null; // null with too few war days to be ranked
+  rating: number | null; // average score over the war days
+  stars: number;
+  destruction: number; // summed over the attacks
+  matches: CwlMatch[]; // only the war days in the lineup
+}
+
+export interface CwlSeason {
+  season: string; // e.g. 2026-12-01
+  finished: boolean;
+  league: string | null;
+  position: number;
+  clans: number;
+  wins: number;
+  draws: number;
+  losses: number;
+  rounds: { round: number; opponent: string; state: string; stars: number; opponentStars: number }[];
+  players: CwlPlayer[]; // best score first
+}
+
+// The rating constants from api/cwl.py (rating_rules())
+export interface CwlRatingRules {
+  byStars: Record<string, number>;
+  missed: number;
+  nearThree: number;
+  hitUp: number;
+  hitDown: number;
+  held: number;
+  weakStars: number; // this many stars or fewer is a weak attack
+  minRatedDays: number;
 }

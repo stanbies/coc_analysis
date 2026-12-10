@@ -20,11 +20,12 @@ import PlayersTable from './PlayersTable';
 import THDistributionChart from './THDistributionChart';
 import RushAnalysisChart from './RushAnalysisChart';
 import WarLogTable from './WarLogTable';
+import CwlTab from './CwlTab';
 import { CapitalLootCard, LastRaidCard, LootPerAttackCard, RaidsCompletedCard } from './CapitalCharts';
 import GameIcon, { IconName } from './GameIcon';
 
-type Tab = 'overview' | 'players' | 'wars' | 'capital';
-const TABS: Tab[] = ['overview', 'players', 'wars', 'capital'];
+type Tab = 'overview' | 'players' | 'wars' | 'cwl' | 'capital';
+const TABS: Tab[] = ['overview', 'players', 'wars', 'cwl', 'capital'];
 
 // The active tab lives in the URL hash (#wars), so tabs can be linked to and
 // the back button moves between them. The server always renders the overview.
@@ -68,21 +69,22 @@ export default function Dashboard({ data }: { data: DashboardData }) {
           : <CompactHeader clan={clan} />}
 
         {/* Navigation Tabs */}
-        <nav className="grid grid-cols-4 gap-2 sm:flex sm:gap-3 mb-6 px-1 pt-1 pb-3">
+        <nav className="grid grid-cols-5 gap-1.5 sm:flex sm:gap-3 mb-6 px-1 pt-1 pb-3">
           {([
             { id: 'overview', label: 'Overview', icon: 'townHall' },
             { id: 'players', label: 'Players', icon: 'barbarian' },
             { id: 'wars', label: 'Wars', icon: 'clanWar' },
+            { id: 'cwl', label: 'CWL', icon: 'cwl' },
             { id: 'capital', label: 'Capital', icon: 'capitalHall' },
           ] satisfies { id: Tab; label: string; icon: IconName }[]).map(tab => (
             <button
               key={tab.id}
               onClick={() => setActiveTab(tab.id)}
               aria-current={activeTab === tab.id ? 'page' : undefined}
-              className={`coc-btn ${activeTab === tab.id ? 'coc-btn-gold' : ''} flex flex-col sm:flex-row items-center gap-0.5 sm:gap-2 px-1 sm:px-5 py-1.5 sm:py-2 whitespace-nowrap`}
+              className={`coc-btn ${activeTab === tab.id ? 'coc-btn-gold' : ''} flex flex-col sm:flex-row items-center gap-0.5 sm:gap-2 px-0.5 sm:px-5 py-1.5 sm:py-2 whitespace-nowrap`}
             >
               <GameIcon name={tab.icon} size={28} />
-              <span className="coc-text text-sm sm:text-lg">{tab.label}</span>
+              <span className="coc-text text-[11px] sm:text-lg">{tab.label}</span>
             </button>
           ))}
         </nav>
@@ -223,6 +225,16 @@ export default function Dashboard({ data }: { data: DashboardData }) {
 
             <WarLogTable warLog={warLog} />
           </div>
+        )}
+
+        {/* CWL Tab */}
+        {activeTab === 'cwl' && (
+          <CwlTab
+            seasons={data.cwlSeasons ?? []}
+            rules={data.cwlRatingRules}
+            players={players}
+            onPlayerClick={setSelectedPlayer}
+          />
         )}
 
         {/* Capital Tab */}

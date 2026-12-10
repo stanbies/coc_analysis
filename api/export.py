@@ -5,6 +5,7 @@ import os
 from collections import defaultdict
 
 from config import BENCHMARKS_FILE, DASHBOARD_DATA_FILE
+from cwl import load_seasons, rating_rules, season_export
 from history import utc_now
 from ranked import load_snapshots, load_th_table, ranked_history_export
 from rush import get_max_level_for_th, rush_method
@@ -263,6 +264,9 @@ def export_dashboard_data(clan: dict, players_data: list, rush_reports: list,
         # Town Hall, for the Players tab (written by the weekly ranked workflow)
         'rankedHistory': ranked_history_export(load_snapshots()),
         'rankedBenchmarks': {str(th): league for th, league in sorted(load_th_table(BENCHMARKS_FILE).items())},
+        # CWL archive, newest season first, for the CWL tab
+        'cwlSeasons': [season_export(s) for s in load_seasons()],
+        'cwlRatingRules': rating_rules(),
         'statistics': {
             'thDistribution': dict(th_distribution),
             'roleDistribution': dict(role_distribution),

@@ -1,6 +1,8 @@
 """Tests for the CWL archive, standings and recap mail. Run: pytest api/"""
 
-from cwl import build_season, is_finished, match_rating, player_stats, standings
+import json
+
+from cwl import build_season, is_finished, match_rating, player_stats, season_export, standings
 from cwl_mail import build_recap, compose_mail, render_html, render_text
 from mail_art import MailArt
 from mailer import build_message
@@ -94,14 +96,23 @@ def test_match_ratings_like_a_football_paper():
     one, two = stats["#US1"]["matches"], stats["#US2"]["matches"]
     # 3 stars on a higher TH (+1) and the base held (+0.5); 2 stars at 80% with the base held
     assert [m["rating"] for m in one] == [9.5, 6.5] and stats["#US1"]["rating"] == 8.0
-    # missed attack; 0 stars on a higher TH and the base three-starred
-    assert [m["rating"] for m in two] == [3.0, 5.0]
+    # missed attack; 0 stars on a higher TH (no bonus for that) and the base three-starred
+    assert [m["rating"] for m in two] == [1.0, 2.0]
+
+
+def test_strict_ratings_for_weak_and_missed_attacks():
+    attack = {"stars": 1, "destruction": 95, "th": 16, "defenderTh": 18}
+    match = {"attack": attack, "missed": False, "conceded": None}
+    assert match_rating(match) == 3.0  # hitting up doesn't soften one star
+    assert match_rating({**match, "attack": {**attack, "stars": 2}}) == 7.5
+    # A good defence doesn't soften a missed attack
+    assert match_rating({"attack": None, "missed": True, "conceded": 0}) == 1.0
 
 
 def test_attack_still_to_come_has_no_rating():
     stats = player_stats(season(round2_state="inWar"))
     assert stats["#US1"]["matches"][1]["rating"] == 6.5  # attacked already
-    assert stats["#US2"]["matches"][1]["rating"] == 5.0
+    assert stats["#US2"]["matches"][1]["rating"] == 2.0
     assert match_rating({**stats["#US2"]["matches"][1], "attack": None, "missed": False}) is None
 
 
@@ -117,6 +128,39 @@ def test_mail_reads_as_a_season_report_with_player_analysis():
     assert "Met 5 sterren eindigt Een op plaats 1 van 2 in het interne klassement." in text
     assert "Ons oordeel: Sterke competitie." in text
     assert "- Topschutter: US1, met 5 sterren uit 2 aanvallen." in text  # war names win over the roster
+
+
+def test_mail_is_strict_about_weak_and_missed_attacks():
+    text = render_text(compose_mail(build_recap(season()), "#US2", "Twee"))
+    assert "Onaanvaardbaar: Twee viel niet aan op speeldag 1 tegen A." in text
+    assert "Ondermaats: speeldag 2 tegen B (geen ster, 30%)." in text
+    assert "Hoogtepunt" not in text and "Ons oordeel: Onvoldoende." in text
+    clean = render_text(compose_mail(build_recap(season()), "#US1", "Een"))
+    assert "Onaanvaardbaar" not in clean and "Ondermaats" not in clean
+
+
+def test_mail_for_a_player_who_only_missed_attacks():
+    s = season()
+    s["wars"]["#W2"]["opponent"]["members"][1]["attacks"] = []
+    text = render_text(compose_mail(build_recap(s), "#US2", "Twee"))
+    assert "viel niet aan op speeldag 1 tegen A en speeldag 2 tegen B." in text
+
+
+def test_dashboard_export_ranks_players_and_keeps_every_war_day():
+    export = season_export(season())
+    assert (export["position"], export["clans"], export["finished"]) == (2, 3, True)
+    assert [(p["tag"], p["rank"], p["rating"]) for p in export["players"]] == [("#US1", 1, 8.0), ("#US2", 2, 1.5)]
+    missed, weak = export["players"][1]["matches"]
+    assert missed["missed"] and missed["stars"] is None and missed["rating"] == 1.0
+    assert (weak["stars"], weak["targetTownHallLevel"], weak["rating"]) == (0, 17, 2.0)
+    json.dumps(export)
+
+
+def test_dashboard_export_leaves_open_attacks_open():
+    s = season(round2_state="inWar")
+    s["wars"]["#W2"]["opponent"]["members"][1]["attacks"] = []
+    open_match = season_export(s)["players"][1]["matches"][1]
+    assert not open_match["missed"] and open_match["stars"] is None and open_match["rating"] is None
 
 
 def test_mail_for_players_outside_the_lineup():

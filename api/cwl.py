@@ -16,12 +16,18 @@ WIN_BONUS = 10
 
 # Rapportcijfer (1-10) for one war day, like a football paper's player rating:
 # a base per stars, adjusted for the target's Town Hall and for the defence.
-RATING_BY_STARS = {3: 8.0, 2: 6.0, 1: 5.0, 0: 4.0}
-RATING_MISSED = 3.0          # in the lineup, attack not used
+# Strict on purpose (the clan asked for it): one star or less is a clear fail
+# whatever the target, and a missed attack gets the lowest mark, no bonuses.
+RATING_BY_STARS = {3: 8.0, 2: 6.0, 1: 3.0, 0: 2.0}
+RATING_MISSED = 1.0          # in the lineup, attack not used
 RATING_NEAR_THREE = 0.5      # two stars with at least 90% destruction
-RATING_HIT_UP = 1.0          # target has a higher Town Hall
+RATING_HIT_UP = 1.0          # target has a higher Town Hall, from two stars
 RATING_HIT_DOWN = -0.5       # three stars on a lower Town Hall
 RATING_HELD = 0.5            # attacked, but nobody three-starred the base
+WEAK_STARS = 1               # this many stars or fewer is a weak attack
+
+# War days with a rating needed for a place in the ranking
+MIN_RATED_DAYS = 4
 
 
 def _side(side: dict, members: bool) -> dict:
@@ -76,6 +82,20 @@ def load_season(season: str | None = None) -> dict | None:
             with open(os.path.join(directory, names[-1]), "r", encoding="utf-8") as f:
                 return json.load(f)
     return None
+
+
+def load_seasons() -> list[dict]:
+    """Every saved season, newest first; local output wins over the committed copy."""
+    paths = {}
+    for directory in (PUBLISHED_CWL_DIR, CWL_DIR):
+        if os.path.isdir(directory):
+            paths.update({n: os.path.join(directory, n) for n in os.listdir(directory)
+                          if n.endswith(".json") and n[0].isdigit()})
+    seasons = []
+    for name in sorted(paths, reverse=True):
+        with open(paths[name], "r", encoding="utf-8") as f:
+            seasons.append(json.load(f))
+    return seasons
 
 
 def save_season(group: dict, wars: dict, clan_tag: str, war_league: dict | None):
@@ -226,20 +246,22 @@ def match_rating(match: dict) -> float | None:
     """Rapportcijfer for one war day; None while the attack can still come."""
     attack = match["attack"]
     if attack is None:
-        if not match["missed"]:
-            return None
-        rating = RATING_MISSED
-    else:
-        rating = RATING_BY_STARS[attack["stars"]]
-        if attack["stars"] == 2 and attack["destruction"] >= 90:
-            rating += RATING_NEAR_THREE
-        if attack["defenderTh"] > attack["th"]:
-            rating += RATING_HIT_UP
-        elif attack["stars"] == 3 and attack["defenderTh"] < attack["th"]:
-            rating += RATING_HIT_DOWN
+        return RATING_MISSED if match["missed"] else None
+    rating = RATING_BY_STARS[attack["stars"]]
+    if attack["stars"] == 2 and attack["destruction"] >= 90:
+        rating += RATING_NEAR_THREE
+    if attack["defenderTh"] > attack["th"] and attack["stars"] > WEAK_STARS:
+        rating += RATING_HIT_UP
+    elif attack["stars"] == 3 and attack["defenderTh"] < attack["th"]:
+        rating += RATING_HIT_DOWN
     if match["conceded"] is not None and match["conceded"] < 3:
         rating += RATING_HELD
     return max(1.0, min(10.0, rating))
+
+
+def is_weak(match: dict) -> bool:
+    """Attacked, but with one star or less."""
+    return match["attack"] is not None and match["attack"]["stars"] <= WEAK_STARS
 
 
 def clan_totals(season: dict, stats: dict) -> dict:
@@ -262,14 +284,18 @@ def clan_totals(season: dict, stats: dict) -> dict:
     }
 
 
+def rated_days(player: dict) -> int:
+    return sum(m["rating"] is not None for m in player["matches"])
+
+
 def awards(stats: dict) -> dict:
     """Clan awards; a key is missing when nobody qualifies."""
     played = [p for p in stats.values() if p["attacks"]]
     result = {}
     if played:
         result["mvp"] = max(played, key=lambda p: (p["stars"], p["destructionTotal"]))
-    # Player of the month: best average rapportcijfer over at least 4 war days
-    regulars = [p for p in played if sum(m["rating"] is not None for m in p["matches"]) >= 4]
+    # Player of the month: best average rapportcijfer over enough war days
+    regulars = [p for p in played if rated_days(p) >= MIN_RATED_DAYS]
     if regulars:
         result["best"] = max(regulars, key=lambda p: (p["rating"], p["stars"]))
     perfect = [p for p in played if len(p["attacks"]) >= 4 and p["threeStars"] == len(p["attacks"])]
@@ -289,3 +315,63 @@ def star_ranking(stats: dict) -> list[dict]:
     """Players who attacked, best first."""
     return sorted((p for p in stats.values() if p["attacks"]),
                   key=lambda p: (-p["stars"], -p["destructionTotal"]))
+
+
+# --- Dashboard export --------------------------------------------------------
+
+def rating_rules() -> dict:
+    """The rating constants, so the dashboard explains the score from the same numbers."""
+    return {
+        "byStars": {str(stars): rating for stars, rating in RATING_BY_STARS.items()},
+        "missed": RATING_MISSED,
+        "nearThree": RATING_NEAR_THREE,
+        "hitUp": RATING_HIT_UP,
+        "hitDown": RATING_HIT_DOWN,
+        "held": RATING_HELD,
+        "weakStars": WEAK_STARS,
+        "minRatedDays": MIN_RATED_DAYS,
+    }
+
+
+def season_export(season: dict) -> dict:
+    """One season for the dashboard's CWL tab: our result and every player's score per war day."""
+    stats = player_stats(season)
+    rounds = our_rounds(season)
+    table = standings(season)
+    ours = next(r for r in table if r["tag"] == season["clanTag"])
+    played = [p for p in stats.values() if p["lineups"]]
+    # Early in a running season nobody has enough days yet, so ask for fewer
+    ended = sum(r["war"]["state"] == "warEnded" for r in rounds)
+    needed = max(1, min(MIN_RATED_DAYS, ended))
+    order = sorted(played, key=lambda p: (-(p["rating"] or 0), -p["stars"], -p["destructionTotal"]))
+    ranks = {p["tag"]: i for i, p in enumerate((p for p in order if rated_days(p) >= needed), 1)}
+    return {
+        "season": season["season"],
+        "finished": is_finished(season),
+        "league": season.get("warLeague"),
+        "position": ours["position"],
+        "clans": len(table),
+        "wins": ours["wins"],
+        "draws": ours["draws"],
+        "losses": ours["losses"],
+        "rounds": [{"round": r["round"], "opponent": r["them"]["name"], "state": r["war"]["state"],
+                    "stars": r["us"]["stars"], "opponentStars": r["them"]["stars"]} for r in rounds],
+        "players": [{
+            "tag": p["tag"],
+            "name": p["name"],
+            "townHallLevel": p["th"],
+            "rank": ranks.get(p["tag"]),  # None with too few war days
+            "rating": None if p["rating"] is None else round(p["rating"], 1),
+            "stars": p["stars"],
+            "destruction": p["destructionTotal"],
+            "matches": [{
+                "round": m["round"],
+                "missed": m["missed"],
+                "stars": m["attack"] and m["attack"]["stars"],
+                "destruction": m["attack"] and m["attack"]["destruction"],
+                "townHallLevel": m["attack"] and m["attack"]["th"],
+                "targetTownHallLevel": m["attack"] and m["attack"]["defenderTh"],
+                "rating": m["rating"],
+            } for m in p["matches"]],
+        } for p in order],
+    }

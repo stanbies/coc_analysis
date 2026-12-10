@@ -26,6 +26,7 @@ A GitHub Action (`.github/workflows/update-data.yml`) runs the scraper every 6 h
 - **Overview Tab**: Key stats, TH distribution, rush analysis charts
 - **Players Tab**: Sortable/filterable table with all members
 - **Wars Tab**: War log with results, stars, destruction
+- **CWL Tab**: Scoreboard per Clan War League season, with every player's score per war day, and a Wall of Shame for missed and one-star attacks
 - **Capital Tab**: Raid statistics and top contributors
 - **Player Details Modal**: Click any player for detailed breakdown
 - **Rush Analysis**: Visual indicators for rushed players

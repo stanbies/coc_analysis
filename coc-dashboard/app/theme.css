@@ -80,6 +80,12 @@
     linear-gradient(180deg, rgba(25, 6, 0, 0.3), rgba(25, 6, 0, 0.6)),
     url('/backgrounds/war.jpg');
 }
+/* Same battlefield as the Wars tab, in the league's purple */
+.scene-cwl::before {
+  background-image:
+    linear-gradient(180deg, rgba(32, 10, 60, 0.55), rgba(20, 6, 40, 0.8)),
+    url('/backgrounds/war.jpg');
+}
 .scene-capital::before {
   background-image:
     linear-gradient(180deg, rgba(10, 30, 60, 0.1), rgba(10, 30, 60, 0.55)),
@@ -128,6 +134,11 @@
   background:
     radial-gradient(ellipse 70% 90% at 15% 0%, rgba(255, 130, 40, 0.35), transparent 60%),
     linear-gradient(180deg, #7d2b1c, #3b120c);
+}
+.coc-hero-cwl {
+  background:
+    radial-gradient(ellipse 70% 90% at 15% 0%, rgba(200, 140, 255, 0.35), transparent 60%),
+    linear-gradient(180deg, #5b3296, #2a1450);
 }
 .coc-hero-capital {
   background:
