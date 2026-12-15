@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T00:39:39.234085+00:00",
+  "lastUpdated": "2026-12-15T03:42:24.805196+00:00",
   "clan": {
     "tag": "#2J28LL2VU",
     "name": "Zwegerneet",
@@ -7473,7 +7473,7 @@
       "townHallLevel": 18,
       "townHallWeaponLevel": null,
       "expLevel": 231,
-      "trophies": 0,
+      "trophies": 28,
       "bestTrophies": 5647,
       "warStars": 1676,
       "attackWins": 0,
@@ -8059,7 +8059,7 @@
         },
         {
           "name": "Dragon Duke",
-          "level": 10,
+          "level": 11,
           "maxLevel": 25
         }
       ],
@@ -8733,13 +8733,13 @@
       ],
       "rushAnalysis": {
         "isRushed": true,
-        "rushScore": 53.9,
-        "rushPercentage": 14.3,
+        "rushScore": 52.9,
+        "rushPercentage": 14.1,
         "status": "🔴 Severely Rushed (Heroes)",
-        "heroScore": 27.0,
+        "heroScore": 26.0,
         "troopScore": 12.9,
         "spellScore": 14.0,
-        "totalMissingHeroLevels": 27,
+        "totalMissingHeroLevels": 26,
         "rushedHeroes": [
           {
             "name": "Barbarian King",
@@ -8761,9 +8761,9 @@
           },
           {
             "name": "Dragon Duke",
-            "current": 10,
+            "current": 11,
             "target": 20,
-            "missing": 10
+            "missing": 9
           }
         ],
         "rushedTroops": [
@@ -11766,7 +11766,7 @@
       "townHallLevel": 18,
       "townHallWeaponLevel": null,
       "expLevel": 214,
-      "trophies": 112,
+      "trophies": 127,
       "bestTrophies": 4412,
       "warStars": 681,
       "attackWins": 0,
@@ -13302,7 +13302,7 @@
       "townHallLevel": 18,
       "townHallWeaponLevel": null,
       "expLevel": 235,
-      "trophies": 27,
+      "trophies": 47,
       "bestTrophies": 5345,
       "warStars": 1204,
       "attackWins": 0,
@@ -22551,7 +22551,7 @@
         },
         {
           "name": "Grand Warden",
-          "level": 65,
+          "level": 66,
           "maxLevel": 70
         },
         {
@@ -26141,7 +26141,7 @@
       "bestTrophies": 3933,
       "warStars": 908,
       "attackWins": 0,
-      "defenseWins": 0,
+      "defenseWins": 1,
       "builderHallLevel": 9,
       "builderBaseTrophies": 2756,
       "bestBuilderBaseTrophies": 2969,
@@ -26302,10 +26302,10 @@
         {
           "name": "Unbreakable",
           "stars": 3,
-          "value": 667,
+          "value": 668,
           "target": 500,
           "info": "Successfully defend against 500 attacks",
-          "completionInfo": "Total defenses won: 667",
+          "completionInfo": "Total defenses won: 668",
           "village": "home"
         },
         {
@@ -42214,7 +42214,7 @@
         },
         {
           "name": "Headhunter",
-          "level": 2,
+          "level": 3,
           "maxLevel": 3
         },
         {
@@ -42638,11 +42638,11 @@
       ],
       "rushAnalysis": {
         "isRushed": true,
-        "rushScore": 46.3,
-        "rushPercentage": 13.0,
+        "rushScore": 46.0,
+        "rushPercentage": 12.8,
         "status": "🔴 Severely Rushed (Heroes)",
         "heroScore": 34.0,
-        "troopScore": 6.3,
+        "troopScore": 6.0,
         "spellScore": 6.0,
         "totalMissingHeroLevels": 34,
         "rushedHeroes": [
@@ -42718,12 +42718,6 @@
             "name": "Ice Golem",
             "current": 5,
             "target": 6,
-            "missing": 1
-          },
-          {
-            "name": "Headhunter",
-            "current": 2,
-            "target": 3,
             "missing": 1
           }
         ],
@@ -46839,7 +46833,7 @@
       "townHallLevel": 15,
       "townHallWeaponLevel": 1,
       "expLevel": 144,
-      "trophies": 0,
+      "trophies": 13,
       "bestTrophies": 2473,
       "warStars": 479,
       "attackWins": 0,
@@ -68431,14 +68425,14 @@
           "name": "tijlbal",
           "townhallLevel": 15,
           "mapPosition": 11,
-          "opponentAttacks": 1,
+          "opponentAttacks": 2,
           "bestOpponentAttack": {
-            "attackerTag": "#QUVVRL0C0",
+            "attackerTag": "#Y0CPCGRC8",
             "defenderTag": "#LLP2YLJ29",
             "stars": 2,
-            "destructionPercentage": 90,
-            "order": 13,
-            "duration": 103
+            "destructionPercentage": 98,
+            "order": 17,
+            "duration": 180
           }
         },
         {
@@ -68531,9 +68525,9 @@
         "medium": "https://api-assets.clashofclans.com/badges/200/ZXtMTw35UmkFtvez4NlFiop3sQJHpVIX047bXi615WM.png"
       },
       "clanLevel": 28,
-      "attacks": 5,
+      "attacks": 6,
       "stars": 13,
-      "destructionPercentage": 32.333332,
+      "destructionPercentage": 32.866665,
       "members": [
         {
           "tag": "#88UP0RLR2",
@@ -68627,6 +68621,16 @@
           "name": "танос",
           "townhallLevel": 15,
           "mapPosition": 11,
+          "attacks": [
+            {
+              "attackerTag": "#Y0CPCGRC8",
+              "defenderTag": "#LLP2YLJ29",
+              "stars": 2,
+              "destructionPercentage": 98,
+              "order": 17,
+              "duration": 180
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#9J0RPQ9C",
@@ -76597,7 +76601,7 @@
         "complete": true
       }
     },
-    "lastUpdated": "2026-12-15T00:39:39.225585+00:00"
+    "lastUpdated": "2026-12-15T03:42:24.797774+00:00"
   },
   "rushMethod": {
     "weights": {
@@ -81529,6 +81533,16 @@
             "attacks": 24,
             "maxAttacks": 24
           }
+        },
+        "#LLP2YLJ29": {
+          "league": 23,
+          "result": {
+            "league": 23,
+            "placement": 21,
+            "trophies": 549,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         }
       }
     },
@@ -82503,23 +82517,58 @@
       "players": {
         "#P2GV99R9": {
           "league": 34,
-          "townHallLevel": 19
+          "townHallLevel": 19,
+          "result": {
+            "league": 34,
+            "placement": 50,
+            "trophies": 920,
+            "attacks": 23,
+            "maxAttacks": 24
+          }
         },
         "#LJRP8QPPC": {
           "league": 33,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 33,
+            "placement": 83,
+            "trophies": 523,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#28VPLJQCY": {
           "league": 33,
-          "townHallLevel": 19
+          "townHallLevel": 19,
+          "result": {
+            "league": 33,
+            "placement": 95,
+            "trophies": 245,
+            "attacks": 2,
+            "maxAttacks": 18
+          }
         },
         "#2GJGRYCP0": {
           "league": 33,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 33,
+            "placement": 75,
+            "trophies": 613,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#JQ9GP2RP": {
           "league": 32,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 32,
+            "placement": 20,
+            "trophies": 755,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#8CGPQYG88": {
           "league": 32,
@@ -82527,7 +82576,14 @@
         },
         "#Y98J8J9VJ": {
           "league": 31,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 31,
+            "placement": 37,
+            "trophies": 645,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#8RUGYCVG9": {
           "league": 31,
@@ -82535,47 +82591,124 @@
         },
         "#R080CV0Q": {
           "league": 31,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 31,
+            "placement": 7,
+            "trophies": 877,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#PC8JQL9PJ": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 41,
+            "trophies": 501,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#PJJ099YG": {
           "league": 30,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 30,
+            "placement": 59,
+            "trophies": 445,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#8CRCQ92QV": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 74,
+            "trophies": 397,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#LVRQRQCR": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 51,
+            "trophies": 486,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#2LYLYGYU2": {
           "league": 30,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 30,
+            "placement": 3,
+            "trophies": 752,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#J9G8Q2L2": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 71,
+            "trophies": 398,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#Q8QY9JULJ": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 75,
+            "trophies": 413,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#2LRURCY92": {
           "league": 30,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 30,
+            "placement": 13,
+            "trophies": 694,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#8C8JU2LQV": {
           "league": 30,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 30,
+            "placement": 4,
+            "trophies": 707,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#9CRYUCRL": {
           "league": 29,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 29,
+            "placement": 48,
+            "trophies": 460,
+            "attacks": 13,
+            "maxAttacks": 14
+          }
         },
         "#88VCU9C8": {
           "league": 28,
@@ -82583,7 +82716,14 @@
         },
         "#8VCUC88VP": {
           "league": 29,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 29,
+            "placement": 57,
+            "trophies": 461,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#28GR98PC2": {
           "league": 29,
@@ -82591,19 +82731,47 @@
         },
         "#P2CVJUGL8": {
           "league": 29,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 29,
+            "placement": 21,
+            "trophies": 584,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#P2CVRCG0": {
           "league": 28,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 28,
+            "placement": 96,
+            "trophies": 180,
+            "attacks": 2,
+            "maxAttacks": 14
+          }
         },
         "#LYVLQ8C02": {
           "league": 28,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 28,
+            "placement": 16,
+            "trophies": 589,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#9J0RPQ9C": {
           "league": 27,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 27,
+            "placement": 36,
+            "trophies": 398,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#8PGLYQVV9": {
           "league": 27,
@@ -82611,31 +82779,80 @@
         },
         "#YYU2CQY2C": {
           "league": 25,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 25,
+            "placement": 20,
+            "trophies": 522,
+            "attacks": 10,
+            "maxAttacks": 12
+          }
         },
         "#G082YJJJL": {
           "league": 24,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 24,
+            "placement": 63,
+            "trophies": 310,
+            "attacks": 6,
+            "maxAttacks": 12
+          }
         },
         "#9CPLG0Y9C": {
           "league": 24,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 24,
+            "placement": 28,
+            "trophies": 431,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#YUP00J02V": {
           "league": 24,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 24,
+            "placement": 7,
+            "trophies": 620,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#PVYY9GJJP": {
           "league": 23,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 23,
+            "placement": 3,
+            "trophies": 658,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#9JQLPLCLV": {
           "league": 23,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 23,
+            "placement": 8,
+            "trophies": 642,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#2LY9RCUJP": {
           "league": 22,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 22,
+            "placement": 64,
+            "trophies": 346,
+            "attacks": 7,
+            "maxAttacks": 12
+          }
         },
         "#9U08VL8JU": {
           "league": 21,
@@ -82647,19 +82864,47 @@
         },
         "#V90LCPR0": {
           "league": 19,
-          "townHallLevel": 13
+          "townHallLevel": 13,
+          "result": {
+            "league": 19,
+            "placement": 56,
+            "trophies": 372,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#YUYVPQRP9": {
           "league": 18,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 18,
+            "placement": 83,
+            "trophies": 204,
+            "attacks": 3,
+            "maxAttacks": 10
+          }
         },
         "#2L98UV0U0": {
           "league": 18,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 18,
+            "placement": 7,
+            "trophies": 538,
+            "attacks": 10,
+            "maxAttacks": 10
+          }
         },
         "#GRL2GV0JR": {
           "league": 18,
-          "townHallLevel": 14
+          "townHallLevel": 14,
+          "result": {
+            "league": 18,
+            "placement": 18,
+            "trophies": 452,
+            "attacks": 10,
+            "maxAttacks": 10
+          }
         },
         "#LRQ0J2UJ": {
           "league": 17,
@@ -82679,7 +82924,248 @@
         },
         "#G8Y08920C": {
           "league": 14,
+          "townHallLevel": 13,
+          "result": {
+            "league": 14,
+            "placement": 19,
+            "trophies": 463,
+            "attacks": 10,
+            "maxAttacks": 10
+          }
+        },
+        "#9CGVPCJU2": {
+          "league": 10,
+          "townHallLevel": 12
+        },
+        "#R2QPVCGJY": {
+          "league": 8,
+          "townHallLevel": 10,
+          "result": {
+            "league": 8,
+            "placement": 72,
+            "trophies": 161,
+            "attacks": 8,
+            "maxAttacks": 8
+          }
+        },
+        "#YG9YYGY0Q": {
+          "league": 0,
+          "townHallLevel": 16,
+          "result": {
+            "league": 20,
+            "placement": 70,
+            "trophies": 182,
+            "attacks": 0,
+            "maxAttacks": 12
+          }
+        },
+        "#LLP2YLJ29": {
+          "league": 24,
+          "result": {
+            "league": 24,
+            "placement": 9,
+            "trophies": 606,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
+        }
+      }
+    },
+    {
+      "week": "2026-W51",
+      "start": "2026-12-14",
+      "players": {
+        "#P2GV99R9": {
+          "league": 34,
+          "townHallLevel": 19
+        },
+        "#JQ9GP2RP": {
+          "league": 33,
+          "townHallLevel": 18
+        },
+        "#LJRP8QPPC": {
+          "league": 33,
+          "townHallLevel": 17
+        },
+        "#2GJGRYCP0": {
+          "league": 33,
+          "townHallLevel": 18
+        },
+        "#28VPLJQCY": {
+          "league": 32,
+          "townHallLevel": 19
+        },
+        "#R080CV0Q": {
+          "league": 32,
+          "townHallLevel": 18
+        },
+        "#8CGPQYG88": {
+          "league": 32,
+          "townHallLevel": 18
+        },
+        "#8RUGYCVG9": {
+          "league": 31,
+          "townHallLevel": 18
+        },
+        "#8C8JU2LQV": {
+          "league": 31,
+          "townHallLevel": 18
+        },
+        "#2LRURCY92": {
+          "league": 31,
+          "townHallLevel": 18
+        },
+        "#2LYLYGYU2": {
+          "league": 31,
+          "townHallLevel": 18
+        },
+        "#Y98J8J9VJ": {
+          "league": 31,
+          "townHallLevel": 17
+        },
+        "#PC8JQL9PJ": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#8CRCQ92QV": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#J9G8Q2L2": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#PJJ099YG": {
+          "league": 30,
+          "townHallLevel": 16
+        },
+        "#LVRQRQCR": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#Q8QY9JULJ": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#P2CVJUGL8": {
+          "league": 29,
+          "townHallLevel": 17
+        },
+        "#8VCUC88VP": {
+          "league": 29,
+          "townHallLevel": 16
+        },
+        "#9CRYUCRL": {
+          "league": 29,
+          "townHallLevel": 16
+        },
+        "#LYVLQ8C02": {
+          "league": 29,
+          "townHallLevel": 16
+        },
+        "#28GR98PC2": {
+          "league": 29,
+          "townHallLevel": 17
+        },
+        "#88VCU9C8": {
+          "league": 28,
+          "townHallLevel": 18
+        },
+        "#P2CVRCG0": {
+          "league": 27,
+          "townHallLevel": 17
+        },
+        "#9J0RPQ9C": {
+          "league": 27,
+          "townHallLevel": 16
+        },
+        "#8PGLYQVV9": {
+          "league": 27,
+          "townHallLevel": 15
+        },
+        "#YYU2CQY2C": {
+          "league": 26,
+          "townHallLevel": 16
+        },
+        "#YUP00J02V": {
+          "league": 25,
+          "townHallLevel": 15
+        },
+        "#LLP2YLJ29": {
+          "league": 25,
+          "townHallLevel": 15
+        },
+        "#9CPLG0Y9C": {
+          "league": 25,
+          "townHallLevel": 16
+        },
+        "#9JQLPLCLV": {
+          "league": 24,
+          "townHallLevel": 16
+        },
+        "#PVYY9GJJP": {
+          "league": 24,
+          "townHallLevel": 16
+        },
+        "#G082YJJJL": {
+          "league": 24,
+          "townHallLevel": 15
+        },
+        "#2LY9RCUJP": {
+          "league": 22,
+          "townHallLevel": 15
+        },
+        "#9U08VL8JU": {
+          "league": 21,
+          "townHallLevel": 15
+        },
+        "#YG9YYGY0Q": {
+          "league": 20,
+          "townHallLevel": 16
+        },
+        "#8Q982L9": {
+          "league": 20,
+          "townHallLevel": 16
+        },
+        "#2L98UV0U0": {
+          "league": 19,
+          "townHallLevel": 15
+        },
+        "#29R2G0QJC": {
+          "league": 19,
+          "townHallLevel": 15
+        },
+        "#GRL2GV0JR": {
+          "league": 19,
+          "townHallLevel": 14
+        },
+        "#V90LCPR0": {
+          "league": 19,
           "townHallLevel": 13
+        },
+        "#YUYVPQRP9": {
+          "league": 18,
+          "townHallLevel": 15
+        },
+        "#LRQ0J2UJ": {
+          "league": 17,
+          "townHallLevel": 15
+        },
+        "#L9JQPCPV8": {
+          "league": 16,
+          "townHallLevel": 13
+        },
+        "#YG8Q92GJ9": {
+          "league": 15,
+          "townHallLevel": 13
+        },
+        "#G8Y08920C": {
+          "league": 15,
+          "townHallLevel": 13
+        },
+        "#8VVC8VRYL": {
+          "league": 14,
+          "townHallLevel": 14
         },
         "#9CGVPCJU2": {
           "league": 10,
@@ -82688,10 +83174,6 @@
         "#R2QPVCGJY": {
           "league": 8,
           "townHallLevel": 10
-        },
-        "#YG9YYGY0Q": {
-          "league": 0,
-          "townHallLevel": 16
         }
       }
     }
@@ -87401,8 +87883,8 @@
     "totalWarStars": 42984,
     "totalDonations": 23127,
     "totalCapitalContributions": 53689016,
-    "averageTrophies": 38.24,
+    "averageTrophies": 39.76,
     "rushedCount": 34,
-    "averageRushScore": 25.098000000000003
+    "averageRushScore": 25.072
   }
 }
