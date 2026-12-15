@@ -5685,6 +5685,17 @@
             "attacks": 24,
             "maxAttacks": 24
           }
+        },
+        "#LLP2YLJ29": {
+          "league": 23,
+          "leagueName": "P.E.K.K.A League 23",
+          "result": {
+            "league": 23,
+            "placement": 21,
+            "trophies": 549,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         }
       },
       "recorded_at": "2026-11-16T17:37:36.019774+00:00"
@@ -6959,35 +6970,70 @@
           "townHallLevel": 19,
           "league": 34,
           "leagueName": "Legend League III",
-          "trophies": 53
+          "trophies": 53,
+          "result": {
+            "league": 34,
+            "placement": 50,
+            "trophies": 920,
+            "attacks": 23,
+            "maxAttacks": 24
+          }
         },
         "#LJRP8QPPC": {
           "name": "San Deere",
           "townHallLevel": 17,
           "league": 33,
           "leagueName": "Electro League 33",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 33,
+            "placement": 83,
+            "trophies": 523,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#28VPLJQCY": {
           "name": "Quinten",
           "townHallLevel": 19,
           "league": 33,
           "leagueName": "Electro League 33",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 33,
+            "placement": 95,
+            "trophies": 245,
+            "attacks": 2,
+            "maxAttacks": 18
+          }
         },
         "#2GJGRYCP0": {
           "name": "oli",
           "townHallLevel": 18,
           "league": 33,
           "leagueName": "Electro League 33",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 33,
+            "placement": 75,
+            "trophies": 613,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#JQ9GP2RP": {
           "name": "laurens",
           "townHallLevel": 18,
           "league": 32,
           "leagueName": "Electro League 32",
-          "trophies": 577
+          "trophies": 577,
+          "result": {
+            "league": 32,
+            "placement": 20,
+            "trophies": 755,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#8CGPQYG88": {
           "name": "nicolassss",
@@ -7001,7 +7047,14 @@
           "townHallLevel": 17,
           "league": 31,
           "leagueName": "Electro League 31",
-          "trophies": 192
+          "trophies": 192,
+          "result": {
+            "league": 31,
+            "placement": 37,
+            "trophies": 645,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#8RUGYCVG9": {
           "name": "jari",
@@ -7015,77 +7068,154 @@
           "townHallLevel": 18,
           "league": 31,
           "leagueName": "Electro League 31",
-          "trophies": 12
+          "trophies": 12,
+          "result": {
+            "league": 31,
+            "placement": 7,
+            "trophies": 877,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#PC8JQL9PJ": {
           "name": "Andres",
           "townHallLevel": 17,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 55
+          "trophies": 55,
+          "result": {
+            "league": 30,
+            "placement": 41,
+            "trophies": 501,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#PJJ099YG": {
           "name": "El Sambi",
           "townHallLevel": 16,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 394
+          "trophies": 394,
+          "result": {
+            "league": 30,
+            "placement": 59,
+            "trophies": 445,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#8CRCQ92QV": {
           "name": "Nils",
           "townHallLevel": 17,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 58
+          "trophies": 58,
+          "result": {
+            "league": 30,
+            "placement": 74,
+            "trophies": 397,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#LVRQRQCR": {
           "name": "linters42O",
           "townHallLevel": 17,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 92
+          "trophies": 92,
+          "result": {
+            "league": 30,
+            "placement": 51,
+            "trophies": 486,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#2LYLYGYU2": {
           "name": "stan",
           "townHallLevel": 18,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 26
+          "trophies": 26,
+          "result": {
+            "league": 30,
+            "placement": 3,
+            "trophies": 752,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#J9G8Q2L2": {
           "name": "quinie cuck",
           "townHallLevel": 17,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 30,
+            "placement": 71,
+            "trophies": 398,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#Q8QY9JULJ": {
           "name": "bram",
           "townHallLevel": 17,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 30,
+            "placement": 75,
+            "trophies": 413,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#2LRURCY92": {
           "name": "kenji",
           "townHallLevel": 18,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 26
+          "trophies": 26,
+          "result": {
+            "league": 30,
+            "placement": 13,
+            "trophies": 694,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#8C8JU2LQV": {
           "name": "MrLarsDHG",
           "townHallLevel": 18,
           "league": 30,
           "leagueName": "Dragon League 30",
-          "trophies": 26
+          "trophies": 26,
+          "result": {
+            "league": 30,
+            "placement": 4,
+            "trophies": 707,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#9CRYUCRL": {
           "name": "LukasXIV",
           "townHallLevel": 16,
           "league": 29,
           "leagueName": "Dragon League 29",
-          "trophies": 26
+          "trophies": 26,
+          "result": {
+            "league": 29,
+            "placement": 48,
+            "trophies": 460,
+            "attacks": 13,
+            "maxAttacks": 14
+          }
         },
         "#88VCU9C8": {
           "name": "Servaas",
@@ -7099,7 +7229,14 @@
           "townHallLevel": 16,
           "league": 29,
           "leagueName": "Dragon League 29",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 29,
+            "placement": 57,
+            "trophies": 461,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#28GR98PC2": {
           "name": "wannes",
@@ -7113,28 +7250,56 @@
           "townHallLevel": 17,
           "league": 29,
           "leagueName": "Dragon League 29",
-          "trophies": 16
+          "trophies": 16,
+          "result": {
+            "league": 29,
+            "placement": 21,
+            "trophies": 584,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#P2CVRCG0": {
           "name": "Jules",
           "townHallLevel": 17,
           "league": 28,
           "leagueName": "Dragon League 28",
-          "trophies": 13
+          "trophies": 13,
+          "result": {
+            "league": 28,
+            "placement": 96,
+            "trophies": 180,
+            "attacks": 2,
+            "maxAttacks": 14
+          }
         },
         "#LYVLQ8C02": {
           "name": "Quinquin",
           "townHallLevel": 16,
           "league": 28,
           "leagueName": "Dragon League 28",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 28,
+            "placement": 16,
+            "trophies": 589,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#9J0RPQ9C": {
           "name": "Cavaleiro-Alex",
           "townHallLevel": 16,
           "league": 27,
           "leagueName": "Titan League 27",
-          "trophies": 14
+          "trophies": 14,
+          "result": {
+            "league": 27,
+            "placement": 36,
+            "trophies": 398,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#8PGLYQVV9": {
           "name": "Kokovic",
@@ -7148,49 +7313,98 @@
           "townHallLevel": 16,
           "league": 25,
           "leagueName": "Titan League 25",
-          "trophies": 25
+          "trophies": 25,
+          "result": {
+            "league": 25,
+            "placement": 20,
+            "trophies": 522,
+            "attacks": 10,
+            "maxAttacks": 12
+          }
         },
         "#G082YJJJL": {
           "name": "Quinie",
           "townHallLevel": 15,
           "league": 24,
           "leagueName": "P.E.K.K.A League 24",
-          "trophies": 30
+          "trophies": 30,
+          "result": {
+            "league": 24,
+            "placement": 63,
+            "trophies": 310,
+            "attacks": 6,
+            "maxAttacks": 12
+          }
         },
         "#9CPLG0Y9C": {
           "name": "Martini",
           "townHallLevel": 16,
           "league": 24,
           "leagueName": "P.E.K.K.A League 24",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 24,
+            "placement": 28,
+            "trophies": 431,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#YUP00J02V": {
           "name": "REZKA",
           "townHallLevel": 15,
           "league": 24,
           "leagueName": "P.E.K.K.A League 24",
-          "trophies": 28
+          "trophies": 28,
+          "result": {
+            "league": 24,
+            "placement": 7,
+            "trophies": 620,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#PVYY9GJJP": {
           "name": "killer boy(d)",
           "townHallLevel": 16,
           "league": 23,
           "leagueName": "P.E.K.K.A League 23",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 23,
+            "placement": 3,
+            "trophies": 658,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#9JQLPLCLV": {
           "name": "henk",
           "townHallLevel": 16,
           "league": 23,
           "leagueName": "P.E.K.K.A League 23",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 23,
+            "placement": 8,
+            "trophies": 642,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#2LY9RCUJP": {
           "name": "maan",
           "townHallLevel": 15,
           "league": 22,
           "leagueName": "P.E.K.K.A League 22",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 22,
+            "placement": 64,
+            "trophies": 346,
+            "attacks": 7,
+            "maxAttacks": 12
+          }
         },
         "#9U08VL8JU": {
           "name": "itsjeff",
@@ -7211,28 +7425,56 @@
           "townHallLevel": 13,
           "league": 19,
           "leagueName": "Golem League 19",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 19,
+            "placement": 56,
+            "trophies": 372,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#YUYVPQRP9": {
           "name": "kutkop",
           "townHallLevel": 15,
           "league": 18,
           "leagueName": "Witch League 18",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 18,
+            "placement": 83,
+            "trophies": 204,
+            "attacks": 3,
+            "maxAttacks": 10
+          }
         },
         "#2L98UV0U0": {
           "name": "Ferre",
           "townHallLevel": 15,
           "league": 18,
           "leagueName": "Witch League 18",
-          "trophies": 32
+          "trophies": 32,
+          "result": {
+            "league": 18,
+            "placement": 7,
+            "trophies": 538,
+            "attacks": 10,
+            "maxAttacks": 10
+          }
         },
         "#GRL2GV0JR": {
           "name": "Goblin ✡️",
           "townHallLevel": 14,
           "league": 18,
           "leagueName": "Witch League 18",
-          "trophies": 27
+          "trophies": 27,
+          "result": {
+            "league": 18,
+            "placement": 18,
+            "trophies": 452,
+            "attacks": 10,
+            "maxAttacks": 10
+          }
         },
         "#LRQ0J2UJ": {
           "name": "Kappa",
@@ -7267,7 +7509,14 @@
           "townHallLevel": 13,
           "league": 14,
           "leagueName": "Valkyrie League 14",
-          "trophies": 55
+          "trophies": 55,
+          "result": {
+            "league": 14,
+            "placement": 19,
+            "trophies": 463,
+            "attacks": 10,
+            "maxAttacks": 10
+          }
         },
         "#9CGVPCJU2": {
           "name": "lokeren7",
@@ -7281,17 +7530,397 @@
           "townHallLevel": 10,
           "league": 8,
           "leagueName": "Archer League 8",
-          "trophies": 25
+          "trophies": 25,
+          "result": {
+            "league": 8,
+            "placement": 72,
+            "trophies": 161,
+            "attacks": 8,
+            "maxAttacks": 8
+          }
         },
         "#YG9YYGY0Q": {
           "name": "jeensh",
           "townHallLevel": 16,
           "league": 0,
           "leagueName": "Unranked",
-          "trophies": 0
+          "trophies": 0,
+          "result": {
+            "league": 20,
+            "placement": 70,
+            "trophies": 182,
+            "attacks": 0,
+            "maxAttacks": 12
+          }
+        },
+        "#LLP2YLJ29": {
+          "league": 24,
+          "leagueName": "P.E.K.K.A League 24",
+          "result": {
+            "league": 24,
+            "placement": 9,
+            "trophies": 606,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         }
       },
       "recorded_at": "2026-12-08T07:53:39.915043+00:00"
+    },
+    "2026-W51": {
+      "players": {
+        "#P2GV99R9": {
+          "name": "Lazarus",
+          "townHallLevel": 19,
+          "league": 34,
+          "leagueName": "Legend League III",
+          "trophies": 67
+        },
+        "#JQ9GP2RP": {
+          "name": "laurens",
+          "townHallLevel": 18,
+          "league": 33,
+          "leagueName": "Electro League 33",
+          "trophies": 509
+        },
+        "#LJRP8QPPC": {
+          "name": "San Deere",
+          "townHallLevel": 17,
+          "league": 33,
+          "leagueName": "Electro League 33",
+          "trophies": 40
+        },
+        "#2GJGRYCP0": {
+          "name": "oli",
+          "townHallLevel": 18,
+          "league": 33,
+          "leagueName": "Electro League 33",
+          "trophies": 19
+        },
+        "#28VPLJQCY": {
+          "name": "Quinten",
+          "townHallLevel": 19,
+          "league": 32,
+          "leagueName": "Electro League 32",
+          "trophies": 31
+        },
+        "#R080CV0Q": {
+          "name": "De Buikies",
+          "townHallLevel": 18,
+          "league": 32,
+          "leagueName": "Electro League 32",
+          "trophies": 28
+        },
+        "#8CGPQYG88": {
+          "name": "nicolassss",
+          "townHallLevel": 18,
+          "league": 32,
+          "leagueName": "Electro League 32",
+          "trophies": 0
+        },
+        "#8RUGYCVG9": {
+          "name": "jari",
+          "townHallLevel": 18,
+          "league": 31,
+          "leagueName": "Electro League 31",
+          "trophies": 269
+        },
+        "#8C8JU2LQV": {
+          "name": "MrLarsDHG",
+          "townHallLevel": 18,
+          "league": 31,
+          "leagueName": "Electro League 31",
+          "trophies": 127
+        },
+        "#2LRURCY92": {
+          "name": "kenji",
+          "townHallLevel": 18,
+          "league": 31,
+          "leagueName": "Electro League 31",
+          "trophies": 47
+        },
+        "#2LYLYGYU2": {
+          "name": "stan",
+          "townHallLevel": 18,
+          "league": 31,
+          "leagueName": "Electro League 31",
+          "trophies": 26
+        },
+        "#Y98J8J9VJ": {
+          "name": "nicolaas",
+          "townHallLevel": 17,
+          "league": 31,
+          "leagueName": "Electro League 31",
+          "trophies": 0
+        },
+        "#PC8JQL9PJ": {
+          "name": "Andres",
+          "townHallLevel": 17,
+          "league": 30,
+          "leagueName": "Dragon League 30",
+          "trophies": 14
+        },
+        "#8CRCQ92QV": {
+          "name": "Nils",
+          "townHallLevel": 17,
+          "league": 30,
+          "leagueName": "Dragon League 30",
+          "trophies": 11
+        },
+        "#J9G8Q2L2": {
+          "name": "quinie cuck",
+          "townHallLevel": 17,
+          "league": 30,
+          "leagueName": "Dragon League 30",
+          "trophies": 0
+        },
+        "#PJJ099YG": {
+          "name": "El Sambi",
+          "townHallLevel": 16,
+          "league": 30,
+          "leagueName": "Dragon League 30",
+          "trophies": 0
+        },
+        "#LVRQRQCR": {
+          "name": "linters42O",
+          "townHallLevel": 17,
+          "league": 30,
+          "leagueName": "Dragon League 30",
+          "trophies": 0
+        },
+        "#Q8QY9JULJ": {
+          "name": "bram",
+          "townHallLevel": 17,
+          "league": 30,
+          "leagueName": "Dragon League 30",
+          "trophies": 0
+        },
+        "#P2CVJUGL8": {
+          "name": "XWIZARDX",
+          "townHallLevel": 17,
+          "league": 29,
+          "leagueName": "Dragon League 29",
+          "trophies": 31
+        },
+        "#8VCUC88VP": {
+          "name": "florian",
+          "townHallLevel": 16,
+          "league": 29,
+          "leagueName": "Dragon League 29",
+          "trophies": 27
+        },
+        "#9CRYUCRL": {
+          "name": "LukasXIV",
+          "townHallLevel": 16,
+          "league": 29,
+          "leagueName": "Dragon League 29",
+          "trophies": 26
+        },
+        "#LYVLQ8C02": {
+          "name": "Quinquin",
+          "townHallLevel": 16,
+          "league": 29,
+          "leagueName": "Dragon League 29",
+          "trophies": 8
+        },
+        "#28GR98PC2": {
+          "name": "wannes",
+          "townHallLevel": 17,
+          "league": 29,
+          "leagueName": "Dragon League 29",
+          "trophies": 0
+        },
+        "#88VCU9C8": {
+          "name": "Servaas",
+          "townHallLevel": 18,
+          "league": 28,
+          "leagueName": "Dragon League 28",
+          "trophies": 0
+        },
+        "#P2CVRCG0": {
+          "name": "Jules",
+          "townHallLevel": 17,
+          "league": 27,
+          "leagueName": "Titan League 27",
+          "trophies": 55
+        },
+        "#9J0RPQ9C": {
+          "name": "Cavaleiro-Alex",
+          "townHallLevel": 16,
+          "league": 27,
+          "leagueName": "Titan League 27",
+          "trophies": 11
+        },
+        "#8PGLYQVV9": {
+          "name": "Kokovic",
+          "townHallLevel": 15,
+          "league": 27,
+          "leagueName": "Titan League 27",
+          "trophies": 0
+        },
+        "#YYU2CQY2C": {
+          "name": "Bernaar",
+          "townHallLevel": 16,
+          "league": 26,
+          "leagueName": "Titan League 26",
+          "trophies": 22
+        },
+        "#YUP00J02V": {
+          "name": "REZKA",
+          "townHallLevel": 15,
+          "league": 25,
+          "leagueName": "Titan League 25",
+          "trophies": 105
+        },
+        "#LLP2YLJ29": {
+          "name": "tijlbal",
+          "townHallLevel": 15,
+          "league": 25,
+          "leagueName": "Titan League 25",
+          "trophies": 0
+        },
+        "#9CPLG0Y9C": {
+          "name": "Martini",
+          "townHallLevel": 16,
+          "league": 25,
+          "leagueName": "Titan League 25",
+          "trophies": 0
+        },
+        "#9JQLPLCLV": {
+          "name": "henk",
+          "townHallLevel": 16,
+          "league": 24,
+          "leagueName": "P.E.K.K.A League 24",
+          "trophies": 202
+        },
+        "#PVYY9GJJP": {
+          "name": "killer boy(d)",
+          "townHallLevel": 16,
+          "league": 24,
+          "leagueName": "P.E.K.K.A League 24",
+          "trophies": 19
+        },
+        "#G082YJJJL": {
+          "name": "Quinie",
+          "townHallLevel": 15,
+          "league": 24,
+          "leagueName": "P.E.K.K.A League 24",
+          "trophies": 13
+        },
+        "#2LY9RCUJP": {
+          "name": "maan",
+          "townHallLevel": 15,
+          "league": 22,
+          "leagueName": "P.E.K.K.A League 22",
+          "trophies": 0
+        },
+        "#9U08VL8JU": {
+          "name": "itsjeff",
+          "townHallLevel": 15,
+          "league": 21,
+          "leagueName": "Golem League 21",
+          "trophies": 0
+        },
+        "#YG9YYGY0Q": {
+          "name": "jeensh",
+          "townHallLevel": 16,
+          "league": 20,
+          "leagueName": "Golem League 20",
+          "trophies": 0
+        },
+        "#8Q982L9": {
+          "name": "the OG wizard",
+          "townHallLevel": 16,
+          "league": 20,
+          "leagueName": "Golem League 20",
+          "trophies": 0
+        },
+        "#2L98UV0U0": {
+          "name": "Ferre",
+          "townHallLevel": 15,
+          "league": 19,
+          "leagueName": "Golem League 19",
+          "trophies": 189
+        },
+        "#29R2G0QJC": {
+          "name": "koekiemonster",
+          "townHallLevel": 15,
+          "league": 19,
+          "leagueName": "Golem League 19",
+          "trophies": 40
+        },
+        "#GRL2GV0JR": {
+          "name": "Goblin ✡️",
+          "townHallLevel": 14,
+          "league": 19,
+          "leagueName": "Golem League 19",
+          "trophies": 28
+        },
+        "#V90LCPR0": {
+          "name": "Samber",
+          "townHallLevel": 13,
+          "league": 19,
+          "leagueName": "Golem League 19",
+          "trophies": 0
+        },
+        "#YUYVPQRP9": {
+          "name": "kutkop",
+          "townHallLevel": 15,
+          "league": 18,
+          "leagueName": "Witch League 18",
+          "trophies": 24
+        },
+        "#LRQ0J2UJ": {
+          "name": "Kappa",
+          "townHallLevel": 15,
+          "league": 17,
+          "leagueName": "Witch League 17",
+          "trophies": 0
+        },
+        "#L9JQPCPV8": {
+          "name": "milanxxii",
+          "townHallLevel": 13,
+          "league": 16,
+          "leagueName": "Witch League 16",
+          "trophies": 0
+        },
+        "#YG8Q92GJ9": {
+          "name": "Hout Weylen",
+          "townHallLevel": 13,
+          "league": 15,
+          "leagueName": "Valkyrie League 15",
+          "trophies": 0
+        },
+        "#G8Y08920C": {
+          "name": "dj yonder",
+          "townHallLevel": 13,
+          "league": 15,
+          "leagueName": "Valkyrie League 15",
+          "trophies": 0
+        },
+        "#8VVC8VRYL": {
+          "name": "noudroels",
+          "townHallLevel": 14,
+          "league": 14,
+          "leagueName": "Valkyrie League 14",
+          "trophies": 0
+        },
+        "#9CGVPCJU2": {
+          "name": "lokeren7",
+          "townHallLevel": 12,
+          "league": 10,
+          "leagueName": "Wizard League 10",
+          "trophies": 0
+        },
+        "#R2QPVCGJY": {
+          "name": "lever",
+          "townHallLevel": 10,
+          "league": 8,
+          "leagueName": "Archer League 8",
+          "trophies": 0
+        }
+      },
+      "recorded_at": "2026-12-15T03:41:00.008911+00:00"
     }
   }
 }
