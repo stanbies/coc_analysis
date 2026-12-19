@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-18T21:38:00.484067+00:00",
+  "last_updated": "2026-12-19T03:59:04.151376+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -4208,11 +4208,11 @@
       "name": "bram",
       "tag": "#Q8QY9JULJ",
       "current_th": 17,
-      "total_attacks": 16,
-      "total_stars": 42,
-      "total_destruction": 1488.0,
+      "total_attacks": 18,
+      "total_stars": 46,
+      "total_destruction": 1644.0,
       "three_stars": 10,
-      "two_stars": 6,
+      "two_stars": 8,
       "one_star": 0,
       "zero_stars": 0,
       "wars_participated": 13,
@@ -4377,6 +4377,26 @@
           "defender_th": 16,
           "attacker_th": 17,
           "hit_type": "↓ DOWN"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JCVLP9GV_20261217T081622.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-18T07:16:22+00:00",
+          "stars": 2,
+          "destruction": 78,
+          "defender_th": 17,
+          "attacker_th": 17,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JCVLP9GV_20261217T081622.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-18T07:16:22+00:00",
+          "stars": 2,
+          "destruction": 78,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -5093,12 +5113,12 @@
       "name": "kenji",
       "tag": "#2LRURCY92",
       "current_th": 18,
-      "total_attacks": 14,
-      "total_stars": 37,
-      "total_destruction": 1300.0,
-      "three_stars": 9,
+      "total_attacks": 16,
+      "total_stars": 41,
+      "total_destruction": 1486.0,
+      "three_stars": 10,
       "two_stars": 5,
-      "one_star": 0,
+      "one_star": 1,
       "zero_stars": 0,
       "wars_participated": 19,
       "cwl_seasons": 0,
@@ -5242,6 +5262,26 @@
           "defender_th": 19,
           "attacker_th": 18,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JCVLP9GV_20261217T081622.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-18T07:16:22+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
+          "attacker_th": 18,
+          "hit_type": "↓ DOWN"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JCVLP9GV_20261217T081622.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-18T07:16:22+00:00",
+          "stars": 1,
+          "destruction": 86,
+          "defender_th": 18,
+          "attacker_th": 18,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
