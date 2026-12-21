@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T14:21:07.619414+00:00",
+  "lastUpdated": "2026-12-21T16:54:44.773500+00:00",
   "clan": {
     "tag": "#2J28LL2VU",
     "name": "Zwegerneet",
@@ -196,10 +196,10 @@
         {
           "name": "Nice and Tidy",
           "stars": 3,
-          "value": 12346,
+          "value": 12347,
           "target": 500,
           "info": "Remove 500 obstacles (trees, rocks, bushes)",
-          "completionInfo": "Total obstacles removed: 12346",
+          "completionInfo": "Total obstacles removed: 12347",
           "village": "home"
         },
         {
@@ -3141,7 +3141,7 @@
       "bestTrophies": 5647,
       "warStars": 1684,
       "attackWins": 0,
-      "defenseWins": 1,
+      "defenseWins": 2,
       "builderHallLevel": 10,
       "builderBaseTrophies": 4620,
       "bestBuilderBaseTrophies": 4947,
@@ -3212,10 +3212,10 @@
         {
           "name": "Nice and Tidy",
           "stars": 3,
-          "value": 12574,
+          "value": 12575,
           "target": 500,
           "info": "Remove 500 obstacles (trees, rocks, bushes)",
-          "completionInfo": "Total obstacles removed: 12574",
+          "completionInfo": "Total obstacles removed: 12575",
           "village": "home"
         },
         {
@@ -3302,10 +3302,10 @@
         {
           "name": "Unbreakable",
           "stars": 3,
-          "value": 5305,
+          "value": 5306,
           "target": 500,
           "info": "Successfully defend against 500 attacks",
-          "completionInfo": "Total defenses won: 5305",
+          "completionInfo": "Total defenses won: 5306",
           "village": "home"
         },
         {
@@ -5556,7 +5556,7 @@
         },
         {
           "name": "Poison Lizard",
-          "level": 11,
+          "level": 12,
           "maxLevel": 15
         },
         {
@@ -7713,37 +7713,37 @@
         {
           "name": "Wall Buster",
           "stars": 3,
-          "value": 107059,
+          "value": 107072,
           "target": 2000,
           "info": "Destroy 2000 Walls in Multiplayer battles",
-          "completionInfo": "Total Walls destroyed: 107059",
+          "completionInfo": "Total Walls destroyed: 107072",
           "village": "home"
         },
         {
           "name": "Humiliator",
           "stars": 3,
-          "value": 3173,
+          "value": 3176,
           "target": 2000,
           "info": "Destroy 2000 Town Halls in Multiplayer battles",
-          "completionInfo": "Total Town Halls destroyed: 3173",
+          "completionInfo": "Total Town Halls destroyed: 3176",
           "village": "home"
         },
         {
           "name": "Union Buster",
           "stars": 3,
-          "value": 15988,
+          "value": 16002,
           "target": 2500,
           "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-          "completionInfo": "Total Builder's Huts destroyed: 15988",
+          "completionInfo": "Total Builder's Huts destroyed: 16002",
           "village": "home"
         },
         {
           "name": "Conqueror",
           "stars": 2,
-          "value": 3958,
+          "value": 3961,
           "target": 5000,
           "info": "Win 5000 Multiplayer battles",
-          "completionInfo": "Total multiplayer battles won: 3958",
+          "completionInfo": "Total multiplayer battles won: 3961",
           "village": "home"
         },
         {
@@ -7767,19 +7767,19 @@
         {
           "name": "Mortar Mauler",
           "stars": 3,
-          "value": 12821,
+          "value": 12832,
           "target": 5000,
           "info": "Destroy 5000 Mortars in Multiplayer battles",
-          "completionInfo": "Total Mortars destroyed: 12821",
+          "completionInfo": "Total Mortars destroyed: 12832",
           "village": "home"
         },
         {
           "name": "Heroic Heist",
           "stars": 3,
-          "value": 31344779,
+          "value": 31375708,
           "target": 1000000,
           "info": "Steal 1000000 Dark Elixir",
-          "completionInfo": "Total Dark Elixir looted: 31344779",
+          "completionInfo": "Total Dark Elixir looted: 31375708",
           "village": "home"
         },
         {
@@ -7794,19 +7794,19 @@
         {
           "name": "X-Bow Exterminator",
           "stars": 3,
-          "value": 10930,
+          "value": 10940,
           "target": 2500,
           "info": "Destroy 2500 X-Bows in Multiplayer battles",
-          "completionInfo": "Total X-Bows destroyed: 10930",
+          "completionInfo": "Total X-Bows destroyed: 10940",
           "village": "home"
         },
         {
           "name": "Firefighter",
           "stars": 3,
-          "value": 7512,
+          "value": 7520,
           "target": 5000,
           "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
-          "completionInfo": "Total Inferno Towers destroyed: 7512",
+          "completionInfo": "Total Inferno Towers destroyed: 7520",
           "village": "home"
         },
         {
@@ -7947,37 +7947,37 @@
         {
           "name": "Well Seasoned",
           "stars": 3,
-          "value": 215490,
+          "value": 215520,
           "target": 50000,
           "info": "Earn 50000 points in Season Challenges",
-          "completionInfo": "Total Season Challenges points: 215490",
+          "completionInfo": "Total Season Challenges points: 215520",
           "village": "home"
         },
         {
           "name": "Shattered and Scattered",
           "stars": 3,
-          "value": 4252,
+          "value": 4257,
           "target": 4000,
           "info": "Destroy 4000 Scattershots in Multiplayer battles",
-          "completionInfo": "Total Scattershots destroyed: 4252",
+          "completionInfo": "Total Scattershots destroyed: 4257",
           "village": "home"
         },
         {
           "name": "Not So Easy This Time",
           "stars": 3,
-          "value": 2601,
+          "value": 2604,
           "target": 2000,
           "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
-          "completionInfo": "Weaponized Town Halls destroyed: 2601",
+          "completionInfo": "Weaponized Town Halls destroyed: 2604",
           "village": "home"
         },
         {
           "name": "Bust This!",
           "stars": 3,
-          "value": 8367,
+          "value": 8381,
           "target": 2500,
           "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
-          "completionInfo": "Total weaponized Builder's Huts destroyed: 8367",
+          "completionInfo": "Total weaponized Builder's Huts destroyed: 8381",
           "village": "home"
         },
         {
@@ -8019,19 +8019,19 @@
         {
           "name": "Counterspell",
           "stars": 2,
-          "value": 2960,
+          "value": 2966,
           "target": 4000,
           "info": "Destroy 4000 Spell Towers in Multiplayer Battles",
-          "completionInfo": "Total Spell Towers Destroyed: 2960",
+          "completionInfo": "Total Spell Towers Destroyed: 2966",
           "village": "home"
         },
         {
           "name": "Monolith Masher",
           "stars": 2,
-          "value": 1447,
+          "value": 1449,
           "target": 2000,
           "info": "Destroy 2000 Monoliths in Multiplayer Battles",
-          "completionInfo": "Total Monoliths Destroyed: 1447",
+          "completionInfo": "Total Monoliths Destroyed: 1449",
           "village": "home"
         },
         {
@@ -8055,37 +8055,37 @@
         {
           "name": "Multi-Archer Tower Terminator",
           "stars": 2,
-          "value": 2541,
+          "value": 2548,
           "target": 5000,
           "info": "Destroy 5000 Multi-Archer Towers in Multiplayer Battles",
-          "completionInfo": "Total Multi-Archer Towers Destroyed: 2541",
+          "completionInfo": "Total Multi-Archer Towers Destroyed: 2548",
           "village": "home"
         },
         {
           "name": "Ricochet Cannon Crusher",
           "stars": 2,
-          "value": 2444,
+          "value": 2452,
           "target": 5000,
           "info": "Destroy 5000 Ricochet Cannons in Multiplayer Battles",
-          "completionInfo": "Total Ricochet Cannons Destroyed: 2444",
+          "completionInfo": "Total Ricochet Cannons Destroyed: 2452",
           "village": "home"
         },
         {
           "name": "Firespitter Finisher",
           "stars": 2,
-          "value": 1036,
+          "value": 1042,
           "target": 4000,
           "info": "Destroy 4000 Firespitters in Multiplayer Battles",
-          "completionInfo": "Total Firespitters Destroyed: 1036",
+          "completionInfo": "Total Firespitters Destroyed: 1042",
           "village": "home"
         },
         {
           "name": "Multi-Gear Tower Trampler",
           "stars": 2,
-          "value": 503,
+          "value": 505,
           "target": 2000,
           "info": "Destroy 2000 Multi-Gear Towers in Multiplayer Battles",
-          "completionInfo": "Total Multi-Gear Towers Destroyed: 503",
+          "completionInfo": "Total Multi-Gear Towers Destroyed: 505",
           "village": "home"
         },
         {
@@ -8100,10 +8100,10 @@
         {
           "name": "Crafter’s Nightmare",
           "stars": 2,
-          "value": 588,
+          "value": 591,
           "target": 2000,
           "info": "Destroy 2000 Crafted Defenses in Multiplayer Battles",
-          "completionInfo": "Total Crafted Defenses Destroyed: 588",
+          "completionInfo": "Total Crafted Defenses Destroyed: 591",
           "village": "home"
         },
         {
@@ -33684,10 +33684,10 @@
         {
           "name": "Well Seasoned",
           "stars": 3,
-          "value": 109760,
+          "value": 109780,
           "target": 50000,
           "info": "Earn 50000 points in Season Challenges",
-          "completionInfo": "Total Season Challenges points: 109760",
+          "completionInfo": "Total Season Challenges points: 109780",
           "village": "home"
         },
         {
@@ -37187,7 +37187,7 @@
         },
         {
           "name": "L.A.S.S.I",
-          "level": 10,
+          "level": 11,
           "maxLevel": 15
         },
         {
@@ -37883,10 +37883,10 @@
         {
           "name": "Unbreakable",
           "stars": 2,
-          "value": 433,
+          "value": 434,
           "target": 500,
           "info": "Successfully defend against 500 attacks",
-          "completionInfo": "Total defenses won: 433",
+          "completionInfo": "Total defenses won: 434",
           "village": "home"
         },
         {
@@ -41200,7 +41200,7 @@
         },
         {
           "name": "Recall Spell",
-          "level": 3,
+          "level": 4,
           "maxLevel": 4
         },
         {
@@ -41628,37 +41628,37 @@
         {
           "name": "Wall Buster",
           "stars": 3,
-          "value": 68966,
+          "value": 68980,
           "target": 2000,
           "info": "Destroy 2000 Walls in Multiplayer battles",
-          "completionInfo": "Total Walls destroyed: 68966",
+          "completionInfo": "Total Walls destroyed: 68980",
           "village": "home"
         },
         {
           "name": "Humiliator",
           "stars": 3,
-          "value": 2322,
+          "value": 2324,
           "target": 2000,
           "info": "Destroy 2000 Town Halls in Multiplayer battles",
-          "completionInfo": "Total Town Halls destroyed: 2322",
+          "completionInfo": "Total Town Halls destroyed: 2324",
           "village": "home"
         },
         {
           "name": "Union Buster",
           "stars": 3,
-          "value": 10824,
+          "value": 10833,
           "target": 2500,
           "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-          "completionInfo": "Total Builder's Huts destroyed: 10824",
+          "completionInfo": "Total Builder's Huts destroyed: 10833",
           "village": "home"
         },
         {
           "name": "Conqueror",
           "stars": 2,
-          "value": 2457,
+          "value": 2459,
           "target": 5000,
           "info": "Win 5000 Multiplayer battles",
-          "completionInfo": "Total multiplayer battles won: 2457",
+          "completionInfo": "Total multiplayer battles won: 2459",
           "village": "home"
         },
         {
@@ -41682,19 +41682,19 @@
         {
           "name": "Mortar Mauler",
           "stars": 3,
-          "value": 9083,
+          "value": 9091,
           "target": 5000,
           "info": "Destroy 5000 Mortars in Multiplayer battles",
-          "completionInfo": "Total Mortars destroyed: 9083",
+          "completionInfo": "Total Mortars destroyed: 9091",
           "village": "home"
         },
         {
           "name": "Heroic Heist",
           "stars": 3,
-          "value": 18303894,
+          "value": 18321687,
           "target": 1000000,
           "info": "Steal 1000000 Dark Elixir",
-          "completionInfo": "Total Dark Elixir looted: 18303894",
+          "completionInfo": "Total Dark Elixir looted: 18321687",
           "village": "home"
         },
         {
@@ -41709,19 +41709,19 @@
         {
           "name": "X-Bow Exterminator",
           "stars": 3,
-          "value": 7800,
+          "value": 7808,
           "target": 2500,
           "info": "Destroy 2500 X-Bows in Multiplayer battles",
-          "completionInfo": "Total X-Bows destroyed: 7800",
+          "completionInfo": "Total X-Bows destroyed: 7808",
           "village": "home"
         },
         {
           "name": "Firefighter",
           "stars": 3,
-          "value": 5251,
+          "value": 5257,
           "target": 5000,
           "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
-          "completionInfo": "Total Inferno Towers destroyed: 5251",
+          "completionInfo": "Total Inferno Towers destroyed: 5257",
           "village": "home"
         },
         {
@@ -41745,10 +41745,10 @@
         {
           "name": "Anti-Artillery",
           "stars": 2,
-          "value": 1785,
+          "value": 1787,
           "target": 2000,
           "info": "Destroy 2000 Eagle or Inferno Artilleries in Multiplayer battles",
-          "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 1785",
+          "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 1787",
           "village": "home"
         },
         {
@@ -41862,37 +41862,37 @@
         {
           "name": "Well Seasoned",
           "stars": 3,
-          "value": 95445,
+          "value": 95495,
           "target": 50000,
           "info": "Earn 50000 points in Season Challenges",
-          "completionInfo": "Total Season Challenges points: 95445",
+          "completionInfo": "Total Season Challenges points: 95495",
           "village": "home"
         },
         {
           "name": "Shattered and Scattered",
           "stars": 2,
-          "value": 1882,
+          "value": 1886,
           "target": 4000,
           "info": "Destroy 4000 Scattershots in Multiplayer battles",
-          "completionInfo": "Total Scattershots destroyed: 1882",
+          "completionInfo": "Total Scattershots destroyed: 1886",
           "village": "home"
         },
         {
           "name": "Not So Easy This Time",
           "stars": 2,
-          "value": 1483,
+          "value": 1485,
           "target": 2000,
           "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
-          "completionInfo": "Weaponized Town Halls destroyed: 1483",
+          "completionInfo": "Weaponized Town Halls destroyed: 1485",
           "village": "home"
         },
         {
           "name": "Bust This!",
           "stars": 2,
-          "value": 2335,
+          "value": 2340,
           "target": 2500,
           "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
-          "completionInfo": "Total weaponized Builder's Huts destroyed: 2335",
+          "completionInfo": "Total weaponized Builder's Huts destroyed: 2340",
           "village": "home"
         },
         {
@@ -41934,19 +41934,19 @@
         {
           "name": "Counterspell",
           "stars": 2,
-          "value": 558,
+          "value": 562,
           "target": 4000,
           "info": "Destroy 4000 Spell Towers in Multiplayer Battles",
-          "completionInfo": "Total Spell Towers Destroyed: 558",
+          "completionInfo": "Total Spell Towers Destroyed: 562",
           "village": "home"
         },
         {
           "name": "Monolith Masher",
           "stars": 2,
-          "value": 268,
+          "value": 270,
           "target": 2000,
           "info": "Destroy 2000 Monoliths in Multiplayer Battles",
-          "completionInfo": "Total Monoliths Destroyed: 268",
+          "completionInfo": "Total Monoliths Destroyed: 270",
           "village": "home"
         },
         {
@@ -42015,10 +42015,10 @@
         {
           "name": "Crafter’s Nightmare",
           "stars": 2,
-          "value": 486,
+          "value": 487,
           "target": 2000,
           "info": "Destroy 2000 Crafted Defenses in Multiplayer Battles",
-          "completionInfo": "Total Crafted Defenses Destroyed: 486",
+          "completionInfo": "Total Crafted Defenses Destroyed: 487",
           "village": "home"
         },
         {
@@ -46936,7 +46936,7 @@
       "bestTrophies": 5349,
       "warStars": 641,
       "attackWins": 0,
-      "defenseWins": 0,
+      "defenseWins": 1,
       "builderHallLevel": 9,
       "builderBaseTrophies": 3520,
       "bestBuilderBaseTrophies": 3665,
@@ -46989,10 +46989,10 @@
         {
           "name": "Get those Goblins!",
           "stars": 3,
-          "value": 216,
+          "value": 219,
           "target": 150,
           "info": "Win 150 Stars on the Campaign Map",
-          "completionInfo": "Stars in Campaign Map: 216",
+          "completionInfo": "Stars in Campaign Map: 219",
           "village": "home"
         },
         {
@@ -47025,19 +47025,19 @@
         {
           "name": "Gold Grab",
           "stars": 3,
-          "value": 1257470268,
+          "value": 1261428648,
           "target": 100000000,
           "info": "Steal 100000000 Gold",
-          "completionInfo": "Total Gold looted: 1257470268",
+          "completionInfo": "Total Gold looted: 1261428648",
           "village": "home"
         },
         {
           "name": "Elixir Escapade",
           "stars": 3,
-          "value": 1260481555,
+          "value": 1262739017,
           "target": 100000000,
           "info": "Steal 100000000 elixir",
-          "completionInfo": "Total Elixir looted: 1260481555",
+          "completionInfo": "Total Elixir looted: 1262739017",
           "village": "home"
         },
         {
@@ -47061,46 +47061,46 @@
         {
           "name": "Wall Buster",
           "stars": 3,
-          "value": 30191,
+          "value": 30192,
           "target": 2000,
           "info": "Destroy 2000 Walls in Multiplayer battles",
-          "completionInfo": "Total Walls destroyed: 30191",
+          "completionInfo": "Total Walls destroyed: 30192",
           "village": "home"
         },
         {
           "name": "Humiliator",
           "stars": 2,
-          "value": 1448,
+          "value": 1450,
           "target": 2000,
           "info": "Destroy 2000 Town Halls in Multiplayer battles",
-          "completionInfo": "Total Town Halls destroyed: 1448",
+          "completionInfo": "Total Town Halls destroyed: 1450",
           "village": "home"
         },
         {
           "name": "Union Buster",
           "stars": 3,
-          "value": 6371,
+          "value": 6377,
           "target": 2500,
           "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-          "completionInfo": "Total Builder's Huts destroyed: 6371",
+          "completionInfo": "Total Builder's Huts destroyed: 6377",
           "village": "home"
         },
         {
           "name": "Conqueror",
           "stars": 2,
-          "value": 1607,
+          "value": 1609,
           "target": 5000,
           "info": "Win 5000 Multiplayer battles",
-          "completionInfo": "Total multiplayer battles won: 1607",
+          "completionInfo": "Total multiplayer battles won: 1609",
           "village": "home"
         },
         {
           "name": "Unbreakable",
           "stars": 3,
-          "value": 682,
+          "value": 683,
           "target": 500,
           "info": "Successfully defend against 500 attacks",
-          "completionInfo": "Total defenses won: 682",
+          "completionInfo": "Total defenses won: 683",
           "village": "home"
         },
         {
@@ -47115,19 +47115,19 @@
         {
           "name": "Mortar Mauler",
           "stars": 3,
-          "value": 5340,
+          "value": 5344,
           "target": 5000,
           "info": "Destroy 5000 Mortars in Multiplayer battles",
-          "completionInfo": "Total Mortars destroyed: 5340",
+          "completionInfo": "Total Mortars destroyed: 5344",
           "village": "home"
         },
         {
           "name": "Heroic Heist",
           "stars": 3,
-          "value": 10786970,
+          "value": 10807342,
           "target": 1000000,
           "info": "Steal 1000000 Dark Elixir",
-          "completionInfo": "Total Dark Elixir looted: 10786970",
+          "completionInfo": "Total Dark Elixir looted: 10807342",
           "village": "home"
         },
         {
@@ -47142,19 +47142,19 @@
         {
           "name": "X-Bow Exterminator",
           "stars": 3,
-          "value": 4119,
+          "value": 4123,
           "target": 2500,
           "info": "Destroy 2500 X-Bows in Multiplayer battles",
-          "completionInfo": "Total X-Bows destroyed: 4119",
+          "completionInfo": "Total X-Bows destroyed: 4123",
           "village": "home"
         },
         {
           "name": "Firefighter",
           "stars": 2,
-          "value": 2791,
+          "value": 2794,
           "target": 5000,
           "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
-          "completionInfo": "Total Inferno Towers destroyed: 2791",
+          "completionInfo": "Total Inferno Towers destroyed: 2794",
           "village": "home"
         },
         {
@@ -47178,10 +47178,10 @@
         {
           "name": "Anti-Artillery",
           "stars": 2,
-          "value": 943,
+          "value": 944,
           "target": 2000,
           "info": "Destroy 2000 Eagle or Inferno Artilleries in Multiplayer battles",
-          "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 943",
+          "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 944",
           "village": "home"
         },
         {
@@ -47304,28 +47304,28 @@
         {
           "name": "Shattered and Scattered",
           "stars": 2,
-          "value": 1307,
+          "value": 1309,
           "target": 4000,
           "info": "Destroy 4000 Scattershots in Multiplayer battles",
-          "completionInfo": "Total Scattershots destroyed: 1307",
+          "completionInfo": "Total Scattershots destroyed: 1309",
           "village": "home"
         },
         {
           "name": "Not So Easy This Time",
           "stars": 2,
-          "value": 903,
+          "value": 905,
           "target": 2000,
           "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
-          "completionInfo": "Weaponized Town Halls destroyed: 903",
+          "completionInfo": "Weaponized Town Halls destroyed: 905",
           "village": "home"
         },
         {
           "name": "Bust This!",
           "stars": 2,
-          "value": 2098,
+          "value": 2104,
           "target": 2500,
           "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
-          "completionInfo": "Total weaponized Builder's Huts destroyed: 2098",
+          "completionInfo": "Total weaponized Builder's Huts destroyed: 2104",
           "village": "home"
         },
         {
@@ -47367,19 +47367,19 @@
         {
           "name": "Counterspell",
           "stars": 2,
-          "value": 641,
+          "value": 644,
           "target": 4000,
           "info": "Destroy 4000 Spell Towers in Multiplayer Battles",
-          "completionInfo": "Total Spell Towers Destroyed: 641",
+          "completionInfo": "Total Spell Towers Destroyed: 644",
           "village": "home"
         },
         {
           "name": "Monolith Masher",
           "stars": 2,
-          "value": 323,
+          "value": 325,
           "target": 2000,
           "info": "Destroy 2000 Monoliths in Multiplayer Battles",
-          "completionInfo": "Total Monoliths Destroyed: 323",
+          "completionInfo": "Total Monoliths Destroyed: 325",
           "village": "home"
         },
         {
@@ -47403,19 +47403,19 @@
         {
           "name": "Multi-Archer Tower Terminator",
           "stars": 1,
-          "value": 207,
+          "value": 209,
           "target": 500,
           "info": "Destroy 500 Multi-Archer Towers in Multiplayer Battles",
-          "completionInfo": "Total Multi-Archer Towers Destroyed: 207",
+          "completionInfo": "Total Multi-Archer Towers Destroyed: 209",
           "village": "home"
         },
         {
           "name": "Ricochet Cannon Crusher",
           "stars": 1,
-          "value": 205,
+          "value": 207,
           "target": 500,
           "info": "Destroy 500 Ricochet Cannons in Multiplayer Battles",
-          "completionInfo": "Total Ricochet Cannons Destroyed: 205",
+          "completionInfo": "Total Ricochet Cannons Destroyed: 207",
           "village": "home"
         },
         {
@@ -47448,10 +47448,10 @@
         {
           "name": "Crafter’s Nightmare",
           "stars": 1,
-          "value": 166,
+          "value": 168,
           "target": 200,
           "info": "Destroy 200 Crafted Defenses in Multiplayer Battles",
-          "completionInfo": "Total Crafted Defenses Destroyed: 166",
+          "completionInfo": "Total Crafted Defenses Destroyed: 168",
           "village": "home"
         },
         {
@@ -53644,10 +53644,10 @@
         {
           "name": "Nice and Tidy",
           "stars": 3,
-          "value": 6446,
+          "value": 6448,
           "target": 500,
           "info": "Remove 500 obstacles (trees, rocks, bushes)",
-          "completionInfo": "Total obstacles removed: 6446",
+          "completionInfo": "Total obstacles removed: 6448",
           "village": "home"
         },
         {
@@ -53698,37 +53698,37 @@
         {
           "name": "Wall Buster",
           "stars": 3,
-          "value": 36673,
+          "value": 36723,
           "target": 2000,
           "info": "Destroy 2000 Walls in Multiplayer battles",
-          "completionInfo": "Total Walls destroyed: 36673",
+          "completionInfo": "Total Walls destroyed: 36723",
           "village": "home"
         },
         {
           "name": "Humiliator",
           "stars": 3,
-          "value": 3605,
+          "value": 3610,
           "target": 2000,
           "info": "Destroy 2000 Town Halls in Multiplayer battles",
-          "completionInfo": "Total Town Halls destroyed: 3605",
+          "completionInfo": "Total Town Halls destroyed: 3610",
           "village": "home"
         },
         {
           "name": "Union Buster",
           "stars": 3,
-          "value": 16148,
+          "value": 16175,
           "target": 2500,
           "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-          "completionInfo": "Total Builder's Huts destroyed: 16148",
+          "completionInfo": "Total Builder's Huts destroyed: 16175",
           "village": "home"
         },
         {
           "name": "Conqueror",
           "stars": 2,
-          "value": 4493,
+          "value": 4499,
           "target": 5000,
           "info": "Win 5000 Multiplayer battles",
-          "completionInfo": "Total multiplayer battles won: 4493",
+          "completionInfo": "Total multiplayer battles won: 4499",
           "village": "home"
         },
         {
@@ -53752,19 +53752,19 @@
         {
           "name": "Mortar Mauler",
           "stars": 3,
-          "value": 12152,
+          "value": 12173,
           "target": 5000,
           "info": "Destroy 5000 Mortars in Multiplayer battles",
-          "completionInfo": "Total Mortars destroyed: 12152",
+          "completionInfo": "Total Mortars destroyed: 12173",
           "village": "home"
         },
         {
           "name": "Heroic Heist",
           "stars": 3,
-          "value": 21095599,
+          "value": 21186733,
           "target": 1000000,
           "info": "Steal 1000000 Dark Elixir",
-          "completionInfo": "Total Dark Elixir looted: 21095599",
+          "completionInfo": "Total Dark Elixir looted: 21186733",
           "village": "home"
         },
         {
@@ -53779,19 +53779,19 @@
         {
           "name": "X-Bow Exterminator",
           "stars": 3,
-          "value": 7828,
+          "value": 7848,
           "target": 2500,
           "info": "Destroy 2500 X-Bows in Multiplayer battles",
-          "completionInfo": "Total X-Bows destroyed: 7828",
+          "completionInfo": "Total X-Bows destroyed: 7848",
           "village": "home"
         },
         {
           "name": "Firefighter",
           "stars": 2,
-          "value": 4301,
+          "value": 4316,
           "target": 5000,
           "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
-          "completionInfo": "Total Inferno Towers destroyed: 4301",
+          "completionInfo": "Total Inferno Towers destroyed: 4316",
           "village": "home"
         },
         {
@@ -53806,19 +53806,19 @@
         {
           "name": "Clan War Wealth",
           "stars": 3,
-          "value": 773842633,
+          "value": 776242633,
           "target": 100000000,
           "info": "Collect 100000000 Gold from the Clan Castle",
-          "completionInfo": "Total Gold collected in Clan War bonuses: 773842633",
+          "completionInfo": "Total Gold collected in Clan War bonuses: 776242633",
           "village": "home"
         },
         {
           "name": "Anti-Artillery",
           "stars": 2,
-          "value": 1492,
+          "value": 1497,
           "target": 2000,
           "info": "Destroy 2000 Eagle or Inferno Artilleries in Multiplayer battles",
-          "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 1492",
+          "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 1497",
           "village": "home"
         },
         {
@@ -53932,37 +53932,37 @@
         {
           "name": "Well Seasoned",
           "stars": 3,
-          "value": 129130,
+          "value": 129290,
           "target": 50000,
           "info": "Earn 50000 points in Season Challenges",
-          "completionInfo": "Total Season Challenges points: 129130",
+          "completionInfo": "Total Season Challenges points: 129290",
           "village": "home"
         },
         {
           "name": "Shattered and Scattered",
           "stars": 2,
-          "value": 1947,
+          "value": 1957,
           "target": 4000,
           "info": "Destroy 4000 Scattershots in Multiplayer battles",
-          "completionInfo": "Total Scattershots destroyed: 1947",
+          "completionInfo": "Total Scattershots destroyed: 1957",
           "village": "home"
         },
         {
           "name": "Not So Easy This Time",
           "stars": 2,
-          "value": 1197,
+          "value": 1202,
           "target": 2000,
           "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
-          "completionInfo": "Weaponized Town Halls destroyed: 1197",
+          "completionInfo": "Weaponized Town Halls destroyed: 1202",
           "village": "home"
         },
         {
           "name": "Bust This!",
           "stars": 2,
-          "value": 2266,
+          "value": 2293,
           "target": 2500,
           "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
-          "completionInfo": "Total weaponized Builder's Huts destroyed: 2266",
+          "completionInfo": "Total weaponized Builder's Huts destroyed: 2293",
           "village": "home"
         },
         {
@@ -54004,19 +54004,19 @@
         {
           "name": "Counterspell",
           "stars": 1,
-          "value": 311,
+          "value": 320,
           "target": 400,
           "info": "Destroy 400 Spell Towers in Multiplayer Battles",
-          "completionInfo": "Total Spell Towers Destroyed: 311",
+          "completionInfo": "Total Spell Towers Destroyed: 320",
           "village": "home"
         },
         {
           "name": "Monolith Masher",
           "stars": 1,
-          "value": 141,
+          "value": 146,
           "target": 200,
           "info": "Destroy 200 Monoliths in Multiplayer Battles",
-          "completionInfo": "Total Monoliths Destroyed: 141",
+          "completionInfo": "Total Monoliths Destroyed: 146",
           "village": "home"
         },
         {
@@ -54085,16 +54085,16 @@
         {
           "name": "Crafter’s Nightmare",
           "stars": 1,
-          "value": 160,
+          "value": 164,
           "target": 200,
           "info": "Destroy 200 Crafted Defenses in Multiplayer Battles",
-          "completionInfo": "Total Crafted Defenses Destroyed: 160",
+          "completionInfo": "Total Crafted Defenses Destroyed: 164",
           "village": "home"
         },
         {
           "name": "League Follower",
           "stars": 3,
-          "value": 19,
+          "value": 20,
           "target": 12,
           "info": "Reach League Wizard 12",
           "completionInfo": null,
@@ -58591,10 +58591,10 @@
         {
           "name": "Nice and Tidy",
           "stars": 3,
-          "value": 2567,
+          "value": 2571,
           "target": 500,
           "info": "Remove 500 obstacles (trees, rocks, bushes)",
-          "completionInfo": "Total obstacles removed: 2567",
+          "completionInfo": "Total obstacles removed: 2571",
           "village": "home"
         },
         {
@@ -77268,7 +77268,7 @@
         "complete": true
       }
     },
-    "lastUpdated": "2026-12-21T14:21:07.610632+00:00"
+    "lastUpdated": "2026-12-21T16:54:44.763845+00:00"
   },
   "rushMethod": {
     "weights": {
@@ -83644,27 +83644,69 @@
       "players": {
         "#P2GV99R9": {
           "league": 34,
-          "townHallLevel": 19
+          "townHallLevel": 19,
+          "result": {
+            "league": 34,
+            "placement": 50,
+            "trophies": 906,
+            "attacks": 22,
+            "maxAttacks": 24
+          }
         },
         "#JQ9GP2RP": {
           "league": 33,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 33,
+            "placement": 83,
+            "trophies": 559,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#LJRP8QPPC": {
           "league": 33,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 33,
+            "placement": 59,
+            "trophies": 648,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#2GJGRYCP0": {
           "league": 33,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 33,
+            "placement": 21,
+            "trophies": 773,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#28VPLJQCY": {
           "league": 32,
-          "townHallLevel": 19
+          "townHallLevel": 19,
+          "result": {
+            "league": 32,
+            "placement": 98,
+            "trophies": 223,
+            "attacks": 1,
+            "maxAttacks": 18
+          }
         },
         "#R080CV0Q": {
           "league": 32,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 32,
+            "placement": 14,
+            "trophies": 809,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#8CGPQYG88": {
           "league": 32,
@@ -83672,63 +83714,168 @@
         },
         "#8RUGYCVG9": {
           "league": 31,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 31,
+            "placement": 7,
+            "trophies": 860,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#8C8JU2LQV": {
           "league": 31,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 31,
+            "placement": 94,
+            "trophies": 362,
+            "attacks": 4,
+            "maxAttacks": 18
+          }
         },
         "#2LRURCY92": {
           "league": 31,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 31,
+            "placement": 100,
+            "trophies": 121,
+            "attacks": 0,
+            "maxAttacks": 18
+          }
         },
         "#2LYLYGYU2": {
           "league": 31,
-          "townHallLevel": 18
+          "townHallLevel": 18,
+          "result": {
+            "league": 31,
+            "placement": 91,
+            "trophies": 304,
+            "attacks": 2,
+            "maxAttacks": 18
+          }
         },
         "#Y98J8J9VJ": {
           "league": 31,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 31,
+            "placement": 27,
+            "trophies": 714,
+            "attacks": 18,
+            "maxAttacks": 18
+          }
         },
         "#PC8JQL9PJ": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 58,
+            "trophies": 463,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#8CRCQ92QV": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 55,
+            "trophies": 443,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#J9G8Q2L2": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 56,
+            "trophies": 456,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#PJJ099YG": {
           "league": 30,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 30,
+            "placement": 66,
+            "trophies": 456,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#LVRQRQCR": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 19,
+            "trophies": 604,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#Q8QY9JULJ": {
           "league": 30,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 30,
+            "placement": 53,
+            "trophies": 443,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#P2CVJUGL8": {
           "league": 29,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 29,
+            "placement": 8,
+            "trophies": 680,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#8VCUC88VP": {
           "league": 29,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 29,
+            "placement": 56,
+            "trophies": 437,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#9CRYUCRL": {
           "league": 29,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 29,
+            "placement": 39,
+            "trophies": 502,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#LYVLQ8C02": {
           "league": 29,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 29,
+            "placement": 23,
+            "trophies": 571,
+            "attacks": 14,
+            "maxAttacks": 14
+          }
         },
         "#28GR98PC2": {
           "league": 29,
@@ -83740,11 +83887,25 @@
         },
         "#P2CVRCG0": {
           "league": 27,
-          "townHallLevel": 17
+          "townHallLevel": 17,
+          "result": {
+            "league": 27,
+            "placement": 34,
+            "trophies": 444,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#9J0RPQ9C": {
           "league": 27,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 27,
+            "placement": 54,
+            "trophies": 326,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#8PGLYQVV9": {
           "league": 27,
@@ -83752,11 +83913,25 @@
         },
         "#YYU2CQY2C": {
           "league": 26,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 26,
+            "placement": 14,
+            "trophies": 534,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#YUP00J02V": {
           "league": 25,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 25,
+            "placement": 37,
+            "trophies": 484,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#LLP2YLJ29": {
           "league": 25,
@@ -83764,31 +83939,80 @@
         },
         "#9CPLG0Y9C": {
           "league": 25,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 25,
+            "placement": 40,
+            "trophies": 443,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#9JQLPLCLV": {
           "league": 24,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 24,
+            "placement": 3,
+            "trophies": 691,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#PVYY9GJJP": {
           "league": 24,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 24,
+            "placement": 4,
+            "trophies": 636,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#G082YJJJL": {
           "league": 24,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 24,
+            "placement": 17,
+            "trophies": 528,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#2LY9RCUJP": {
           "league": 22,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 22,
+            "placement": 40,
+            "trophies": 390,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#9U08VL8JU": {
           "league": 21,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 21,
+            "placement": 74,
+            "trophies": 246,
+            "attacks": 1,
+            "maxAttacks": 12
+          }
         },
         "#YG9YYGY0Q": {
           "league": 20,
-          "townHallLevel": 16
+          "townHallLevel": 16,
+          "result": {
+            "league": 20,
+            "placement": 22,
+            "trophies": 444,
+            "attacks": 3,
+            "maxAttacks": 12
+          }
         },
         "#8Q982L9": {
           "league": 20,
@@ -83796,23 +84020,58 @@
         },
         "#2L98UV0U0": {
           "league": 19,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 19,
+            "placement": 1,
+            "trophies": 760,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#29R2G0QJC": {
           "league": 19,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 19,
+            "placement": 5,
+            "trophies": 670,
+            "attacks": 10,
+            "maxAttacks": 12
+          }
         },
         "#GRL2GV0JR": {
           "league": 19,
-          "townHallLevel": 14
+          "townHallLevel": 14,
+          "result": {
+            "league": 19,
+            "placement": 31,
+            "trophies": 467,
+            "attacks": 11,
+            "maxAttacks": 12
+          }
         },
         "#V90LCPR0": {
           "league": 19,
-          "townHallLevel": 13
+          "townHallLevel": 13,
+          "result": {
+            "league": 19,
+            "placement": 54,
+            "trophies": 354,
+            "attacks": 12,
+            "maxAttacks": 12
+          }
         },
         "#YUYVPQRP9": {
           "league": 18,
-          "townHallLevel": 15
+          "townHallLevel": 15,
+          "result": {
+            "league": 18,
+            "placement": 17,
+            "trophies": 451,
+            "attacks": 8,
+            "maxAttacks": 10
+          }
         },
         "#LRQ0J2UJ": {
           "league": 17,
@@ -83828,9 +84087,229 @@
         },
         "#G8Y08920C": {
           "league": 15,
+          "townHallLevel": 13,
+          "result": {
+            "league": 15,
+            "placement": 89,
+            "trophies": 161,
+            "attacks": 5,
+            "maxAttacks": 10
+          }
+        },
+        "#8VVC8VRYL": {
+          "league": 14,
+          "townHallLevel": 14
+        },
+        "#9CGVPCJU2": {
+          "league": 10,
+          "townHallLevel": 12
+        },
+        "#R2QPVCGJY": {
+          "league": 8,
+          "townHallLevel": 10,
+          "result": {
+            "league": 8,
+            "placement": 88,
+            "trophies": 73,
+            "attacks": 8,
+            "maxAttacks": 8
+          }
+        }
+      }
+    },
+    {
+      "week": "2026-W52",
+      "start": "2026-12-21",
+      "players": {
+        "#P2GV99R9": {
+          "league": 34,
+          "townHallLevel": 19
+        },
+        "#JQ9GP2RP": {
+          "league": 33,
+          "townHallLevel": 18
+        },
+        "#R080CV0Q": {
+          "league": 33,
+          "townHallLevel": 18
+        },
+        "#LJRP8QPPC": {
+          "league": 33,
+          "townHallLevel": 17
+        },
+        "#2GJGRYCP0": {
+          "league": 33,
+          "townHallLevel": 18
+        },
+        "#8RUGYCVG9": {
+          "league": 32,
+          "townHallLevel": 18
+        },
+        "#8CGPQYG88": {
+          "league": 32,
+          "townHallLevel": 19
+        },
+        "#LVRQRQCR": {
+          "league": 31,
+          "townHallLevel": 17
+        },
+        "#Y98J8J9VJ": {
+          "league": 31,
+          "townHallLevel": 17
+        },
+        "#28VPLJQCY": {
+          "league": 31,
+          "townHallLevel": 19
+        },
+        "#J9G8Q2L2": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#PJJ099YG": {
+          "league": 30,
+          "townHallLevel": 16
+        },
+        "#2LYLYGYU2": {
+          "league": 30,
+          "townHallLevel": 18
+        },
+        "#PC8JQL9PJ": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#Q8QY9JULJ": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#8CRCQ92QV": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#2LRURCY92": {
+          "league": 30,
+          "townHallLevel": 18
+        },
+        "#8C8JU2LQV": {
+          "league": 30,
+          "townHallLevel": 18
+        },
+        "#P2CVJUGL8": {
+          "league": 30,
+          "townHallLevel": 17
+        },
+        "#9CRYUCRL": {
+          "league": 29,
+          "townHallLevel": 16
+        },
+        "#8VCUC88VP": {
+          "league": 29,
+          "townHallLevel": 16
+        },
+        "#28GR98PC2": {
+          "league": 29,
+          "townHallLevel": 17
+        },
+        "#LYVLQ8C02": {
+          "league": 29,
+          "townHallLevel": 16
+        },
+        "#88VCU9C8": {
+          "league": 28,
+          "townHallLevel": 18
+        },
+        "#9J0RPQ9C": {
+          "league": 27,
+          "townHallLevel": 16
+        },
+        "#P2CVRCG0": {
+          "league": 27,
+          "townHallLevel": 17
+        },
+        "#YYU2CQY2C": {
+          "league": 27,
+          "townHallLevel": 16
+        },
+        "#8PGLYQVV9": {
+          "league": 27,
+          "townHallLevel": 15
+        },
+        "#G082YJJJL": {
+          "league": 25,
+          "townHallLevel": 15
+        },
+        "#LLP2YLJ29": {
+          "league": 25,
+          "townHallLevel": 15
+        },
+        "#PVYY9GJJP": {
+          "league": 25,
+          "townHallLevel": 16
+        },
+        "#9CPLG0Y9C": {
+          "league": 25,
+          "townHallLevel": 16
+        },
+        "#YUP00J02V": {
+          "league": 25,
+          "townHallLevel": 15
+        },
+        "#9JQLPLCLV": {
+          "league": 25,
+          "townHallLevel": 16
+        },
+        "#2LY9RCUJP": {
+          "league": 22,
+          "townHallLevel": 15
+        },
+        "#9U08VL8JU": {
+          "league": 21,
+          "townHallLevel": 15
+        },
+        "#YG9YYGY0Q": {
+          "league": 21,
+          "townHallLevel": 16
+        },
+        "#29R2G0QJC": {
+          "league": 20,
+          "townHallLevel": 15
+        },
+        "#2L98UV0U0": {
+          "league": 20,
+          "townHallLevel": 15
+        },
+        "#8Q982L9": {
+          "league": 20,
+          "townHallLevel": 16
+        },
+        "#YUYVPQRP9": {
+          "league": 19,
+          "townHallLevel": 15
+        },
+        "#V90LCPR0": {
+          "league": 19,
+          "townHallLevel": 13
+        },
+        "#GRL2GV0JR": {
+          "league": 19,
+          "townHallLevel": 14
+        },
+        "#LRQ0J2UJ": {
+          "league": 17,
+          "townHallLevel": 15
+        },
+        "#L9JQPCPV8": {
+          "league": 16,
+          "townHallLevel": 13
+        },
+        "#YG8Q92GJ9": {
+          "league": 15,
           "townHallLevel": 13
         },
         "#8VVC8VRYL": {
+          "league": 14,
+          "townHallLevel": 14
+        },
+        "#G8Y08920C": {
           "league": 14,
           "townHallLevel": 14
         },
