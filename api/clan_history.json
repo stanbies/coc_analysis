@@ -1,15 +1,15 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-23T13:10:05.989663+00:00",
+  "last_updated": "2026-12-23T22:36:47.723135+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
       "tag": "#28VPLJQCY",
       "current_th": 19,
-      "total_attacks": 20,
-      "total_stars": 56,
-      "total_destruction": 1974.0,
-      "three_stars": 16,
+      "total_attacks": 22,
+      "total_stars": 62,
+      "total_destruction": 2174.0,
+      "three_stars": 18,
       "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
@@ -213,6 +213,26 @@
           "stars": 3,
           "destruction": 100,
           "defender_th": 18,
+          "attacker_th": 19,
+          "hit_type": "↓ DOWN"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-22T21:13:33+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 19,
+          "hit_type": "↓ DOWN"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-22T21:13:33+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
           "attacker_th": 19,
           "hit_type": "↓ DOWN"
         }
@@ -745,10 +765,10 @@
       "name": "jari",
       "tag": "#8RUGYCVG9",
       "current_th": 18,
-      "total_attacks": 27,
-      "total_stars": 67,
-      "total_destruction": 2591.0,
-      "three_stars": 16,
+      "total_attacks": 28,
+      "total_stars": 70,
+      "total_destruction": 2691.0,
+      "three_stars": 17,
       "two_stars": 8,
       "one_star": 3,
       "zero_stars": 0,
@@ -1024,6 +1044,16 @@
           "defender_th": 18,
           "attacker_th": 18,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-22T21:13:33+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
+          "attacker_th": 18,
+          "hit_type": "↓ DOWN"
         }
       ],
       "war_ids": [
@@ -5948,16 +5978,37 @@
       "name": "Ferre",
       "tag": "#2L98UV0U0",
       "current_th": 15,
-      "total_attacks": 0,
-      "total_stars": 0,
-      "total_destruction": 0.0,
+      "total_attacks": 2,
+      "total_stars": 4,
+      "total_destruction": 143.0,
       "three_stars": 0,
-      "two_stars": 0,
+      "two_stars": 2,
       "one_star": 0,
       "zero_stars": 0,
       "wars_participated": 2,
       "cwl_seasons": 0,
-      "attacks_history": [],
+      "attacks_history": [
+        {
+          "war_id": "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-22T21:13:33+00:00",
+          "stars": 2,
+          "destruction": 72,
+          "defender_th": 17,
+          "attacker_th": 15,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-22T21:13:33+00:00",
+          "stars": 2,
+          "destruction": 71,
+          "defender_th": 18,
+          "attacker_th": 15,
+          "hit_type": "↑ UP"
+        }
+      ],
       "war_ids": [
         "#2J28LL2VU_#2QLCV9GYV_20261029T194614.000Z",
         "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z"
