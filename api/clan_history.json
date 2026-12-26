@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-26T12:30:08.328209+00:00",
+  "last_updated": "2026-12-26T21:25:37.832133+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -590,10 +590,10 @@
       "name": "laurens",
       "tag": "#JQ9GP2RP",
       "current_th": 18,
-      "total_attacks": 16,
-      "total_stars": 44,
-      "total_destruction": 1509.0,
-      "three_stars": 13,
+      "total_attacks": 18,
+      "total_stars": 50,
+      "total_destruction": 1709.0,
+      "three_stars": 15,
       "two_stars": 2,
       "one_star": 1,
       "zero_stars": 0,
@@ -759,6 +759,26 @@
           "defender_th": 18,
           "attacker_th": 18,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-26T10:00:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 18,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-26T10:00:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 16,
+          "attacker_th": 18,
+          "hit_type": "↓ DOWN"
         }
       ],
       "war_ids": [
@@ -1750,10 +1770,10 @@
       "name": "XWIZARDX",
       "tag": "#P2CVJUGL8",
       "current_th": 17,
-      "total_attacks": 18,
-      "total_stars": 51,
-      "total_destruction": 1753.0,
-      "three_stars": 16,
+      "total_attacks": 20,
+      "total_stars": 57,
+      "total_destruction": 1953.0,
+      "three_stars": 18,
       "two_stars": 1,
       "one_star": 1,
       "zero_stars": 0,
@@ -1934,6 +1954,26 @@
           "war_id": "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
           "war_type": "regular_war",
           "date": "2026-12-22T21:13:33+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
+          "attacker_th": 17,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-26T10:00:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
+          "attacker_th": 17,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-26T10:00:56+00:00",
           "stars": 3,
           "destruction": 100,
           "defender_th": 17,
@@ -2684,12 +2724,12 @@
       "name": "wannes",
       "tag": "#28GR98PC2",
       "current_th": 17,
-      "total_attacks": 18,
-      "total_stars": 38,
-      "total_destruction": 1526.0,
+      "total_attacks": 20,
+      "total_stars": 40,
+      "total_destruction": 1636.0,
       "three_stars": 6,
       "two_stars": 8,
-      "one_star": 4,
+      "one_star": 6,
       "zero_stars": 0,
       "wars_participated": 20,
       "cwl_seasons": 0,
@@ -2873,6 +2913,26 @@
           "defender_th": 17,
           "attacker_th": 17,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-26T10:00:56+00:00",
+          "stars": 1,
+          "destruction": 46,
+          "defender_th": 19,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-26T10:00:56+00:00",
+          "stars": 1,
+          "destruction": 64,
+          "defender_th": 18,
+          "attacker_th": 17,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
