@@ -1,19 +1,19 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2026-12-29T14:37:07.153320+00:00",
+  "last_updated": "2026-12-29T23:08:13.921082+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
       "tag": "#28VPLJQCY",
       "current_th": 19,
-      "total_attacks": 24,
-      "total_stars": 68,
-      "total_destruction": 2374.0,
-      "three_stars": 20,
+      "total_attacks": 26,
+      "total_stars": 74,
+      "total_destruction": 2574.0,
+      "three_stars": 22,
       "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 22,
+      "wars_participated": 23,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -255,6 +255,26 @@
           "defender_th": 18,
           "attacker_th": 19,
           "hit_type": "↓ DOWN"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 19,
+          "attacker_th": 19,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 18,
+          "attacker_th": 19,
+          "hit_type": "↓ DOWN"
         }
       ],
       "war_ids": [
@@ -279,7 +299,8 @@
         "cwl_2026-12-01_round7_#8RUGY0RJU",
         "#2J28LL2VU_#UG209PPG_20261213T193042.000Z",
         "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
-        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z"
+        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
       ]
     },
     "#R080CV0Q": {
@@ -1777,7 +1798,7 @@
       "two_stars": 1,
       "one_star": 1,
       "zero_stars": 0,
-      "wars_participated": 20,
+      "wars_participated": 21,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -2001,7 +2022,8 @@
         "cwl_2026-12-01_round6_#8RUL8JYQL",
         "cwl_2026-12-01_round7_#8RUGY0RJU",
         "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
-        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z"
+        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
       ]
     },
     "#8Q982L9": {
@@ -2724,14 +2746,14 @@
       "name": "wannes",
       "tag": "#28GR98PC2",
       "current_th": 17,
-      "total_attacks": 20,
-      "total_stars": 40,
-      "total_destruction": 1636.0,
-      "three_stars": 6,
+      "total_attacks": 22,
+      "total_stars": 46,
+      "total_destruction": 1836.0,
+      "three_stars": 8,
       "two_stars": 8,
       "one_star": 6,
       "zero_stars": 0,
-      "wars_participated": 20,
+      "wars_participated": 21,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -2933,6 +2955,26 @@
           "defender_th": 18,
           "attacker_th": 17,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
+          "attacker_th": 17,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
+          "attacker_th": 17,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -2955,21 +2997,22 @@
         "cwl_2026-12-01_round6_#8RUL8JYQL",
         "cwl_2026-12-01_round7_#8RUGY0RJU",
         "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
-        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z"
+        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
       ]
     },
     "#LYVLQ8C02": {
       "name": "Quinquin",
       "tag": "#LYVLQ8C02",
       "current_th": 16,
-      "total_attacks": 17,
-      "total_stars": 46,
-      "total_destruction": 1597.0,
-      "three_stars": 12,
-      "two_stars": 5,
+      "total_attacks": 19,
+      "total_stars": 51,
+      "total_destruction": 1768.0,
+      "three_stars": 13,
+      "two_stars": 6,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 17,
+      "wars_participated": 18,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -3141,6 +3184,26 @@
           "defender_th": 16,
           "attacker_th": 16,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 17,
+          "attacker_th": 16,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 2,
+          "destruction": 71,
+          "defender_th": 19,
+          "attacker_th": 16,
+          "hit_type": "↑ UP"
         }
       ],
       "war_ids": [
@@ -3160,7 +3223,8 @@
         "cwl_2026-12-01_round4_#8RU2J89JP",
         "cwl_2026-12-01_round5_#8RU9UQGPU",
         "cwl_2026-12-01_round6_#8RUL8JYQL",
-        "cwl_2026-12-01_round7_#8RUGY0RJU"
+        "cwl_2026-12-01_round7_#8RUGY0RJU",
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
       ]
     },
     "#2LYLYGYU2": {
@@ -4428,7 +4492,7 @@
       "two_stars": 9,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 15,
+      "wars_participated": 16,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -4647,7 +4711,8 @@
         "#2J28LL2VU_#UG209PPG_20261213T193042.000Z",
         "#2J28LL2VU_#2JCVLP9GV_20261217T081622.000Z",
         "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
-        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z"
+        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
       ]
     },
     "#YYU2CQY2C": {
@@ -4875,7 +4940,7 @@
       "two_stars": 4,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 21,
+      "wars_participated": 22,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -5120,7 +5185,8 @@
         "cwl_2026-12-01_round7_#8RUGY0RJU",
         "#2J28LL2VU_#UG209PPG_20261213T193042.000Z",
         "#2J28LL2VU_#2JCVLP9GV_20261217T081622.000Z",
-        "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z"
+        "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
       ]
     },
     "#9U08VL8JU": {
@@ -6086,14 +6152,14 @@
       "name": "Ferre",
       "tag": "#2L98UV0U0",
       "current_th": 15,
-      "total_attacks": 2,
-      "total_stars": 4,
-      "total_destruction": 143.0,
-      "three_stars": 0,
+      "total_attacks": 4,
+      "total_stars": 10,
+      "total_destruction": 343.0,
+      "three_stars": 2,
       "two_stars": 2,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 2,
+      "wars_participated": 3,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -6115,11 +6181,32 @@
           "defender_th": 18,
           "attacker_th": 15,
           "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 16,
+          "attacker_th": 15,
+          "hit_type": "↑ UP"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 15,
+          "attacker_th": 15,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
         "#2J28LL2VU_#2QLCV9GYV_20261029T194614.000Z",
-        "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z"
+        "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
       ]
     },
     "#2LY9RCUJP": {
@@ -7220,14 +7307,14 @@
       "name": "Lazarus",
       "tag": "#P2GV99R9",
       "current_th": 19,
-      "total_attacks": 18,
-      "total_stars": 46,
-      "total_destruction": 1698.0,
-      "three_stars": 11,
-      "two_stars": 6,
+      "total_attacks": 20,
+      "total_stars": 51,
+      "total_destruction": 1889.0,
+      "three_stars": 12,
+      "two_stars": 7,
       "one_star": 1,
       "zero_stars": 0,
-      "wars_participated": 13,
+      "wars_participated": 14,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -7409,6 +7496,26 @@
           "defender_th": 19,
           "attacker_th": 19,
           "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 2,
+          "destruction": 91,
+          "defender_th": 19,
+          "attacker_th": 19,
+          "hit_type": "= SAME"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 19,
+          "attacker_th": 19,
+          "hit_type": "= SAME"
         }
       ],
       "war_ids": [
@@ -7424,7 +7531,8 @@
         "#2J28LL2VU_#UG209PPG_20261213T193042.000Z",
         "#2J28LL2VU_#2JCVLP9GV_20261217T081622.000Z",
         "#2J28LL2VU_#2Q2CQRLQL_20261221T221333.000Z",
-        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z"
+        "#2J28LL2VU_#2LRYRYPG9_20261225T110056.000Z",
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
       ]
     },
     "#V90LCPR0": {
@@ -7571,15 +7679,15 @@
     "#LLP2YLJ29": {
       "name": "tijlbal",
       "tag": "#LLP2YLJ29",
-      "current_th": 15,
-      "total_attacks": 2,
-      "total_stars": 6,
-      "total_destruction": 200.0,
-      "three_stars": 2,
+      "current_th": 16,
+      "total_attacks": 3,
+      "total_stars": 9,
+      "total_destruction": 300.0,
+      "three_stars": 3,
       "two_stars": 0,
       "one_star": 0,
       "zero_stars": 0,
-      "wars_participated": 1,
+      "wars_participated": 2,
       "cwl_seasons": 0,
       "attacks_history": [
         {
@@ -7601,10 +7709,50 @@
           "defender_th": 14,
           "attacker_th": 15,
           "hit_type": "↓ DOWN"
+        },
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 15,
+          "attacker_th": 16,
+          "hit_type": "↓ DOWN"
         }
       ],
       "war_ids": [
-        "#2J28LL2VU_#UG209PPG_20261213T193042.000Z"
+        "#2J28LL2VU_#UG209PPG_20261213T193042.000Z",
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
+      ]
+    },
+    "#29R2G0QJC": {
+      "name": "koekiemonster",
+      "tag": "#29R2G0QJC",
+      "current_th": 15,
+      "total_attacks": 1,
+      "total_stars": 3,
+      "total_destruction": 100.0,
+      "three_stars": 1,
+      "two_stars": 0,
+      "one_star": 0,
+      "zero_stars": 0,
+      "wars_participated": 1,
+      "cwl_seasons": 0,
+      "attacks_history": [
+        {
+          "war_id": "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z",
+          "war_type": "regular_war",
+          "date": "2026-12-29T16:12:56+00:00",
+          "stars": 3,
+          "destruction": 100,
+          "defender_th": 16,
+          "attacker_th": 15,
+          "hit_type": "↑ UP"
+        }
+      ],
+      "war_ids": [
+        "#2J28LL2VU_#2JRG28RQR_20261228T171256.000Z"
       ]
     }
   },
