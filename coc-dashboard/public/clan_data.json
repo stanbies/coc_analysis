@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T23:08:13.930084+00:00",
+  "lastUpdated": "2026-12-30T05:05:14.427376+00:00",
   "clan": {
     "tag": "#2J28LL2VU",
     "name": "Zwegerneet",
@@ -125,7 +125,7 @@
       "bestTrophies": 4834,
       "warStars": 702,
       "attackWins": 23,
-      "defenseWins": 0,
+      "defenseWins": 1,
       "builderHallLevel": 9,
       "builderBaseTrophies": 3035,
       "bestBuilderBaseTrophies": 3095,
@@ -286,10 +286,10 @@
         {
           "name": "Unbreakable",
           "stars": 3,
-          "value": 1115,
+          "value": 1116,
           "target": 500,
           "info": "Successfully defend against 500 attacks",
-          "completionInfo": "Total defenses won: 1115",
+          "completionInfo": "Total defenses won: 1116",
           "village": "home"
         },
         {
@@ -6211,7 +6211,7 @@
       "townHallLevel": 19,
       "townHallWeaponLevel": null,
       "expLevel": 249,
-      "trophies": 750,
+      "trophies": 768,
       "bestTrophies": 5305,
       "warStars": 2672,
       "attackWins": 0,
@@ -8596,7 +8596,7 @@
         },
         {
           "name": "Frosty",
-          "level": 14,
+          "level": 15,
           "maxLevel": 15
         },
         {
@@ -8703,7 +8703,7 @@
         },
         {
           "name": "Totem Spell",
-          "level": 2,
+          "level": 3,
           "maxLevel": 4
         },
         {
@@ -8985,12 +8985,12 @@
       ],
       "rushAnalysis": {
         "isRushed": false,
-        "rushScore": 8.9,
-        "rushPercentage": 3.2,
+        "rushScore": 8.5,
+        "rushPercentage": 3.1,
         "status": "🟢 Slightly Behind",
         "heroScore": 0,
         "troopScore": 2.1,
-        "spellScore": 6.8,
+        "spellScore": 6.4,
         "totalMissingHeroLevels": 0,
         "rushedHeroes": [],
         "rushedTroops": [
@@ -9079,12 +9079,6 @@
             "current": 1,
             "target": 5,
             "missing": 4
-          },
-          {
-            "name": "Totem Spell",
-            "current": 2,
-            "target": 3,
-            "missing": 1
           },
           {
             "name": "Angry Spell",
@@ -11965,7 +11959,7 @@
       "townHallLevel": 17,
       "townHallWeaponLevel": 1,
       "expLevel": 224,
-      "trophies": 464,
+      "trophies": 489,
       "bestTrophies": 5562,
       "warStars": 2062,
       "attackWins": 0,
@@ -14836,7 +14830,7 @@
       "townHallLevel": 17,
       "townHallWeaponLevel": 1,
       "expLevel": 189,
-      "trophies": 479,
+      "trophies": 505,
       "bestTrophies": 2870,
       "warStars": 349,
       "attackWins": 0,
@@ -17075,7 +17069,7 @@
         },
         {
           "name": "Ice Golem",
-          "level": 6,
+          "level": 7,
           "maxLevel": 8
         },
         {
@@ -17574,11 +17568,11 @@
       ],
       "rushAnalysis": {
         "isRushed": true,
-        "rushScore": 22.0,
-        "rushPercentage": 8.0,
+        "rushScore": 21.7,
+        "rushPercentage": 7.8,
         "status": "🟡 Moderately Rushed",
         "heroScore": 8.0,
-        "troopScore": 7.2,
+        "troopScore": 6.9,
         "spellScore": 6.8,
         "totalMissingHeroLevels": 8,
         "rushedHeroes": [
@@ -17660,12 +17654,6 @@
             "name": "Miner",
             "current": 8,
             "target": 9,
-            "missing": 1
-          },
-          {
-            "name": "Ice Golem",
-            "current": 6,
-            "target": 7,
             "missing": 1
           },
           {
@@ -20810,10 +20798,10 @@
         {
           "name": "Nice and Tidy",
           "stars": 3,
-          "value": 5953,
+          "value": 5954,
           "target": 500,
           "info": "Remove 500 obstacles (trees, rocks, bushes)",
-          "completionInfo": "Total obstacles removed: 5953",
+          "completionInfo": "Total obstacles removed: 5954",
           "village": "home"
         },
         {
@@ -20900,10 +20888,10 @@
         {
           "name": "Unbreakable",
           "stars": 3,
-          "value": 542,
+          "value": 543,
           "target": 500,
           "info": "Successfully defend against 500 attacks",
-          "completionInfo": "Total defenses won: 542",
+          "completionInfo": "Total defenses won: 543",
           "village": "home"
         },
         {
@@ -30796,10 +30784,10 @@
         {
           "name": "Unbreakable",
           "stars": 3,
-          "value": 2298,
+          "value": 2299,
           "target": 500,
           "info": "Successfully defend against 500 attacks",
-          "completionInfo": "Total defenses won: 2298",
+          "completionInfo": "Total defenses won: 2299",
           "village": "home"
         },
         {
@@ -34882,7 +34870,7 @@
       "townHallLevel": 17,
       "townHallWeaponLevel": 1,
       "expLevel": 213,
-      "trophies": 19,
+      "trophies": 32,
       "bestTrophies": 5085,
       "warStars": 782,
       "attackWins": 0,
@@ -37855,7 +37843,7 @@
       "townHallLevel": 16,
       "townHallWeaponLevel": 1,
       "expLevel": 182,
-      "trophies": 264,
+      "trophies": 288,
       "bestTrophies": 4350,
       "warStars": 407,
       "attackWins": 0,
@@ -46408,7 +46396,7 @@
         },
         {
           "name": "Dragon Duke",
-          "level": 9,
+          "level": 10,
           "maxLevel": 10
         }
       ],
@@ -53696,10 +53684,10 @@
         {
           "name": "Unbreakable",
           "stars": 3,
-          "value": 1161,
+          "value": 1162,
           "target": 500,
           "info": "Successfully defend against 500 attacks",
-          "completionInfo": "Total defenses won: 1161",
+          "completionInfo": "Total defenses won: 1162",
           "village": "home"
         },
         {
@@ -54107,7 +54095,7 @@
         },
         {
           "name": "Royal Champion",
-          "level": 41,
+          "level": 42,
           "maxLevel": 45
         },
         {
@@ -64703,7 +64691,7 @@
       "townHallLevel": 12,
       "townHallWeaponLevel": 1,
       "expLevel": 116,
-      "trophies": 270,
+      "trophies": 300,
       "bestTrophies": 1365,
       "warStars": 163,
       "attackWins": 0,
@@ -67695,14 +67683,14 @@
           "name": "LukasXIV",
           "townhallLevel": 16,
           "mapPosition": 7,
-          "opponentAttacks": 1,
+          "opponentAttacks": 3,
           "bestOpponentAttack": {
-            "attackerTag": "#GC88YQV8J",
+            "attackerTag": "#YVL9J0QJG",
             "defenderTag": "#9CRYUCRL",
             "stars": 2,
-            "destructionPercentage": 65,
-            "order": 2,
-            "duration": 121
+            "destructionPercentage": 95,
+            "order": 23,
+            "duration": 137
           }
         },
         {
@@ -67818,13 +67806,13 @@
               "duration": 134
             }
           ],
-          "opponentAttacks": 1,
+          "opponentAttacks": 3,
           "bestOpponentAttack": {
-            "attackerTag": "#GC88YQV8J",
+            "attackerTag": "#YVL9J0QJG",
             "defenderTag": "#LLP2YLJ29",
             "stars": 2,
-            "destructionPercentage": 78,
-            "order": 1,
+            "destructionPercentage": 99,
+            "order": 24,
             "duration": 180
           }
         },
@@ -67953,9 +67941,9 @@
         "medium": "https://api-assets.clashofclans.com/badges/200/VuLOksnbeyoWpIzLHILV1fGRhpp-KfK8Cx-PF_yHabQ.png"
       },
       "clanLevel": 12,
-      "attacks": 10,
+      "attacks": 14,
       "stars": 21,
-      "destructionPercentage": 73.2,
+      "destructionPercentage": 78.3,
       "members": [
         {
           "tag": "#PY0C2VQ8P",
@@ -67977,6 +67965,24 @@
           "name": "ATMAnthon¥",
           "townhallLevel": 17,
           "mapPosition": 6,
+          "attacks": [
+            {
+              "attackerTag": "#Q8J0JJ0V8",
+              "defenderTag": "#9CRYUCRL",
+              "stars": 1,
+              "destructionPercentage": 96,
+              "order": 25,
+              "duration": 142
+            },
+            {
+              "attackerTag": "#Q8J0JJ0V8",
+              "defenderTag": "#LLP2YLJ29",
+              "stars": 1,
+              "destructionPercentage": 69,
+              "order": 26,
+              "duration": 134
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#28GR98PC2",
@@ -68108,6 +68114,24 @@
           "name": "kyree11",
           "townhallLevel": 17,
           "mapPosition": 4,
+          "attacks": [
+            {
+              "attackerTag": "#YVL9J0QJG",
+              "defenderTag": "#9CRYUCRL",
+              "stars": 2,
+              "destructionPercentage": 95,
+              "order": 23,
+              "duration": 137
+            },
+            {
+              "attackerTag": "#YVL9J0QJG",
+              "defenderTag": "#LLP2YLJ29",
+              "stars": 2,
+              "destructionPercentage": 99,
+              "order": 24,
+              "duration": 180
+            }
+          ],
           "opponentAttacks": 1,
           "bestOpponentAttack": {
             "attackerTag": "#LYVLQ8C02",
@@ -77126,7 +77150,7 @@
         "complete": true
       }
     },
-    "lastUpdated": "2026-12-29T23:08:13.921082+00:00"
+    "lastUpdated": "2026-12-30T05:05:14.420755+00:00"
   },
   "rushMethod": {
     "weights": {
@@ -89361,8 +89385,8 @@
     "totalWarStars": 42696,
     "totalDonations": 1933,
     "totalCapitalContributions": 54738552,
-    "averageTrophies": 137.83673469387756,
+    "averageTrophies": 140.6122448979592,
     "rushedCount": 32,
-    "averageRushScore": 25.928571428571427
+    "averageRushScore": 25.914285714285715
   }
 }
