@@ -1,6 +1,6 @@
 {
   "clan_tag": "#2J28LL2VU",
-  "last_updated": "2027-01-02T04:58:17.519719+00:00",
+  "last_updated": "2027-01-02T13:05:06.821081+00:00",
   "players": {
     "#28VPLJQCY": {
       "name": "Quinten",
@@ -8583,6 +8583,14 @@
       "total_stars": 506,
       "recorded_date": "2026-12-13T11:51:48.798438+00:00",
       "complete": true
+    },
+    "cwl_2027-01-02": {
+      "season": "2027-01-02",
+      "wars_analyzed": 1,
+      "total_attacks": 0,
+      "total_stars": 0,
+      "recorded_date": "2027-01-02T13:05:04.898292+00:00",
+      "complete": false
     }
   },
   "wars": {},

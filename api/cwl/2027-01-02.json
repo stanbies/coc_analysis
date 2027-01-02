@@ -1,0 +1,2296 @@
+{
+  "season": "2027-01-02",
+  "state": "preparation",
+  "clanTag": "#2J28LL2VU",
+  "warLeague": "Master League III",
+  "clans": [
+    {
+      "tag": "#2CJ0UU9U",
+      "name": "\"JP--D\"",
+      "members": [
+        {
+          "tag": "#P9C0LUQQC",
+          "name": "Kunal",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#VR8LYC9R",
+          "name": "Sniper",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GP8J0C2QR",
+          "name": "Black Diamond",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#G9LQPPGUG",
+          "name": "Nami",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#9UR88JJ9J",
+          "name": "jeetendra",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#9JP0QPY0R",
+          "name": "shory",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#YQCLQY08",
+          "name": "kuya boni 2",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#LP22ULR02",
+          "name": "Alpha Male",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#Q2QG9Y0Y2",
+          "name": "ExpertCandy",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#9LR0VGU2",
+          "name": "jad kattan",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QYVPY08P2",
+          "name": "Anti Venom",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#JYGGCQ82",
+          "name": "Elias",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#LJU0UJ8V2",
+          "name": "The Core Hunter",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#L298GLU2L",
+          "name": "Jack",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#YLY2QLRRG",
+          "name": "kran",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QU8L2Q0LU",
+          "name": "THE KIN-KAR",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#QYYR2Y8Q2",
+          "name": "kamala",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#QC2J0P0CQ",
+          "name": "BTK7777",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GVQCJCQG2",
+          "name": "safa",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#9LULPGY0P",
+          "name": "Being Human",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GUVUJ0PVJ",
+          "name": "Miwmiwmiw",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GC9Q0QQGP",
+          "name": "lukog6",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#PC2Y90UVV",
+          "name": "Majd",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QQPUURCCU",
+          "name": "Randell",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GJLPU0PGL",
+          "name": "krishna_gya_iit",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#GJ0JUV8V8",
+          "name": "THE KIN-KAR",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#28Y990LLQ",
+          "name": "Le Roi Ben",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#RV99UQRY",
+          "name": "mahendra",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#GCC2GU8G8",
+          "name": "Janelou",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#9Q2J9PQY0",
+          "name": "دكتور",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#99YPQQG90",
+          "name": "Clasher",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PGR208CG",
+          "name": "binjai318 legen",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#Q0Y89Y98L",
+          "name": "Debopriyo°",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#20V2JYCQ9",
+          "name": "misbah",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QGG88Y9JY",
+          "name": "Md Abujor",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#RLP0ULLU",
+          "name": "boni",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QPG9890QR",
+          "name": "38 goose",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#G2PCVJQU8",
+          "name": "Gor",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#8VUV8CG2C",
+          "name": "Elias66288",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GPCGV8PJ",
+          "name": "harraz",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GJ2L0LYGU",
+          "name": "Alex",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#YV8LYGPCJ",
+          "name": "joshua",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QUCLPCJPP",
+          "name": "MD.ARIF",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#92U0QGYUL",
+          "name": "Hunter",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#2800VUGVJ",
+          "name": "K_Hart",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GVLLY9JVC",
+          "name": "I am legend sam",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#YL02JGCCY",
+          "name": "We2il",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#2PLLUUY2P",
+          "name": "Soe Lay",
+          "townHallLevel": 19
+        }
+      ]
+    },
+    {
+      "tag": "#2RVGL2U0V",
+      "name": "A K A T S U K I",
+      "members": [
+        {
+          "tag": "#YJR8YG8VJ",
+          "name": "Shikamaru",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QVYRCVC8G",
+          "name": "AlgeESihombing4",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GRU8RRGV2",
+          "name": "JIRAIYA",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#LR9PUGQUC",
+          "name": "ろゆ・とりぷらすちょ",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#QQ9UC0CLY",
+          "name": "Asura Otsutsuki",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#GJRRRQ98G",
+          "name": "Ｍｏｍｏｃｈｉ Ｚａｂｕｚａ",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#9U90GVVJP",
+          "name": "Aldysihombing5",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PCYCLUCLY",
+          "name": "anjani",
+          "townHallLevel": 10
+        },
+        {
+          "tag": "#90J2JR20C",
+          "name": "tupang",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#8C8Q922PU",
+          "name": "Konohamaru",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GL802RYQU",
+          "name": "KISAME",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GJYC2PYQJ",
+          "name": "ᴛsᴜᴄʜɪᴋᴀɢᴇ ❸",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#GL8JY8LCQ",
+          "name": "Pain",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GLCVYJPLU",
+          "name": "Uchiha Sasuke",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#LGUU02QVP",
+          "name": "Mr•Ann",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#LQUVL0LQ8",
+          "name": "GOK LAS NI ROHA",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#G998V8YY9",
+          "name": "SABAKU NO GAARA",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#GQY20P88R",
+          "name": "Tobirama Senju",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#LRQJ9RRVQ",
+          "name": "Shino",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#YL2CCU8YR",
+          "name": "Hinata",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QJLJJQCUY",
+          "name": "Kakuzu",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#2LVJ2VQPR",
+          "name": "Aldysihombing3",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#Y08V8Y0GV",
+          "name": "ＪＯＬＭＡㅤㅤＢＩＡＳＡ",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#QJC2Q0R0U",
+          "name": "Konan",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#GL2QP0YC2",
+          "name": "AlgeESihombing3",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GYU82JUJY",
+          "name": "Deidara",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#LRQ9VLU80",
+          "name": "SIDOLI PARGOJEK",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#L8CUCJLYR",
+          "name": "Aldysihombing6",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GYQP89LCU",
+          "name": "Uchiha Obito",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GPUVVG0P8",
+          "name": "TSUNADE",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#L2C88RCPV",
+          "name": "KAKASHI",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#89UGVJGY",
+          "name": "MARDUA HOLONG",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#9ULRJVJ22",
+          "name": "HOLONG NA IAS",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#GRLGJ88R2",
+          "name": "SOMBA MA JAHOWA",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#8JUPULUJL",
+          "name": "Darui",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#G9JP0R2C2",
+          "name": "Uchiha Itachi",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#G0VC2PU2Q",
+          "name": "Namikaze minato",
+          "townHallLevel": 17
+        }
+      ]
+    },
+    {
+      "tag": "#2CCYYG98Y",
+      "name": "TechZone ORG",
+      "members": [
+        {
+          "tag": "#R0YGJP0YU",
+          "name": "Pareng G.",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#G9RQQ09U",
+          "name": "PabloPicasso.",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#2LYVR8Q8P",
+          "name": "Johnnie Walkers",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GR9JGPCQC",
+          "name": "PabloPicasso.3",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GJQQYPY8P",
+          "name": "oateen",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#9J98Y9C9",
+          "name": "Jepoi",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GVV0RRRQG",
+          "name": "OLLIE D’ CAT",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#LCPQYLQ8",
+          "name": "KuysAloy",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GPY8YLUG2",
+          "name": "H U L O L",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#R9Q2LJRCQ",
+          "name": "SuperAloy",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#8YYJV22PG",
+          "name": "PabloPicasso.2",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#G09JV8UYP",
+          "name": "Jack Daleniel's",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QJYCRPY08",
+          "name": "Chkynotchky",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#R8Y8LUP8P",
+          "name": "Bantay ng Clan",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#8R2VLPVU",
+          "name": "kEYkharT-_-)",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GURC0PRV2",
+          "name": "ejhay06",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#PCQ2LCCRR",
+          "name": "R 3 Y.18",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#QYRL0J8RG",
+          "name": "yukihira_soma",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#YYGRUL9QV",
+          "name": "bok",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#GP9YUC8VU",
+          "name": "King",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#LG89LLVRJ",
+          "name": "ALIZÉ.",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GUQYPQ0V8",
+          "name": "hdjsj",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#R9PPC222Y",
+          "name": "Nicole",
+          "townHallLevel": 12
+        },
+        {
+          "tag": "#QJJY2L8J2",
+          "name": "2-TO THE MOON-9",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#90R0YGLLL",
+          "name": "C A R L",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QCCLVU8UU",
+          "name": "Ash",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#20Q9GCGYY",
+          "name": "KingYopup",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#LP9RJURR",
+          "name": "kEYk v.v",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#YVLV8299",
+          "name": "boss",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GUVPP8LYL",
+          "name": "COOPER D’ DOG",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#QQQYQ8C88",
+          "name": "pyxng07",
+          "townHallLevel": 10
+        },
+        {
+          "tag": "#9QCP2GGLJ",
+          "name": "The_VINCI_codE",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#GLRQR9U0P",
+          "name": "BOSS MENG",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PCJCV88Q",
+          "name": "pogiproblem",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#980CP8L2J",
+          "name": "-JOAQUIN-",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#LQPU89J",
+          "name": "KamiQuesoHoundz",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#2Y8C9JP8",
+          "name": "Eyyh0le69",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#GR9GP0ULP",
+          "name": "BMWS1000RR",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#LJL0RCLVL",
+          "name": "Chanchan23",
+          "townHallLevel": 19
+        }
+      ]
+    },
+    {
+      "tag": "#2J28LL2VU",
+      "name": "Zwegerneet",
+      "members": [
+        {
+          "tag": "#JQ9GP2RP",
+          "name": "laurens",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#9U08VL8JU",
+          "name": "itsjeff",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#2LRURCY92",
+          "name": "kenji",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#YG9YYGY0Q",
+          "name": "jeensh",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#8Q982L9",
+          "name": "the OG wizard",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#Q8QY9JULJ",
+          "name": "bram",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#29R2G0QJC",
+          "name": "koekiemonster",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#PVYY9GJJP",
+          "name": "killer boy(d)",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#L9JQPCPV8",
+          "name": "milanxxii",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#YUYVPQRP9",
+          "name": "kutkop",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#9JQLPLCLV",
+          "name": "henk",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#88VCU9C8",
+          "name": "Servaas",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#R080CV0Q",
+          "name": "De Buikies",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#28VPLJQCY",
+          "name": "Quinten",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#R2QPVCGJY",
+          "name": "lever",
+          "townHallLevel": 11
+        },
+        {
+          "tag": "#G082YJJJL",
+          "name": "Quinie",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#9CGVPCJU2",
+          "name": "lokeren7",
+          "townHallLevel": 12
+        },
+        {
+          "tag": "#PJJ099YG",
+          "name": "El Sambi",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#2GJGRYCP0",
+          "name": "oli",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#8CGPQYG88",
+          "name": "nicolassss",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#2L98UV0U0",
+          "name": "Ferre",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#8CRCQ92QV",
+          "name": "Nils",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#LLP2YLJ29",
+          "name": "tijlbal",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#LYVLQ8C02",
+          "name": "Quinquin",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#LJRP8QPPC",
+          "name": "San Deere",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#9CCPU992J",
+          "name": "joe mama",
+          "townHallLevel": 10
+        },
+        {
+          "tag": "#G8Y08920C",
+          "name": "dj yonder",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#P2CVRCG0",
+          "name": "Jules",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GRL2GV0JR",
+          "name": "Goblin ✡️",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#9CRYUCRL",
+          "name": "LukasXIV",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#8RUGYCVG9",
+          "name": "jari",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#8C8JU2LQV",
+          "name": "MrLarsDHG",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#LVRQRQCR",
+          "name": "linters42O",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PC8JQL9PJ",
+          "name": "Andres",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#P2CVJUGL8",
+          "name": "XWIZARDX",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#8PGLYQVV9",
+          "name": "Kokovic",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#9CPLG0Y9C",
+          "name": "Martini",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#YUP00J02V",
+          "name": "REZKA",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#LRQ0J2UJ",
+          "name": "Kappa",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#28GR98PC2",
+          "name": "wannes",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#YYU2CQY2C",
+          "name": "Bernaar",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#YG8Q92GJ9",
+          "name": "Hout Weylen",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#2LYLYGYU2",
+          "name": "stan",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#8VCUC88VP",
+          "name": "florian",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#Y98J8J9VJ",
+          "name": "nicolaas",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#V90LCPR0",
+          "name": "Samber",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#P2GV99R9",
+          "name": "Lazarus",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#9J0RPQ9C",
+          "name": "Cavaleiro-Alex",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#2LY9RCUJP",
+          "name": "maan",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#J9G8Q2L2",
+          "name": "quinie cuck",
+          "townHallLevel": 17
+        }
+      ]
+    },
+    {
+      "tag": "#2J0JQG8VC",
+      "name": "WAR OF DAY",
+      "members": [
+        {
+          "tag": "#CGVU2Y89",
+          "name": "ⓗⓞⓚⓐⓖⓔ",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#2JRLQJ8Q0",
+          "name": "herdry_qr",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#QL8RVVL8C",
+          "name": "A6",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#G0JJ9UYYP",
+          "name": "aku tok",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#GG2J00RPV",
+          "name": "heris",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#G9YPGP2CY",
+          "name": "KY",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GLLQ2YLV",
+          "name": "Jems Gaming",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GL0QPV9YV",
+          "name": "KY³",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#RY0G2JVJ9",
+          "name": "President Remz",
+          "townHallLevel": 8
+        },
+        {
+          "tag": "#YY0JYCC88",
+          "name": "Nisa Osaka",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#8YG29QPR0",
+          "name": "jessi",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#LPL228VGU",
+          "name": "rotigepeng",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QJC0RG8J0",
+          "name": "Aa Rasta",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GULRVLUGU",
+          "name": "baywak",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QQUCLC82U",
+          "name": "Oscar",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GJQY8UVP0",
+          "name": "ari 1",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#P02P9QP2L",
+          "name": "Ice TH13",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#VG28QC8G",
+          "name": "zien_zien89",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GV88GGJJU",
+          "name": "ira",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#YVCRRJ8UG",
+          "name": "king kong",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GYULJV999",
+          "name": "Sang kaisar",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#GYUQUCLPV",
+          "name": "ChikzzBae",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GVPLJG9VG",
+          "name": "roy",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#9QULJRJVC",
+          "name": "dwi fajar",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#2RUJYGUJP",
+          "name": "KAALI",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#RP9R92J0Q",
+          "name": "Remz",
+          "townHallLevel": 9
+        },
+        {
+          "tag": "#GJU02RGQQ",
+          "name": "ari",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#2YLGYVPJ0",
+          "name": "Dejak",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#2Y898VLQ9",
+          "name": "Sansuu [JAEMZ]™",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#YRRU8R92R",
+          "name": "Delu",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#RPLPYUU8G",
+          "name": "ChikzzBae",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#GJUUPGCPY",
+          "name": "rejo",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#GYPGGUUQJ",
+          "name": "arab",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#G8UY08C8Y",
+          "name": "Acil ipuy",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#GJQQ2P0YQ",
+          "name": "putra aladin",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#RCUGY99G",
+          "name": "NoName",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#P9Y2P0VYG",
+          "name": "_dennbgs",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#P29V9CU9J",
+          "name": "babayoo",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GQCLYP2VU",
+          "name": "Mbull",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QY9L8U9GV",
+          "name": "APA HAYO23",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#GJLYLVPR0",
+          "name": "KY²",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#89LUYGL9J",
+          "name": "muhamad ervan",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PPCJ0YLJ8",
+          "name": "Nah I'd Win",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#G9RP0G00P",
+          "name": "hajj butul",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GRQRLU29Q",
+          "name": "NONA MUDA 444",
+          "townHallLevel": 12
+        },
+        {
+          "tag": "#8C20V88VR",
+          "name": "SullyPlays",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#LJ8YULLJQ",
+          "name": "Pemain Clash",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#QPPQJJ0LL",
+          "name": "Oskar's",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#Q8J8PJUGU",
+          "name": "Felik",
+          "townHallLevel": 17
+        }
+      ]
+    },
+    {
+      "tag": "#9R2PJ8UQ",
+      "name": "구미 먹자골목(진평동)",
+      "members": [
+        {
+          "tag": "#LVQVGP2LG",
+          "name": "잉 어",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#2822GU28V",
+          "name": "풍선비",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#2VYY008UP",
+          "name": "강동안사람",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#QURCLP09V",
+          "name": "밥하다왔다",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#28J2YCGYC",
+          "name": "지노",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#C8VC0CUQ",
+          "name": "갈천",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#9GLCYQVP",
+          "name": "♡혜린이아빠♡",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#28GYP0C0Y",
+          "name": "똘복이",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#U0L2JQPV",
+          "name": "불바다",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#YLVGUL2J",
+          "name": "호박의 왕자",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#20GCJQY2Y",
+          "name": "강동",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#2RQU28L0",
+          "name": "파이도무스",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#209UJVV2Q",
+          "name": "또래이",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GLQJUQCJJ",
+          "name": "잉어 1",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#G0QCR88LR",
+          "name": "최기사",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#2P80YVLLV",
+          "name": "pshz",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QJYCG9L2G",
+          "name": "약쟁이다",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#V2GQJ208",
+          "name": "맛집만들기",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#22CUUY9VQ",
+          "name": "자전길",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GLYQ2YY0",
+          "name": "폭풍 속으로",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#8GG9GU29",
+          "name": "구미대장",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#8UJGJGVP",
+          "name": "조장군",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#PR0RUGC0",
+          "name": "과그",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#29V9LRY28",
+          "name": "지으리니",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#2P2YGCG02",
+          "name": "\"둘리 동자\"",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#ULR9L0Y0",
+          "name": "☆PHOENIX☆",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GCGG2PGR8",
+          "name": "vvv",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PJ99QRJ2Q",
+          "name": "꿀열매",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#28QCYQ0YC",
+          "name": "아미가리",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#U9YPCQRJ",
+          "name": "시계는와치",
+          "townHallLevel": 19
+        }
+      ]
+    },
+    {
+      "tag": "#28R0CYCQ8",
+      "name": "GOD of GODS",
+      "members": [
+        {
+          "tag": "#CQCCC9RV",
+          "name": "Hide on Bush",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#GQLR28GJ2",
+          "name": "BamBam",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#20Q22PPRL",
+          "name": "chasheleo",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GCU9J0UY0",
+          "name": "Marvin13",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#G0RLGU989",
+          "name": "Zephyurs26",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#LQC8RULQ9",
+          "name": "haLeRd's_k!nG",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#L20UJ9GLU",
+          "name": "Midoriya_",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#80GR82Q2L",
+          "name": "rency",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PV02RJV28",
+          "name": "Your name is...",
+          "townHallLevel": 11
+        },
+        {
+          "tag": "#UY9CPQL0",
+          "name": "Bam",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#LU8UR8Y9L",
+          "name": "king yabu",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#QJQ0L9QRP",
+          "name": "junjun",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#LULPY80GR",
+          "name": "Salih Güner",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#2QQR9PCGR",
+          "name": "mark21",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GV0GL2GCQ",
+          "name": "Angela dilig",
+          "townHallLevel": 12
+        },
+        {
+          "tag": "#GYUJP0QGQ",
+          "name": "PAG TALO PAUTOG",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#R0VLYYL0V",
+          "name": "mooooo",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#LJLUYYRJ0",
+          "name": "※Beast※",
+          "townHallLevel": 10
+        },
+        {
+          "tag": "#LL02U8CU8",
+          "name": "\"BALONG\"",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#QL0L08PJ2",
+          "name": "€∆$€",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#GGR0Q2L0Y",
+          "name": "bomb",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#90UJ8J8GL",
+          "name": "#matugas.com.ph",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#2QPP0V9CC",
+          "name": "#detdet27",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#G0UC9RJQY",
+          "name": "kitz pad",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QU9QLL9L0",
+          "name": "✓Fair✓",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#GJQ89PUPG",
+          "name": "Ackareign",
+          "townHallLevel": 12
+        },
+        {
+          "tag": "#8PULCVQU2",
+          "name": "diana25",
+          "townHallLevel": 11
+        },
+        {
+          "tag": "#8VCJPQ2PG",
+          "name": "mark joseph17",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GG8QYY0JQ",
+          "name": "mXn",
+          "townHallLevel": 12
+        },
+        {
+          "tag": "#9RY9R9YYR",
+          "name": "jpdiaz.09",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#QY8V02JQY",
+          "name": "ExitZ",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#PUCPPVG9C",
+          "name": "Seek on Bush",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#R988R80RC",
+          "name": "meaow",
+          "townHallLevel": 13
+        },
+        {
+          "tag": "#2UQQUUUUU",
+          "name": "Aswin Raj",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#QPUPRUYG",
+          "name": "Akashi Seijurou",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#2GU2UYQCL",
+          "name": "Crimson Vampire",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#LR0JRR89G",
+          "name": "greg",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#2GPP88P8Y",
+          "name": "markpadua",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#YLCJUU2LJ",
+          "name": "hulk",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#L9R99YGG",
+          "name": "jacque22",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#GCRL20Y8P",
+          "name": "HOLLY_KING",
+          "townHallLevel": 8
+        },
+        {
+          "tag": "#GV02U2RL2",
+          "name": "BIGBOSS",
+          "townHallLevel": 15
+        },
+        {
+          "tag": "#22LYYU22U",
+          "name": "PabloJob",
+          "townHallLevel": 12
+        },
+        {
+          "tag": "#GYVPYYJ9Q",
+          "name": "BamBamBam",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#GPV80QCC2",
+          "name": "ed1016",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#GJ8Y8C98R",
+          "name": "sumon",
+          "townHallLevel": 14
+        },
+        {
+          "tag": "#882L2JYCR",
+          "name": "assassin joker!",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#LGQJQLJ9P",
+          "name": "NIGHTBUNNY02",
+          "townHallLevel": 11
+        },
+        {
+          "tag": "#GLLRQ8GCU",
+          "name": "carl",
+          "townHallLevel": 9
+        },
+        {
+          "tag": "#9Q8PGGRLU",
+          "name": "PRAYER WARRIOR",
+          "townHallLevel": 13
+        }
+      ]
+    },
+    {
+      "tag": "#2YYL0YJ2J",
+      "name": "-BL4CKTHORN-",
+      "members": [
+        {
+          "tag": "#LVVR90G9J",
+          "name": "Obaydur Rahman",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PQ2U028VJ",
+          "name": "备份 Op M@no⚛️™",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#YPPVLUQYV",
+          "name": "Rugal B.",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#PUYVJLLR",
+          "name": "~FîrèA$pé¢t7~",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#GYQ88LGC9",
+          "name": "Refat Ahmmed II",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#98JG09GYY",
+          "name": "Ryuk",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QJQ99G89J",
+          "name": "MR.KING",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#808P0RULV",
+          "name": "Shinigami",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#9GVVGGU9G",
+          "name": "ŚÁKĨB ™️ 1",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#PP8V8RUG9",
+          "name": "Xx ATHU OP xx™",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#QPUV8G9U9",
+          "name": "ᴹᵃᵈ〆siam",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#2Q08UYJ2V",
+          "name": "SOUVik...",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#G2PJV2RLL",
+          "name": "Anshu",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PGYQJJY8Q",
+          "name": "THE UNDERTAKER",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#Y8VY8RJLC",
+          "name": "SHEIKH NAYEM",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#98980RLGV",
+          "name": "juking",
+          "townHallLevel": 16
+        },
+        {
+          "tag": "#P9QR99GGL",
+          "name": "s@chin",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PUJC9JLPG",
+          "name": "BlueVRugal",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#P2P8CJR2C",
+          "name": "shaonto",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QRL8G8RUL",
+          "name": "Mehedi<3",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#PGGR8UL2G",
+          "name": "Max boy",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#L009UJRUV",
+          "name": "Call Me Siam 모",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#QQJGVLV0U",
+          "name": "KING SUBHA",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#YRP9QYLGG",
+          "name": "ali taleb",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#8JP9U2CU9",
+          "name": "Refat Ahmmed AK",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#PL2LG2PGY",
+          "name": "nir",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#LUL2R98UG",
+          "name": "RIShu",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#22J9PYJ9P",
+          "name": "S@KÎB ™",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#QGP0QGCQJ",
+          "name": "Lelouce>>",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#PG0QQ0L9G",
+          "name": "S@KIB <mini>",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QRP0RU9P2",
+          "name": "it's me eko",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#Y90VYCLR2",
+          "name": "partho",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#LYG8RJ9VU",
+          "name": "N░A░Y░E░E░M",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#LGYLJ8J0L",
+          "name": "☆★彡 ＩＮＴＡＪＵＬ 彡★☆",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#2JY099PLQ",
+          "name": "ilqar",
+          "townHallLevel": 19
+        },
+        {
+          "tag": "#QYJUY29RC",
+          "name": "king sb",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#LLV2J829R",
+          "name": "Aepoch",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#9CCVGJCG0",
+          "name": "vibez",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#LJ2JGGCLJ",
+          "name": "PRIME X ASH",
+          "townHallLevel": 17
+        },
+        {
+          "tag": "#QJG9GU820",
+          "name": "GOBLIN KING",
+          "townHallLevel": 18
+        },
+        {
+          "tag": "#L20Y8QG2Q",
+          "name": "block stars",
+          "townHallLevel": 18
+        }
+      ]
+    }
+  ],
+  "rounds": [
+    [
+      "#8J9Y20QUQ",
+      "#8J9Y20R8C",
+      "#8J9Y20CCY",
+      "#8J9Y20JQ2"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "wars": {
+    "#8J9Y20QUQ": {
+      "state": "preparation",
+      "teamSize": 30,
+      "startTime": "20270103T102022.000Z",
+      "endTime": "20270104T102022.000Z",
+      "clan": {
+        "tag": "#2CJ0UU9U",
+        "name": "\"JP--D\"",
+        "stars": 0,
+        "destructionPercentage": 0.0,
+        "attacks": 0
+      },
+      "opponent": {
+        "tag": "#2CCYYG98Y",
+        "name": "TechZone ORG",
+        "stars": 0,
+        "destructionPercentage": 0.0,
+        "attacks": 0
+      }
+    },
+    "#8J9Y20R8C": {
+      "state": "preparation",
+      "teamSize": 30,
+      "startTime": "20270103T102023.000Z",
+      "endTime": "20270104T102023.000Z",
+      "clan": {
+        "tag": "#2J28LL2VU",
+        "name": "Zwegerneet",
+        "stars": 0,
+        "destructionPercentage": 0.0,
+        "attacks": 0,
+        "members": [
+          {
+            "tag": "#9CRYUCRL",
+            "name": "LukasXIV",
+            "townhallLevel": 16,
+            "mapPosition": 27,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#9J0RPQ9C",
+            "name": "Cavaleiro-Alex",
+            "townhallLevel": 16,
+            "mapPosition": 28,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#J9G8Q2L2",
+            "name": "quinie cuck",
+            "townhallLevel": 17,
+            "mapPosition": 19,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#PJJ099YG",
+            "name": "El Sambi",
+            "townhallLevel": 17,
+            "mapPosition": 22,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#P2CVRCG0",
+            "name": "Jules",
+            "townhallLevel": 17,
+            "mapPosition": 14,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#P2GV99R9",
+            "name": "Lazarus",
+            "townhallLevel": 19,
+            "mapPosition": 1,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#JQ9GP2RP",
+            "name": "laurens",
+            "townhallLevel": 19,
+            "mapPosition": 4,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#LVRQRQCR",
+            "name": "linters42O",
+            "townhallLevel": 17,
+            "mapPosition": 16,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#2LYLYGYU2",
+            "name": "stan",
+            "townhallLevel": 18,
+            "mapPosition": 11,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#PC8JQL9PJ",
+            "name": "Andres",
+            "townhallLevel": 17,
+            "mapPosition": 15,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#Q8QY9JULJ",
+            "name": "bram",
+            "townhallLevel": 17,
+            "mapPosition": 21,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#88VCU9C8",
+            "name": "Servaas",
+            "townhallLevel": 18,
+            "mapPosition": 9,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#Y98J8J9VJ",
+            "name": "nicolaas",
+            "townhallLevel": 18,
+            "mapPosition": 12,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#8RUGYCVG9",
+            "name": "jari",
+            "townhallLevel": 18,
+            "mapPosition": 10,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#8VCUC88VP",
+            "name": "florian",
+            "townhallLevel": 16,
+            "mapPosition": 33,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#R080CV0Q",
+            "name": "De Buikies",
+            "townhallLevel": 18,
+            "mapPosition": 8,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#28GR98PC2",
+            "name": "wannes",
+            "townhallLevel": 17,
+            "mapPosition": 17,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#8CRCQ92QV",
+            "name": "Nils",
+            "townhallLevel": 17,
+            "mapPosition": 18,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#2LRURCY92",
+            "name": "kenji",
+            "townhallLevel": 18,
+            "mapPosition": 5,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#LJRP8QPPC",
+            "name": "San Deere",
+            "townhallLevel": 17,
+            "mapPosition": 13,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#8C8JU2LQV",
+            "name": "MrLarsDHG",
+            "townhallLevel": 18,
+            "mapPosition": 7,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#8PGLYQVV9",
+            "name": "Kokovic",
+            "townhallLevel": 15,
+            "mapPosition": 36,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#8CGPQYG88",
+            "name": "nicolassss",
+            "townhallLevel": 19,
+            "mapPosition": 3,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#PVYY9GJJP",
+            "name": "killer boy(d)",
+            "townhallLevel": 16,
+            "mapPosition": 26,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#9CPLG0Y9C",
+            "name": "Martini",
+            "townhallLevel": 16,
+            "mapPosition": 25,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#28VPLJQCY",
+            "name": "Quinten",
+            "townhallLevel": 19,
+            "mapPosition": 2,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#2GJGRYCP0",
+            "name": "oli",
+            "townhallLevel": 18,
+            "mapPosition": 6,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#LYVLQ8C02",
+            "name": "Quinquin",
+            "townhallLevel": 16,
+            "mapPosition": 29,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#P2CVJUGL8",
+            "name": "XWIZARDX",
+            "townhallLevel": 17,
+            "mapPosition": 20,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#9JQLPLCLV",
+            "name": "henk",
+            "townhallLevel": 16,
+            "mapPosition": 24,
+            "opponentAttacks": 0
+          }
+        ]
+      },
+      "opponent": {
+        "tag": "#28R0CYCQ8",
+        "name": "GOD of GODS",
+        "stars": 0,
+        "destructionPercentage": 0.0,
+        "attacks": 0,
+        "members": [
+          {
+            "tag": "#GJQ89PUPG",
+            "name": "Ackareign",
+            "townhallLevel": 12,
+            "mapPosition": 43,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#YLCJUU2LJ",
+            "name": "hulk",
+            "townhallLevel": 18,
+            "mapPosition": 7,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#9Q8PGGRLU",
+            "name": "PRAYER WARRIOR",
+            "townhallLevel": 13,
+            "mapPosition": 35,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#LU8UR8Y9L",
+            "name": "king yabu",
+            "townhallLevel": 15,
+            "mapPosition": 33,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#G0RLGU989",
+            "name": "Zephyurs26",
+            "townhallLevel": 15,
+            "mapPosition": 32,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#90UJ8J8GL",
+            "name": "#matugas.com.ph",
+            "townhallLevel": 19,
+            "mapPosition": 5,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#2QQR9PCGR",
+            "name": "mark21",
+            "townhallLevel": 18,
+            "mapPosition": 8,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#GG8QYY0JQ",
+            "name": "mXn",
+            "townhallLevel": 12,
+            "mapPosition": 39,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#UY9CPQL0",
+            "name": "Bam",
+            "townhallLevel": 19,
+            "mapPosition": 1,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#2UQQUUUUU",
+            "name": "Aswin Raj",
+            "townhallLevel": 18,
+            "mapPosition": 6,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#PV02RJV28",
+            "name": "Your name is...",
+            "townhallLevel": 11,
+            "mapPosition": 45,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#LL02U8CU8",
+            "name": "\"BALONG\"",
+            "townhallLevel": 13,
+            "mapPosition": 37,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#QJQ0L9QRP",
+            "name": "junjun",
+            "townhallLevel": 17,
+            "mapPosition": 18,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#QY8V02JQY",
+            "name": "ExitZ",
+            "townhallLevel": 19,
+            "mapPosition": 25,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#80GR82Q2L",
+            "name": "rency",
+            "townhallLevel": 17,
+            "mapPosition": 13,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#PUCPPVG9C",
+            "name": "Seek on Bush",
+            "townhallLevel": 16,
+            "mapPosition": 20,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#LQC8RULQ9",
+            "name": "haLeRd's_k!nG",
+            "townhallLevel": 17,
+            "mapPosition": 17,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#22LYYU22U",
+            "name": "PabloJob",
+            "townhallLevel": 12,
+            "mapPosition": 38,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#QU9QLL9L0",
+            "name": "✓Fair✓",
+            "townhallLevel": 15,
+            "mapPosition": 28,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#2GU2UYQCL",
+            "name": "Crimson Vampire",
+            "townhallLevel": 16,
+            "mapPosition": 19,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#QPUPRUYG",
+            "name": "Akashi Seijurou",
+            "townhallLevel": 16,
+            "mapPosition": 23,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#882L2JYCR",
+            "name": "assassin joker!",
+            "townhallLevel": 19,
+            "mapPosition": 4,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#LULPY80GR",
+            "name": "Salih Güner",
+            "townhallLevel": 15,
+            "mapPosition": 26,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#9RY9R9YYR",
+            "name": "jpdiaz.09",
+            "townhallLevel": 16,
+            "mapPosition": 22,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#2GPP88P8Y",
+            "name": "markpadua",
+            "townhallLevel": 19,
+            "mapPosition": 3,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#8PULCVQU2",
+            "name": "diana25",
+            "townhallLevel": 11,
+            "mapPosition": 47,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#QL0L08PJ2",
+            "name": "€∆$€",
+            "townhallLevel": 17,
+            "mapPosition": 12,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#CQCCC9RV",
+            "name": "Hide on Bush",
+            "townhallLevel": 19,
+            "mapPosition": 2,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#GYUJP0QGQ",
+            "name": "PAG TALO PAUTOG",
+            "townhallLevel": 13,
+            "mapPosition": 34,
+            "opponentAttacks": 0
+          },
+          {
+            "tag": "#LJLUYYRJ0",
+            "name": "※Beast※",
+            "townhallLevel": 10,
+            "mapPosition": 48,
+            "opponentAttacks": 0
+          }
+        ]
+      }
+    },
+    "#8J9Y20CCY": {
+      "state": "preparation",
+      "teamSize": 30,
+      "startTime": "20270103T102025.000Z",
+      "endTime": "20270104T102025.000Z",
+      "clan": {
+        "tag": "#2RVGL2U0V",
+        "name": "A K A T S U K I",
+        "stars": 0,
+        "destructionPercentage": 0.0,
+        "attacks": 0
+      },
+      "opponent": {
+        "tag": "#2J0JQG8VC",
+        "name": "WAR OF DAY",
+        "stars": 0,
+        "destructionPercentage": 0.0,
+        "attacks": 0
+      }
+    },
+    "#8J9Y20JQ2": {
+      "state": "preparation",
+      "teamSize": 30,
+      "startTime": "20270103T102025.000Z",
+      "endTime": "20270104T102025.000Z",
+      "clan": {
+        "tag": "#9R2PJ8UQ",
+        "name": "구미 먹자골목(진평동)",
+        "stars": 0,
+        "destructionPercentage": 0.0,
+        "attacks": 0
+      },
+      "opponent": {
+        "tag": "#2YYL0YJ2J",
+        "name": "-BL4CKTHORN-",
+        "stars": 0,
+        "destructionPercentage": 0.0,
+        "attacks": 0
+      }
+    }
+  }
+}
